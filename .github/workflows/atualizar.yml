@@ -15,6 +15,7 @@ jobs:
   testes:
     name: Testes
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Baixar o código
         uses: actions/checkout@v4
@@ -39,13 +40,14 @@ jobs:
           node-version: 22
 
       - name: Rodar os testes de JavaScript
-        run: node --test tests/js/
+        run: node --test tests/js/*.test.mjs
 
   atualizar:
     name: Atualizar os dados
     needs: testes
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write
     concurrency:
