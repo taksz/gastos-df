@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para onde vai o dinheiro do DF</title>
+<meta name="description" content="Quanto o Governo do Distrito Federal pagou, em quê e para quem, de 2019 até hoje, com os dados abertos oficiais.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="js/tema.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="topo">
+      <div class="rotulo">Governo do Distrito Federal · despesas pagas</div>
+      <button type="button" id="tema" class="pilula">Tema escuro</button>
+    </div>
+    <h1>Para onde vai o dinheiro do DF?</h1>
+    <p class="sub">Quanto o GDF pagou, em quê e para quem, de 2019 até hoje, com os dados abertos oficiais.</p>
+    <div class="anos" id="anos" role="group" aria-label="Ano"></div>
+  </header>
+
+  <p class="erro" id="erro" role="alert" hidden></p>
+
+  <div class="numeros" id="numeros" aria-live="polite">
+    <div>
+      <div class="rotulo"><span id="n-pago-rotulo">Pago</span> <span class="selo" id="n-selo" hidden>parcial</span></div>
+      <div class="grande" id="n-pago">—</div>
+      <p class="nota" id="n-pago-nota">Carregando dados…</p>
+    </div>
+    <div>
+      <div class="rotulo">Maior área</div>
+      <div class="medio" id="n-area">—</div>
+      <p class="nota" id="n-area-nota"></p>
+    </div>
+    <div>
+      <div class="rotulo" id="n-var-rotulo">Comparado ao ano anterior</div>
+      <div class="medio" id="n-var">—</div>
+      <p class="nota" id="n-var-nota"></p>
+    </div>
+  </div>
+
+  <section aria-labelledby="t-areas">
+    <h2 id="t-areas">Por área</h2>
+    <p class="cem" id="cem"></p>
+    <div id="areas"></div>
+    <details><summary>Ver tabela</summary><div id="areas-tabela" class="tabela"></div></details>
+  </section>
+
+  <section aria-labelledby="t-anos">
+    <h2 id="t-anos">Ano a ano</h2>
+    <p class="cem">Valores pagos em cada ano, em bilhões de reais.</p>
+    <div id="anos-grafico"></div>
+    <p class="nota legenda" id="anos-legenda" hidden><span class="hachura" aria-hidden="true"></span> <span id="anos-legenda-texto"></span></p>
+    <details><summary>Ver tabela</summary><div id="anos-tabela" class="tabela"></div></details>
+  </section>
+
+  <section aria-labelledby="t-credores">
+    <h2 id="t-credores">Quem mais recebeu</h2>
+    <p class="cem">Empresas e entidades com os maiores pagamentos no ano.</p>
+    <div id="credores"></div>
+    <div class="pf" id="pf" hidden>
+      <span class="nome">Pessoas físicas (total)</span>
+      <span class="valor"><b id="pf-valor"></b><span id="pf-pct"></span></span>
+    </div>
+    <p class="nota" id="pf-nota" hidden>Pagamentos a pessoas físicas aparecem só somados: nenhuma pessoa é listada.</p>
+    <details><summary>Ver tabela</summary><div id="credores-tabela" class="tabela"></div></details>
+  </section>
+
+  <section class="busca" aria-labelledby="t-busca">
+    <h2 id="t-busca"><label for="busca">Busque um órgão ou fornecedor</label></h2>
+    <p class="nota">Fornecedores aparecem a partir de R$ 250 mil pagos no ano. Pessoas físicas nunca são listadas.</p>
+    <input type="search" id="busca" autocomplete="off" spellcheck="false" placeholder="Ex.: Novacap, Saúde, Banco do Brasil">
+    <p class="nota" id="busca-estado" aria-live="polite"></p>
+    <ul class="resultados" id="resultados"></ul>
+  </section>
+
+  <footer>
+    <p>Fonte: <a href="https://dados.df.gov.br/datasets/detalhes#/portal-da-transparencia-despesas-da-administracao-publica-do-distrito-federal">Portal de Dados Abertos do DF, conjunto “Despesas da Administração Pública do Distrito Federal”</a>. Licença CC-BY.</p>
+    <p><span id="atualizado">Dados atualizados em —</span>. <span id="fonte-ano"></span></p>
+    <p>CEB, CAESB, TERRACAP e BRB não usam o SIGGO e não aparecem nos dados.</p>
+    <p>O painel do Portal da Transparência do GDF mostra um total diferente (por exemplo, R$ 39,9 bi pagos em 2026) porque usa outra fonte e outra data de corte. Aqui, os números são a soma do arquivo de dados abertos.</p>
+  </footer>
+</main>
+</body>
+</html>
