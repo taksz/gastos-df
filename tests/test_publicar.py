@@ -18,7 +18,7 @@ def ano_valido(ano=2025):
         "orgaos": [{"nome": "SES", "pago": 600.0}, {"nome": "SEE", "pago": 400.0}],
         "credores_top": [{"nome": "Empresa X", "pago": 300.0}],
         "pessoas_fisicas": {"pago": 50.0},
-        "busca": [{"nome": "SES", "tipo": "orgao", "pago": 600.0, "chave": "ses"}],
+        "busca": [{"nome": "SES", "tipo": "orgao", "pago": 600.0}],
     }
 
 

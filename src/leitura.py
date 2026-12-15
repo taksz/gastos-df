@@ -3,6 +3,7 @@
 import csv
 import io
 import zipfile
+import zlib
 from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
@@ -41,6 +42,7 @@ def linhas_principal(
 
     Linhas com número de campos diferente do cabeçalho são puladas e contadas;
     se passarem de 0,1% do total, a leitura termina com `ErroDeFormato`.
+    Esse erro de 0,1% só vem depois da última linha: consuma tudo antes de gravar.
     """
     relatorio = relatorio if relatorio is not None else Relatorio()
     nome = f"Despesa_{ano}/Despesa_Principal_{ano}.csv"
@@ -53,8 +55,10 @@ def linhas_principal(
             with bruto:
                 texto = io.TextIOWrapper(bruto, encoding="latin-1", newline="")
                 yield from _ler(csv.reader(texto, delimiter=_SEPARADOR), relatorio)
-    except zipfile.BadZipFile:
-        raise ErroDeFormato(f"O arquivo {caminho_zip} não é um ZIP válido.") from None
+    except (zipfile.BadZipFile, zlib.error, EOFError):
+        raise ErroDeFormato(
+            f"O arquivo {caminho_zip} não é um ZIP válido ou está corrompido."
+        ) from None
 
 
 def _ler(leitor, relatorio: Relatorio) -> Iterator[dict[str, str]]:

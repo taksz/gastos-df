@@ -3,11 +3,14 @@
 import re
 import unicodedata
 
-_CONECTORES = {"de", "da", "do", "das", "dos", "e"}
+_CONECTORES = {
+    "de", "da", "do", "das", "dos", "e", "a", "à", "às", "ao", "aos", "o",
+    "em", "na", "no", "nas", "nos", "para", "com", "por",
+}  # fmt: skip
 _SIGLAS = {
     "DF", "GDF", "SES", "SEEDF", "PMDF", "CBMDF", "PCDF", "IPREV", "NOVACAP",
     "DER", "DETRAN", "CEB", "CAESB", "BRB", "FAP", "TCDF", "CLDF", "SLU",
-    "METRÔ", "TERRACAP", "SA", "LTDA", "ME", "EPP", "EIRELI",
+    "METRÔ", "INAS", "TERRACAP", "SA", "LTDA", "ME", "EPP", "EIRELI",
 }  # fmt: skip
 _SEPARADOR = " - "
 
@@ -22,12 +25,12 @@ def _eh_sigla_final(trecho: str) -> bool:
 
 
 def _palavra(palavra: str, primeira: bool) -> str:
-    maiuscula = palavra.upper()
-    if maiuscula in _SIGLAS:
-        return maiuscula
     if not primeira and palavra.lower() in _CONECTORES:
         return palavra.lower()
-    return palavra.capitalize()
+    return "-".join(
+        parte.upper() if parte.upper() in _SIGLAS else parte.capitalize()
+        for parte in palavra.split("-")
+    )
 
 
 def limpar(texto: str) -> str:

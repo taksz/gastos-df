@@ -1,4 +1,5 @@
 import zipfile
+import zlib
 
 import pytest
 
@@ -79,4 +80,28 @@ def test_tres_quebradas_em_mil_falha(tmp_path):
         tmp_path, 2024, [_linha(i) for i in range(997)], linhas_cruas=_quebrada(3)
     )
     with pytest.raises(ErroDeFormato, match="puladas"):
+        list(linhas_principal(zip_, 2024))
+
+
+def test_fluxo_deflate_corrompido_vira_erro_de_formato(tmp_path):
+    zip_ = criar_zip(tmp_path, 2024, [_linha(i) for i in range(3000)])
+    dados = bytearray(zip_.read_bytes())
+    meio = len(dados) // 2
+    for i in range(meio, meio + 40):
+        dados[i] ^= 0xFF
+    zip_.write_bytes(bytes(dados))
+    with pytest.raises(ErroDeFormato):
+        list(linhas_principal(zip_, 2024))
+
+
+@pytest.mark.parametrize("erro", [zlib.error("corrompido"), EOFError("truncado")])
+def test_erro_de_descompressao_vira_erro_de_formato(tmp_path, monkeypatch, erro):
+    zip_ = criar_zip(tmp_path, 2024, [_linha(0)])
+
+    def _quebra(self, *args, **kwargs):
+        raise erro
+
+    monkeypatch.setattr(zipfile.ZipExtFile, "read", _quebra)
+    monkeypatch.setattr(zipfile.ZipExtFile, "read1", _quebra)
+    with pytest.raises(ErroDeFormato):
         list(linhas_principal(zip_, 2024))

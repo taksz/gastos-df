@@ -1,0 +1,86 @@
+{
+ "versao": 1,
+ "atualizado_em": "2026-12-15",
+ "anos": [
+  {
+   "ano": 2019,
+   "fonte_atualizada_em": "2026-05-07",
+   "parcial": false,
+   "totais": {
+    "empenhado": 24910255086.83,
+    "liquidado": 24646436530.83,
+    "pago": 24613209956.37
+   }
+  },
+  {
+   "ano": 2020,
+   "fonte_atualizada_em": "2026-05-07",
+   "parcial": false,
+   "totais": {
+    "empenhado": 25395113308.82,
+    "liquidado": 24957544621.97,
+    "pago": 24878734524.94
+   }
+  },
+  {
+   "ano": 2021,
+   "fonte_atualizada_em": "2026-05-07",
+   "parcial": false,
+   "totais": {
+    "empenhado": 29529448394.84,
+    "liquidado": 28914021519.09,
+    "pago": 28883716748.16
+   }
+  },
+  {
+   "ano": 2022,
+   "fonte_atualizada_em": "2026-05-07",
+   "parcial": false,
+   "totais": {
+    "empenhado": 33947296845.17,
+    "liquidado": 33422438480.67,
+    "pago": 33400645418.43
+   }
+  },
+  {
+   "ano": 2023,
+   "fonte_atualizada_em": "2026-05-07",
+   "parcial": false,
+   "totais": {
+    "empenhado": 33823121359.55,
+    "liquidado": 33258994240.95,
+    "pago": 33078083970.87
+   }
+  },
+  {
+   "ano": 2024,
+   "fonte_atualizada_em": "2026-05-07",
+   "parcial": false,
+   "totais": {
+    "empenhado": 40544317416.36,
+    "liquidado": 39850616636.3,
+    "pago": 39765615693.0
+   }
+  },
+  {
+   "ano": 2025,
+   "fonte_atualizada_em": "2026-06-22",
+   "parcial": false,
+   "totais": {
+    "empenhado": 44096962992.15,
+    "liquidado": 43415459583.15,
+    "pago": 43340234885.84
+   }
+  },
+  {
+   "ano": 2026,
+   "fonte_atualizada_em": "2026-11-27",
+   "parcial": true,
+   "totais": {
+    "empenhado": 38085067253.11,
+    "liquidado": 35064071076.72,
+    "pago": 33060747736.41
+   }
+  }
+ ]
+}

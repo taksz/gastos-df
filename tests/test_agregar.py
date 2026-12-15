@@ -33,7 +33,7 @@ def base():
 def test_constantes():
     assert PESSOAS_FISICAS == "Pessoas físicas (total)"
     assert TOP_CREDORES == 100
-    assert CORTE_BUSCA == 10000
+    assert CORTE_BUSCA == 250000
 
 
 def test_totais_e_consistencia():
@@ -79,13 +79,20 @@ def test_empate_ordenado_por_nome():
     assert [c["nome"] for c in r["credores_top"]] == ["Alfa SA", "Zeta SA"]
 
 
-def test_busca_corte_e_chave():
-    r = agregar_ano(base(), 2026)
+def test_busca_corte():
+    acima = f"{int(CORTE_BUSCA) + 1:,}".replace(",", ".") + ",00"
+    abaixo = f"{int(CORTE_BUSCA) - 1:,}".replace(",", ".") + ",00"
+    linhas = [
+        linha(emp=acima, pago=acima),
+        linha(ug="2", nome_ug="NOVACAP", cnpj="98765432000100",
+              credor="EMPRESA DOIS SA", emp=abaixo, pago=abaixo),
+    ]
+    r = agregar_ano(linhas, 2026)
     credores = [b for b in r["busca"] if b["tipo"] == "credor"]
     assert [c["nome"] for c in credores] == ["Empresa Um LTDA"]
     orgaos = [b for b in r["busca"] if b["tipo"] == "orgao"]
     assert len(orgaos) == 2
-    assert all(b["chave"] == b["nome"].lower() for b in orgaos if b["nome"] == "Novacap")
+    assert all(set(b) == {"nome", "tipo", "pago"} for b in r["busca"])
     assert [b["pago"] for b in r["busca"]] == sorted(
         (b["pago"] for b in r["busca"]), reverse=True)
     assert all(b["pago"] >= float(CORTE_BUSCA) for b in credores)
@@ -125,3 +132,43 @@ def test_primeira_ocorrencia_define_nome():
               linha(nome_ug="SEGUNDO NOME", pago="1,00")]
     r = agregar_ano(linhas, 2026)
     assert [o["nome"] for o in r["orgaos"]] == ["Primeiro Nome"]
+
+
+def _com_pj_cpf(nome):
+    linhas = [
+        linha(emp="900,00", pago="900,00"),
+        linha(cnpj="12345678000195", credor=nome, emp="700,00", pago="700,00"),
+    ]
+    return agregar_ano(linhas, 2026)
+
+
+def test_mei_com_cpf_no_nome_vai_para_pessoas_fisicas():
+    for nome in ("FULANO DE TESTE 12345678901", "FULANO DE TESTE 123.456.789-01"):
+        r = _com_pj_cpf(nome)
+        saida = json.dumps(r, ensure_ascii=False)
+        assert "FULANO" not in saida.upper() and "12345678901" not in saida
+        assert "123.456" not in saida
+        assert r["pessoas_fisicas"]["pago"] == 700.0
+        assert [c["nome"] for c in r["credores_top"]] == ["Empresa Um LTDA"]
+
+
+def test_cpf_truncado_em_50_caracteres_nao_vaza():
+    nome = "FULANO DE TESTE DA SILVA SAURO DOS SANTOS PEREIRA"[:41] + "123456789"
+    assert len(nome) == 50 and nome[-9:].isdigit()
+    r = _com_pj_cpf(nome)
+    saida = json.dumps(r, ensure_ascii=False)
+    assert "FULANO" not in saida.upper() and "123456789" not in saida
+    assert r["pessoas_fisicas"]["pago"] == 700.0
+
+
+def test_empresa_com_numero_no_nome_continua_pj():
+    r = _com_pj_cpf("EMPRESA 2024 LTDA")
+    assert "Empresa 2024 LTDA" in [c["nome"] for c in r["credores_top"]]
+    assert r["pessoas_fisicas"]["pago"] == 0.0
+
+
+def test_documento_de_14_caracteres_nao_numerico_nao_e_pj():
+    linhas = [linha(cnpj="1234567800019X", credor="QUASE EMPRESA", emp="5,00", pago="5,00")]
+    r = agregar_ano(linhas, 2026)
+    assert r["credores_top"] == []
+    assert r["pessoas_fisicas"]["pago"] == 5.0

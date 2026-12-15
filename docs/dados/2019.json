@@ -1,0 +1,8091 @@
+{
+ "ano": 2019,
+ "totais": {
+  "empenhado": 24910255086.83,
+  "liquidado": 24646436530.83,
+  "pago": 24613209956.37
+ },
+ "areas": [
+  {
+   "nome": "Educação",
+   "pago": 5538305114.73,
+   "orgaos": [
+    {
+     "nome": "Secretaria de Estado de Educação do DF",
+     "pago": 3338271852.35
+    },
+    {
+     "nome": "Fundo de Manut. e Desenv. da Educação Básica",
+     "pago": 2186472721.03
+    },
+    {
+     "nome": "Fundação de Ens. e Pesq. em Ciênc. da Saúde-Fepecs",
+     "pago": 12089513.4
+    },
+    {
+     "nome": "Fundação Universidade Aberta do DF - FUNAB",
+     "pago": 1471027.95
+    }
+   ]
+  },
+  {
+   "nome": "Previdência Social",
+   "pago": 4490227428.53,
+   "orgaos": [
+    {
+     "nome": "Fundo Financeiro de Previdência do DF",
+     "pago": 4479794271.9
+    },
+    {
+     "nome": "Instituto de Previdência dos Servidores do DF",
+     "pago": 10433156.63
+    }
+   ]
+  },
+  {
+   "nome": "Saúde",
+   "pago": 3746221660.96,
+   "orgaos": [
+    {
+     "nome": "Secretaria de Estado de Saúde do Distrito Federal",
+     "pago": 3620637744.39
+    },
+    {
+     "nome": "Fundação Hemocentro de Brasília - FHB",
+     "pago": 68457017.86
+    },
+    {
+     "nome": "Fundo de Assistência à Saúde da CLDF",
+     "pago": 38602599.13
+    },
+    {
+     "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+     "pago": 10492904.25
+    },
+    {
+     "nome": "Serviço de Limpeza Urbana do Distrito Federal- SLU",
+     "pago": 3461670.09
+    }
+   ]
+  },
+  {
+   "nome": "Administração",
+   "pago": 1999442185.4,
+   "orgaos": [
+    {
+     "nome": "Seção de Orçamento da Seec",
+     "pago": 1160340174.5
+    },
+    {
+     "nome": "Companhia de Planej. do Distrito Federal-Codeplan",
+     "pago": 112105856.82
+    },
+    {
+     "nome": "Secretaria de Estado de Comunicação do Distrito F",
+     "pago": 98344332.5
+    },
+    {
+     "nome": "Sec. de Estado Prot. Ordem Urbanística - DF Legal",
+     "pago": 94017214.01
+    },
+    {
+     "nome": "Agência de Fiscalização do Distrito Federal-Agefis",
+     "pago": 88101272.71
+    }
+   ]
+  },
+  {
+   "nome": "Urbanismo",
+   "pago": 1643953490.2,
+   "orgaos": [
+    {
+     "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+     "pago": 668433072.2
+    },
+    {
+     "nome": "Serviço de Limpeza Urbana do Distrito Federal- SLU",
+     "pago": 517506852.29
+    },
+    {
+     "nome": "Secretaria de Estado de Obras e Infraest. do DF",
+     "pago": 381799038.96
+    },
+    {
+     "nome": "Secretaria de Est. de Desenv. Urb. e Habit. do DF",
+     "pago": 53096642.19
+    },
+    {
+     "nome": "Companhia de Desenv. da Habitação do DF - CODHAB",
+     "pago": 15237608.25
+    }
+   ]
+  },
+  {
+   "nome": "Encargos Especiais",
+   "pago": 1636476938.92,
+   "orgaos": [
+    {
+     "nome": "Secr. de Estado de Economia do DF",
+     "pago": 813824385.43
+    },
+    {
+     "nome": "Seção de Orçamento da Seec",
+     "pago": 442988455.03
+    },
+    {
+     "nome": "Secretaria de Estado de Educação do DF",
+     "pago": 75422379.23
+    },
+    {
+     "nome": "Secretaria de Estado de Saúde do Distrito Federal",
+     "pago": 49296215.0
+    },
+    {
+     "nome": "Instituto de Previdência dos Servidores do DF",
+     "pago": 42176241.71
+    }
+   ]
+  },
+  {
+   "nome": "Transporte",
+   "pago": 1536167422.56,
+   "orgaos": [
+    {
+     "nome": "Transporte Urbano do Distrito Federal - DFTRANS",
+     "pago": 441839494.55
+    },
+    {
+     "nome": "Depto de Estradas e Rodagem do DF - DER/DF",
+     "pago": 423519447.24
+    },
+    {
+     "nome": "Companhia do Metropolitano do DF - METRÔ-DF",
+     "pago": 388057770.22
+    },
+    {
+     "nome": "Secretaria de Est.de Transporte e Mobilidade do DF",
+     "pago": 262027321.78
+    },
+    {
+     "nome": "Socied. de Transp. Coletivos de Brasilia - TCB",
+     "pago": 20123388.77
+    }
+   ]
+  },
+  {
+   "nome": "Segurança Pública",
+   "pago": 963604421.22,
+   "orgaos": [
+    {
+     "nome": "Departamento de Trânsito do DF - DETRAN-DF",
+     "pago": 436629657.49
+    },
+    {
+     "nome": "Secretaria de Est. de Segurança Pública do DF",
+     "pago": 377235702.1
+    },
+    {
+     "nome": "Polícia Civil do Distrito Federal - PCDF",
+     "pago": 91778983.47
+    },
+    {
+     "nome": "Polícia Militar do Distrito Federal - PMDF",
+     "pago": 32320810.23
+    },
+    {
+     "nome": "Fundo de Mod., Manut. e Reeq. do CBMDF - FUNCBM",
+     "pago": 10396951.17
+    }
+   ]
+  },
+  {
+   "nome": "Legislativa",
+   "pago": 806790514.53,
+   "orgaos": [
+    {
+     "nome": "Câmara Legislativa do Distrito Federal",
+     "pago": 458544518.71
+    },
+    {
+     "nome": "Tribunal de Contas do Distrito Federal",
+     "pago": 348245995.82
+    }
+   ]
+  },
+  {
+   "nome": "Direitos da Cidadania",
+   "pago": 589870184.57,
+   "orgaos": [
+    {
+     "nome": "Secretaria de Est. de Justiça e Cidadania do DF",
+     "pago": 425979730.19
+    },
+    {
+     "nome": "Secretaria de Est. de Segurança Pública do DF",
+     "pago": 108256389.23
+    },
+    {
+     "nome": "Fundação de Amparo ao Trabalhador Preso - FUNAP",
+     "pago": 21878497.5
+    },
+    {
+     "nome": "Instituto de Defesa do Consumidor do DF",
+     "pago": 12498027.89
+    },
+    {
+     "nome": "Fundo do Direito da Crianca e do Adolescente",
+     "pago": 12343121.91
+    }
+   ]
+  },
+  {
+   "nome": "Assistência Social",
+   "pago": 420754555.98,
+   "orgaos": [
+    {
+     "nome": "Secr. Est. Desenv. Econ., Trabalho e Renda do DF",
+     "pago": 246840213.84
+    },
+    {
+     "nome": "Fundo de Assistência Social do Distrito Federal",
+     "pago": 96371365.14
+    },
+    {
+     "nome": "Fundo de Combate e Erradicação da Pobreza",
+     "pago": 73505977.0
+    },
+    {
+     "nome": "Fundo Antidrogas do Distrito Federal - FUNPAD",
+     "pago": 4037000.0
+    }
+   ]
+  },
+  {
+   "nome": "Essencial à Justiça",
+   "pago": 377417958.28,
+   "orgaos": [
+    {
+     "nome": "Defensoria Pública do Distrito Federal",
+     "pago": 200727331.34
+    },
+    {
+     "nome": "Procuradoria - Geral do Distrito Federal",
+     "pago": 153359166.46
+    },
+    {
+     "nome": "Fundo da Procuradoria do Distrito Federal",
+     "pago": 23114380.8
+    },
+    {
+     "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+     "pago": 217079.68
+    }
+   ]
+  },
+  {
+   "nome": "Agricultura",
+   "pago": 183683844.18,
+   "orgaos": [
+    {
+     "nome": "Empresa de Assist. Téc. e Ext. Rural do DF-Emater",
+     "pago": 114287410.1
+    },
+    {
+     "nome": "Secretaria de Agric. Abastecimento e Desenv Rural",
+     "pago": 67431395.4
+    },
+    {
+     "nome": "Fundo de Desenvolv. Rural do Distrito Federal",
+     "pago": 1941623.61
+    },
+    {
+     "nome": "Fundo de Aval do Distrito Federal",
+     "pago": 23245.02
+    },
+    {
+     "nome": "Fundo Distrital de Sanidade Animal",
+     "pago": 170.05
+    }
+   ]
+  },
+  {
+   "nome": "Cultura",
+   "pago": 167530694.16,
+   "orgaos": [
+    {
+     "nome": "Secretaria de Est. de Cultura e Econ. Criat. do DF",
+     "pago": 127978349.02
+    },
+    {
+     "nome": "Fundo de Apoio à Cultura - FAC",
+     "pago": 29502814.5
+    },
+    {
+     "nome": "Arquivo Público do Distrito Federal",
+     "pago": 5566059.97
+    },
+    {
+     "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+     "pago": 1880607.0
+    },
+    {
+     "nome": "Secretaria de Est. de Turismo do Distrito Federal",
+     "pago": 1304352.73
+    }
+   ]
+  },
+  {
+   "nome": "Gestão Ambiental",
+   "pago": 151673410.58,
+   "orgaos": [
+    {
+     "nome": "Instituto de Meio Ambiente e Rec. Hídricos do DF",
+     "pago": 76889049.22
+    },
+    {
+     "nome": "Ag. Reg. de Águas e San. Básico do DF - ADASA",
+     "pago": 28451019.52
+    },
+    {
+     "nome": "Fundação Jardim Zoológico de Brasília",
+     "pago": 18954128.55
+    },
+    {
+     "nome": "Secretaria de Estado do Meio Ambiente",
+     "pago": 14365869.02
+    },
+    {
+     "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+     "pago": 6112636.62
+    }
+   ]
+  },
+  {
+   "nome": "Desporto e Lazer",
+   "pago": 97923202.38,
+   "orgaos": [
+    {
+     "nome": "Secretaria de Estado de Esporte e Lazer do DF",
+     "pago": 84725033.62
+    },
+    {
+     "nome": "Secretaria de Est. de Turismo do Distrito Federal",
+     "pago": 8087966.54
+    },
+    {
+     "nome": "Secretaria de Estado de Educação do DF",
+     "pago": 1566069.02
+    },
+    {
+     "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+     "pago": 1526114.32
+    },
+    {
+     "nome": "Fundo de Apoio ao Esporte",
+     "pago": 829756.38
+    }
+   ]
+  },
+  {
+   "nome": "Ciência e Tecnologia",
+   "pago": 81036978.88,
+   "orgaos": [
+    {
+     "nome": "Fundação de Apoio a Pesquisa do DF - FAP",
+     "pago": 70631532.32
+    },
+    {
+     "nome": "Sec. de Estado de Desenvolvimento Econômico do DF",
+     "pago": 10405446.56
+    }
+   ]
+  },
+  {
+   "nome": "Habitação",
+   "pago": 54535966.09,
+   "orgaos": [
+    {
+     "nome": "Companhia de Desenv. da Habitação do DF - CODHAB",
+     "pago": 54472364.89
+    },
+    {
+     "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+     "pago": 49050.0
+    },
+    {
+     "nome": "Fundo de Desenv. Urbano do Distrito Federal",
+     "pago": 14551.2
+    }
+   ]
+  },
+  {
+   "nome": "Indústria",
+   "pago": 44152718.7,
+   "orgaos": [
+    {
+     "nome": "Sec. de Estado de Desenvolvimento Econômico do DF",
+     "pago": 44152718.7
+    }
+   ]
+  },
+  {
+   "nome": "Comércio e Serviços",
+   "pago": 38049407.64,
+   "orgaos": [
+    {
+     "nome": "Sociedade de Abastecimento de Brasília - SAB",
+     "pago": 29071372.76
+    },
+    {
+     "nome": "Secretaria de Est. de Turismo do Distrito Federal",
+     "pago": 8023991.49
+    },
+    {
+     "nome": "Secretaria de Est. de Cultura e Econ. Criat. do DF",
+     "pago": 500000.0
+    },
+    {
+     "nome": "Secretaria de Estado de Esporte e Lazer do DF",
+     "pago": 454043.39
+    }
+   ]
+  },
+  {
+   "nome": "Trabalho",
+   "pago": 28105578.2,
+   "orgaos": [
+    {
+     "nome": "Secr. Est. Desenv. Econ., Trabalho e Renda do DF",
+     "pago": 17409496.55
+    },
+    {
+     "nome": "Fundo P/a Geração de Emp. e Renda do DF - FUNGER",
+     "pago": 10696081.65
+    }
+   ]
+  },
+  {
+   "nome": "Saneamento",
+   "pago": 12907254.7,
+   "orgaos": [
+    {
+     "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+     "pago": 7258807.28
+    },
+    {
+     "nome": "Serviço de Limpeza Urbana do Distrito Federal- SLU",
+     "pago": 4387098.9
+    },
+    {
+     "nome": "Ag. Reg. de Águas e San. Básico do DF - ADASA",
+     "pago": 1261348.52
+    }
+   ]
+  },
+  {
+   "nome": "Energia",
+   "pago": 4379024.98,
+   "orgaos": [
+    {
+     "nome": "Administração Regional do Plano Piloto",
+     "pago": 2753797.56
+    },
+    {
+     "nome": "Secretaria de Estado de Obras e Infraest. do DF",
+     "pago": 1145886.97
+    },
+    {
+     "nome": "Administração Regional de São Sebastião",
+     "pago": 479340.45
+    }
+   ]
+  }
+ ],
+ "orgaos": [
+  {
+   "nome": "Fundo Financeiro de Previdência do DF",
+   "pago": 4479891093.75
+  },
+  {
+   "nome": "Secretaria de Estado de Saúde do Distrito Federal",
+   "pago": 3669933959.39
+  },
+  {
+   "nome": "Secretaria de Estado de Educação do DF",
+   "pago": 3415260300.6
+  },
+  {
+   "nome": "Fundo de Manut. e Desenv. da Educação Básica",
+   "pago": 2186472721.03
+  },
+  {
+   "nome": "Seção de Orçamento da Seec",
+   "pago": 1603328629.53
+  },
+  {
+   "nome": "Secr. de Estado de Economia do DF",
+   "pago": 813824385.43
+  },
+  {
+   "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+   "pago": 727251755.58
+  },
+  {
+   "nome": "Serviço de Limpeza Urbana do Distrito Federal- SLU",
+   "pago": 538369408.5
+  },
+  {
+   "nome": "Secretaria de Est. de Segurança Pública do DF",
+   "pago": 487984164.59
+  },
+  {
+   "nome": "Câmara Legislativa do Distrito Federal",
+   "pago": 467319648.63
+  },
+  {
+   "nome": "Transporte Urbano do Distrito Federal - DFTRANS",
+   "pago": 447454143.15
+  },
+  {
+   "nome": "Departamento de Trânsito do DF - DETRAN-DF",
+   "pago": 446489776.52
+  },
+  {
+   "nome": "Depto de Estradas e Rodagem do DF - DER/DF",
+   "pago": 429764609.87
+  },
+  {
+   "nome": "Secretaria de Est. de Justiça e Cidadania do DF",
+   "pago": 427242595.19
+  },
+  {
+   "nome": "Secretaria de Estado de Obras e Infraest. do DF",
+   "pago": 404486639.96
+  },
+  {
+   "nome": "Companhia do Metropolitano do DF - METRÔ-DF",
+   "pago": 397919616.64
+  },
+  {
+   "nome": "Tribunal de Contas do Distrito Federal",
+   "pago": 361457722.14
+  },
+  {
+   "nome": "Secr. Est. Desenv. Econ., Trabalho e Renda do DF",
+   "pago": 270848591.27
+  },
+  {
+   "nome": "Secretaria de Est.de Transporte e Mobilidade do DF",
+   "pago": 267605262.98
+  },
+  {
+   "nome": "Defensoria Pública do Distrito Federal",
+   "pago": 212274971.19
+  },
+  {
+   "nome": "Procuradoria - Geral do Distrito Federal",
+   "pago": 161595192.84
+  },
+  {
+   "nome": "Secretaria de Est. de Cultura e Econ. Criat. do DF",
+   "pago": 133491198.33
+  },
+  {
+   "nome": "Empresa de Assist. Téc. e Ext. Rural do DF-Emater",
+   "pago": 132642310.33
+  },
+  {
+   "nome": "Companhia de Planej. do Distrito Federal-Codeplan",
+   "pago": 122203758.2
+  },
+  {
+   "nome": "Sec. de Estado Prot. Ordem Urbanística - DF Legal",
+   "pago": 101510603.45
+  },
+  {
+   "nome": "Secretaria de Estado de Comunicação do Distrito F",
+   "pago": 99346070.64
+  },
+  {
+   "nome": "Fundo de Assistência Social do Distrito Federal",
+   "pago": 96371365.14
+  },
+  {
+   "nome": "Agência de Fiscalização do Distrito Federal-Agefis",
+   "pago": 95255787.22
+  },
+  {
+   "nome": "Polícia Civil do Distrito Federal - PCDF",
+   "pago": 91845399.45
+  },
+  {
+   "nome": "Secretaria de Estado de Esporte e Lazer do DF",
+   "pago": 86274462.45
+  },
+  {
+   "nome": "Casa Civil do Distrito Federal",
+   "pago": 85005028.36
+  },
+  {
+   "nome": "Instituto de Meio Ambiente e Rec. Hídricos do DF",
+   "pago": 80222724.04
+  },
+  {
+   "nome": "Sec. de Estado de Desenvolvimento Econômico do DF",
+   "pago": 76042859.6
+  },
+  {
+   "nome": "Fundo de Combate e Erradicação da Pobreza",
+   "pago": 73505977.0
+  },
+  {
+   "nome": "Fundação de Apoio a Pesquisa do DF - FAP",
+   "pago": 71201845.76
+  },
+  {
+   "nome": "Companhia de Desenv. da Habitação do DF - CODHAB",
+   "pago": 70945496.31
+  },
+  {
+   "nome": "Fundação Hemocentro de Brasília - FHB",
+   "pago": 69504446.01
+  },
+  {
+   "nome": "Secretaria de Agric. Abastecimento e Desenv Rural",
+   "pago": 69399393.48
+  },
+  {
+   "nome": "Controladoria Geral do Distrito Federal",
+   "pago": 67552505.36
+  },
+  {
+   "nome": "Secretaria de Est. de Desenv. Urb. e Habit. do DF",
+   "pago": 56684816.49
+  },
+  {
+   "nome": "Instituto de Previdência dos Servidores do DF",
+   "pago": 52609398.34
+  },
+  {
+   "nome": "Ag. Reg. de Águas e San. Básico do DF - ADASA",
+   "pago": 52035958.44
+  },
+  {
+   "nome": "Fundo de Desenv. do Distrito Federal - FUNDEFE",
+   "pago": 48073163.85
+  },
+  {
+   "nome": "Fundo de Assistência à Saúde da CLDF",
+   "pago": 39459569.63
+  },
+  {
+   "nome": "Polícia Militar do Distrito Federal - PMDF",
+   "pago": 32320810.23
+  },
+  {
+   "nome": "Fundo de Apoio à Cultura - FAC",
+   "pago": 29502814.5
+  },
+  {
+   "nome": "Sociedade de Abastecimento de Brasília - SAB",
+   "pago": 29392298.01
+  },
+  {
+   "nome": "Fundo da Procuradoria do Distrito Federal",
+   "pago": 23444766.52
+  },
+  {
+   "nome": "Socied. de Transp. Coletivos de Brasilia - TCB",
+   "pago": 21928210.39
+  },
+  {
+   "nome": "Fundação de Amparo ao Trabalhador Preso - FUNAP",
+   "pago": 21878497.5
+  },
+  {
+   "nome": "Fundação Jardim Zoológico de Brasília",
+   "pago": 19358054.32
+  },
+  {
+   "nome": "Secretaria de Est. de Turismo do Distrito Federal",
+   "pago": 17598890.27
+  },
+  {
+   "nome": "Administração Regional de Taguatinga",
+   "pago": 15813369.23
+  },
+  {
+   "nome": "Secretaria de Estado do Meio Ambiente",
+   "pago": 14675208.21
+  },
+  {
+   "nome": "Instituto de Defesa do Consumidor do DF",
+   "pago": 12877958.02
+  },
+  {
+   "nome": "Fundo do Direito da Crianca e do Adolescente",
+   "pago": 12343121.91
+  },
+  {
+   "nome": "Administração Regional de Ceilândia",
+   "pago": 12214397.18
+  },
+  {
+   "nome": "Fundação de Ens. e Pesq. em Ciênc. da Saúde-Fepecs",
+   "pago": 12207161.03
+  },
+  {
+   "nome": "Administração Regional do Plano Piloto",
+   "pago": 12183847.6
+  },
+  {
+   "nome": "Administração Regional do Gama",
+   "pago": 11167840.86
+  },
+  {
+   "nome": "Fundo P/a Geração de Emp. e Renda do DF - FUNGER",
+   "pago": 10696081.65
+  },
+  {
+   "nome": "Fundo de Mod., Manut. e Reeq. do CBMDF - FUNCBM",
+   "pago": 10397347.18
+  },
+  {
+   "nome": "Administração Regional de Águas Claras",
+   "pago": 8552151.16
+  },
+  {
+   "nome": "Administração Regional de Brazlandia",
+   "pago": 8438710.7
+  },
+  {
+   "nome": "Administração Regional do Guará",
+   "pago": 8363160.34
+  },
+  {
+   "nome": "Administração Regional de Sobradinho",
+   "pago": 8225046.95
+  },
+  {
+   "nome": "Fundo de Mod., Manutenção e Reeq. da PMDF - FUNPM",
+   "pago": 8190000.0
+  },
+  {
+   "nome": "Administração Regional de Planaltina",
+   "pago": 8189672.59
+  },
+  {
+   "nome": "Administração Regional do Núcleo Bandeirante",
+   "pago": 8001978.25
+  },
+  {
+   "nome": "Administração Regional de Samambaia",
+   "pago": 7633806.99
+  },
+  {
+   "nome": "Administração Regional de Santa Maria",
+   "pago": 7461199.9
+  },
+  {
+   "nome": "Corpo de Bomb. Militar do Distrito Federal - CBMDF",
+   "pago": 7017048.62
+  },
+  {
+   "nome": "Administração Regional de São Sebastião",
+   "pago": 6050627.21
+  },
+  {
+   "nome": "Jardim Botânico de Brasília",
+   "pago": 5931022.67
+  },
+  {
+   "nome": "Administração Regional do Jardim Botânico",
+   "pago": 5876489.79
+  },
+  {
+   "nome": "Gabinete do Vice-Governador do Distrito Federal",
+   "pago": 5722579.79
+  },
+  {
+   "nome": "Arquivo Público do Distrito Federal",
+   "pago": 5623021.94
+  },
+  {
+   "nome": "Fundo de Modernização e Reapar. da Adm. Fazendária",
+   "pago": 5534754.18
+  },
+  {
+   "nome": "Administração Regional do Riacho Fundo",
+   "pago": 5391106.09
+  },
+  {
+   "nome": "Administração Regional do Lago Norte",
+   "pago": 5116717.94
+  },
+  {
+   "nome": "Fundo Penitenciário do DF - FUNPDF",
+   "pago": 4942911.55
+  },
+  {
+   "nome": "Administração Regional de Vicente Pires",
+   "pago": 4782700.16
+  },
+  {
+   "nome": "Administração Regional da Candangolândia",
+   "pago": 4645766.36
+  },
+  {
+   "nome": "Administração Regional do Cruzeiro",
+   "pago": 4510751.03
+  },
+  {
+   "nome": "Administração Regional do Recanto das Emas",
+   "pago": 4435712.89
+  },
+  {
+   "nome": "Administração Regional do Lago Sul",
+   "pago": 4160630.1
+  },
+  {
+   "nome": "Fundo Antidrogas do Distrito Federal - FUNPAD",
+   "pago": 4037000.0
+  },
+  {
+   "nome": "Administração Regional do Sudoeste/octogonal",
+   "pago": 3814842.03
+  },
+  {
+   "nome": "Administração Regional do Paranoá",
+   "pago": 3556000.54
+  },
+  {
+   "nome": "Administração Regional do Park Way",
+   "pago": 3491075.52
+  },
+  {
+   "nome": "Administração Regional da Fercal - Ra Xxxi",
+   "pago": 3475941.26
+  },
+  {
+   "nome": "Administração Regional Setor Compl. Ind. e Abast",
+   "pago": 3298808.44
+  },
+  {
+   "nome": "Fundo de Saúde do Corpo de Bombeiros",
+   "pago": 3258580.19
+  },
+  {
+   "nome": "Administração Regional do Riacho Fundo Ii",
+   "pago": 3086006.55
+  },
+  {
+   "nome": "Secretaria de Planejamento, Orçamento e Gestão",
+   "pago": 3069640.34
+  },
+  {
+   "nome": "Administração Regional de Sobradinho Ii",
+   "pago": 2979965.45
+  },
+  {
+   "nome": "Administração Regional do Itapoã",
+   "pago": 2881928.18
+  },
+  {
+   "nome": "Administração Regional Setor Ind. e Abastecimento",
+   "pago": 2689638.66
+  },
+  {
+   "nome": "Administração Regional do Varjão",
+   "pago": 2516935.41
+  },
+  {
+   "nome": "Fundo de Desenvolv. Rural do Distrito Federal",
+   "pago": 1941623.61
+  },
+  {
+   "nome": "Junta Comercial, Industrial e Serviços do DF",
+   "pago": 1568464.95
+  },
+  {
+   "nome": "Fundação Universidade Aberta do DF - FUNAB",
+   "pago": 1485862.93
+  },
+  {
+   "nome": "Fundo de Melhoria da Gestão Pública - Pró-Gestão",
+   "pago": 1418746.98
+  },
+  {
+   "nome": "Instituto de Assist. à Saúde dos Serv. do DF-INAS",
+   "pago": 1117204.26
+  },
+  {
+   "nome": "Fundo Único de Meio Ambiente do Distrito Federal",
+   "pago": 1006564.0
+  },
+  {
+   "nome": "Fundo de Apoio ao Esporte",
+   "pago": 829756.38
+  },
+  {
+   "nome": "Fundo de Defesa dos Direitos do Consumidor",
+   "pago": 285371.4
+  },
+  {
+   "nome": "Fundo de Desenv. Urbano do Distrito Federal",
+   "pago": 278074.96
+  },
+  {
+   "nome": "Fundo de Saúde da Polícia Militar",
+   "pago": 193940.79
+  },
+  {
+   "nome": "Fundo da Receita Tributária do DF - Pró-Receita",
+   "pago": 147000.0
+  },
+  {
+   "nome": "Fundo de Aval do Distrito Federal",
+   "pago": 23245.02
+  },
+  {
+   "nome": "Fundo Distrital de Sanidade Animal",
+   "pago": 170.05
+  }
+ ],
+ "credores_top": [
+  {
+   "nome": "Inst. de Gestão Estrat. de Saúde do Dist. Federal",
+   "pago": 389285472.03
+  },
+  {
+   "nome": "Tribunal de Justiça do Distrito Federal e dos Terr",
+   "pago": 380289998.09
+  },
+  {
+   "nome": "Neoenergia Distribuição Brasília S/a",
+   "pago": 306707170.57
+  },
+  {
+   "nome": "Banco do Brasil S.a",
+   "pago": 258384248.55
+  },
+  {
+   "nome": "Ministério da Fazenda - Secret. da Receita Federal",
+   "pago": 241679193.53
+  },
+  {
+   "nome": "Instituto Nacional do Seguro Social - INSS",
+   "pago": 240762652.13
+  },
+  {
+   "nome": "Caixa Economica Federal",
+   "pago": 221609124.36
+  },
+  {
+   "nome": "Brasfort Empresa de Seguranca LTDA",
+   "pago": 203588357.52
+  },
+  {
+   "nome": "Valor Ambiental LTDA",
+   "pago": 183967167.41
+  },
+  {
+   "nome": "Instituto do Cancer Infantil e Pediatria Especiali",
+   "pago": 181628333.79
+  },
+  {
+   "nome": "Real Jg Facilities S/a",
+   "pago": 166412762.31
+  },
+  {
+   "nome": "Sustentare Saneamento S/a",
+   "pago": 145197467.88
+  },
+  {
+   "nome": "Empresa Juiz de Fora de Servicos Gerais LTDA",
+   "pago": 133232283.5
+  },
+  {
+   "nome": "Viação Pioneira LTDA",
+   "pago": 129464513.41
+  },
+  {
+   "nome": "Confederal Vigilancia e Transporte de Valores LTDA",
+   "pago": 115940253.85
+  },
+  {
+   "nome": "Ipanema Seguranca LTDA",
+   "pago": 114890943.28
+  },
+  {
+   "nome": "Global Segurança LTDA",
+   "pago": 111930723.88
+  },
+  {
+   "nome": "G&e Serviços Terceirizados LTDA",
+   "pago": 109734500.54
+  },
+  {
+   "nome": "Expresso Sao Jose LTDA",
+   "pago": 107391677.05
+  },
+  {
+   "nome": "Instituto Nacional do Seguro Social",
+   "pago": 105598139.45
+  },
+  {
+   "nome": "Consorcio Hp - ITA",
+   "pago": 102153484.12
+  },
+  {
+   "nome": "Viacao Piracicabana S.a",
+   "pago": 99536380.78
+  },
+  {
+   "nome": "Auto Viação Marechal LTDA",
+   "pago": 96034836.75
+  },
+  {
+   "nome": "Sanoli Industria e Comercio de Alimentacao LTDA",
+   "pago": 83238053.75
+  },
+  {
+   "nome": "Fundação Universitária de Cardiologia",
+   "pago": 79206033.25
+  },
+  {
+   "nome": "Companhia de Saneamento Ambiental do DF - CAESB",
+   "pago": 75106059.74
+  },
+  {
+   "nome": "Companhia Energética de Brasília",
+   "pago": 69794915.16
+  },
+  {
+   "nome": "Bndes - Banco Nacional de Desenvolvimento Economic",
+   "pago": 67622504.01
+  },
+  {
+   "nome": "Fcb - Transportes Logistica e Servicos Gerais LTDA",
+   "pago": 65606977.13
+  },
+  {
+   "nome": "Servegel Soluções LTDA",
+   "pago": 63421006.82
+  },
+  {
+   "nome": "Empa SA S de Engenharia",
+   "pago": 57064861.85
+  },
+  {
+   "nome": "Interativa Facilities LTDA",
+   "pago": 56292634.61
+  },
+  {
+   "nome": "Via Engenharia S.a",
+   "pago": 55000354.06
+  },
+  {
+   "nome": "Ipanema Empresa de Servicos Gerais e Transportes L",
+   "pago": 53711992.09
+  },
+  {
+   "nome": "Brasilia Seguranca S/a",
+   "pago": 50365002.22
+  },
+  {
+   "nome": "Coop. Caminhoneiros At de Carg e Pass em G LTDA",
+   "pago": 48494775.71
+  },
+  {
+   "nome": "Binder+fc Comunicação LTDA",
+   "pago": 46511754.98
+  },
+  {
+   "nome": "Dinâmica Administração Serviços e Obras LTDA",
+   "pago": 46509392.82
+  },
+  {
+   "nome": "Cial Comércio Indústria de Alimentos LTDA",
+   "pago": 42215411.98
+  },
+  {
+   "nome": "Basevi Construcoes S/a",
+   "pago": 38627118.04
+  },
+  {
+   "nome": "Infra-Engeth Infra-Estrutura Construcao e Comercio",
+   "pago": 36836675.81
+  },
+  {
+   "nome": "Mpe Engenharia e Serviços S/a",
+   "pago": 36734086.78
+  },
+  {
+   "nome": "Governo do Distrito Federal",
+   "pago": 33520108.8
+  },
+  {
+   "nome": "Apece Servicos Gerais LTDA",
+   "pago": 33114167.58
+  },
+  {
+   "nome": "Cm Hospitalar S.a",
+   "pago": 31828468.45
+  },
+  {
+   "nome": "Jm Terraplanagem e Construcoes LTDA",
+   "pago": 30921087.12
+  },
+  {
+   "nome": "Medcomerce Comercial de Medicamentos e Produtos Ho",
+   "pago": 29223019.41
+  },
+  {
+   "nome": "Pluxee Benefícios Brasil S.a",
+   "pago": 29155854.18
+  },
+  {
+   "nome": "Av Comunicação e Marketing LTDA",
+   "pago": 28512022.51
+  },
+  {
+   "nome": "Brasfort Administração e Serviços LTDA",
+   "pago": 28212820.58
+  },
+  {
+   "nome": "Gae Construção & Comércio LTDA",
+   "pago": 28142853.6
+  },
+  {
+   "nome": "Cook Empreendimentos em Alimentação Coletiva LTDA",
+   "pago": 28039235.35
+  },
+  {
+   "nome": "Vogue - Alimentação e Nutrição LTDA",
+   "pago": 27710911.49
+  },
+  {
+   "nome": "J. C. Peres Engenharia LTDA",
+   "pago": 27134457.33
+  },
+  {
+   "nome": "Propeg Comunicacao S.a",
+   "pago": 26692394.92
+  },
+  {
+   "nome": "Agil Empresa de Vigilancia LTDA",
+   "pago": 26594851.42
+  },
+  {
+   "nome": "Visan Segurança Privada EIRELI",
+   "pago": 24738512.59
+  },
+  {
+   "nome": "Empresa Brasileira de Correios e Telegrafos",
+   "pago": 24292925.93
+  },
+  {
+   "nome": "BRB - Banco de Brasilia S/a",
+   "pago": 24063019.13
+  },
+  {
+   "nome": "Pollo Viagens e Transporte LTDA",
+   "pago": 23502361.3
+  },
+  {
+   "nome": "Jvc Ind com Atacado Logist e Distrib de Alim. LTDA",
+   "pago": 23499027.08
+  },
+  {
+   "nome": "Hospfar Industria e Comercio de Produtos Hospitala",
+   "pago": 22838375.64
+  },
+  {
+   "nome": "Domed Produtos e Servicos de Saude LTDA EPP",
+   "pago": 22620775.13
+  },
+  {
+   "nome": "Suma Brasil - Serviços Urbanos e Meio Ambiente S.a",
+   "pago": 22295181.81
+  },
+  {
+   "nome": "Prime Home Care Assistencia Medica Domiciliar LTDA",
+   "pago": 22116800.3
+  },
+  {
+   "nome": "Aval Empresa de Segurança LTDA",
+   "pago": 21939834.28
+  },
+  {
+   "nome": "Brasal Refrigerantes S/a",
+   "pago": 21894554.71
+  },
+  {
+   "nome": "Gw Construcoes e Incorporacoes LTDA",
+   "pago": 21845314.33
+  },
+  {
+   "nome": "Vp Construçoes LTDA EPP",
+   "pago": 21648156.78
+  },
+  {
+   "nome": "Guarda Bem Patio de Recolhimento, Importacao e Exp",
+   "pago": 21519093.55
+  },
+  {
+   "nome": "Sitran Comércio e Indústria de Eletrônica LTDA",
+   "pago": 20830491.65
+  },
+  {
+   "nome": "Fundação Assis Chateaubriand",
+   "pago": 20785451.03
+  },
+  {
+   "nome": "Garden Concreto e Servicos LTDA",
+   "pago": 20349429.02
+  },
+  {
+   "nome": "5 Estrelas Sistema de Seguranca LTDA",
+   "pago": 19948314.15
+  },
+  {
+   "nome": "Transfer Logistica LTDA",
+   "pago": 19780787.65
+  },
+  {
+   "nome": "Meta Servicos e Projetos LTDA",
+   "pago": 19768852.5
+  },
+  {
+   "nome": "Hytec - Construcoes, Terraplenagem e Incorporacao",
+   "pago": 18750479.73
+  },
+  {
+   "nome": "Tripar Bsb Administradora de Cartões LTDA",
+   "pago": 18292962.19
+  },
+  {
+   "nome": "Sigma Incorporações e Construções LTDA",
+   "pago": 17308089.11
+  },
+  {
+   "nome": "Contarpp Engenharia LTDA",
+   "pago": 16895680.08
+  },
+  {
+   "nome": "Auto Posto Millennium 2000 LTDA",
+   "pago": 16643977.8
+  },
+  {
+   "nome": "Caixa Economica Federal",
+   "pago": 15995234.63
+  },
+  {
+   "nome": "Rede Nacional de Aprendizagem Promocao Social e In",
+   "pago": 15944566.69
+  },
+  {
+   "nome": "Expresso Vila Rica LTDA",
+   "pago": 15398076.7
+  },
+  {
+   "nome": "Fundacao de Previdencia Complementar dos Servidore",
+   "pago": 15201634.05
+  },
+  {
+   "nome": "Conterc Construcao, Terraplenagem e Consultoria Lt",
+   "pago": 14903840.56
+  },
+  {
+   "nome": "Rdj -Assessoria e Gestao Empresarial EIRELI",
+   "pago": 14896438.36
+  },
+  {
+   "nome": "Concrepoxi Engenharia LTDA",
+   "pago": 14657783.94
+  },
+  {
+   "nome": "Hl Terraplenagem LTDA",
+   "pago": 14095568.63
+  },
+  {
+   "nome": "Confere Serviços LTDA",
+   "pago": 14026323.75
+  },
+  {
+   "nome": "Instituto P/desenv. da Criança e Adolescente Pela",
+   "pago": 13814859.21
+  },
+  {
+   "nome": "Associacao dos Servidores da Coord Reg de Ensino D",
+   "pago": 13511608.07
+  },
+  {
+   "nome": "Propaganda Desigual LTDA - ME",
+   "pago": 13219670.0
+  },
+  {
+   "nome": "Eden Instituto de Apoio ao Desenvolvimento Humano",
+   "pago": 13167529.68
+  },
+  {
+   "nome": "Centro Social Comunitario Tia Angelina",
+   "pago": 12994907.04
+  },
+  {
+   "nome": "BRB - Banco de Brasilia S/a",
+   "pago": 12457577.22
+  },
+  {
+   "nome": "Associação da Dre Plano Piloto e Cruzeiro",
+   "pago": 12337902.2
+  },
+  {
+   "nome": "Barbosa & Oliveira Comercio de Hortifrutigranjeiro",
+   "pago": 12299953.59
+  },
+  {
+   "nome": "Associação das Obras Pavonianas de Assistência",
+   "pago": 12233692.12
+  },
+  {
+   "nome": "Maximus Transporte Escolar e Turismo EIRELI ME",
+   "pago": 12040362.92
+  }
+ ],
+ "pessoas_fisicas": {
+  "pago": 15810603187.87
+ },
+ "busca": [
+  {
+   "nome": "Fundo Financeiro de Previdência do DF",
+   "tipo": "orgao",
+   "pago": 4479891093.75
+  },
+  {
+   "nome": "Secretaria de Estado de Saúde do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 3669933959.39
+  },
+  {
+   "nome": "Secretaria de Estado de Educação do DF",
+   "tipo": "orgao",
+   "pago": 3415260300.6
+  },
+  {
+   "nome": "Fundo de Manut. e Desenv. da Educação Básica",
+   "tipo": "orgao",
+   "pago": 2186472721.03
+  },
+  {
+   "nome": "Seção de Orçamento da Seec",
+   "tipo": "orgao",
+   "pago": 1603328629.53
+  },
+  {
+   "nome": "Secr. de Estado de Economia do DF",
+   "tipo": "orgao",
+   "pago": 813824385.43
+  },
+  {
+   "nome": "Companhia Urb. da Nova Capital do Brasil-NOVACAP",
+   "tipo": "orgao",
+   "pago": 727251755.58
+  },
+  {
+   "nome": "Serviço de Limpeza Urbana do Distrito Federal- SLU",
+   "tipo": "orgao",
+   "pago": 538369408.5
+  },
+  {
+   "nome": "Secretaria de Est. de Segurança Pública do DF",
+   "tipo": "orgao",
+   "pago": 487984164.59
+  },
+  {
+   "nome": "Câmara Legislativa do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 467319648.63
+  },
+  {
+   "nome": "Transporte Urbano do Distrito Federal - DFTRANS",
+   "tipo": "orgao",
+   "pago": 447454143.15
+  },
+  {
+   "nome": "Departamento de Trânsito do DF - DETRAN-DF",
+   "tipo": "orgao",
+   "pago": 446489776.52
+  },
+  {
+   "nome": "Depto de Estradas e Rodagem do DF - DER/DF",
+   "tipo": "orgao",
+   "pago": 429764609.87
+  },
+  {
+   "nome": "Secretaria de Est. de Justiça e Cidadania do DF",
+   "tipo": "orgao",
+   "pago": 427242595.19
+  },
+  {
+   "nome": "Secretaria de Estado de Obras e Infraest. do DF",
+   "tipo": "orgao",
+   "pago": 404486639.96
+  },
+  {
+   "nome": "Companhia do Metropolitano do DF - METRÔ-DF",
+   "tipo": "orgao",
+   "pago": 397919616.64
+  },
+  {
+   "nome": "Inst. de Gestão Estrat. de Saúde do Dist. Federal",
+   "tipo": "credor",
+   "pago": 389285472.03
+  },
+  {
+   "nome": "Tribunal de Justiça do Distrito Federal e dos Terr",
+   "tipo": "credor",
+   "pago": 380289998.09
+  },
+  {
+   "nome": "Tribunal de Contas do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 361457722.14
+  },
+  {
+   "nome": "Neoenergia Distribuição Brasília S/a",
+   "tipo": "credor",
+   "pago": 306707170.57
+  },
+  {
+   "nome": "Secr. Est. Desenv. Econ., Trabalho e Renda do DF",
+   "tipo": "orgao",
+   "pago": 270848591.27
+  },
+  {
+   "nome": "Secretaria de Est.de Transporte e Mobilidade do DF",
+   "tipo": "orgao",
+   "pago": 267605262.98
+  },
+  {
+   "nome": "Banco do Brasil S.a",
+   "tipo": "credor",
+   "pago": 258384248.55
+  },
+  {
+   "nome": "Ministério da Fazenda - Secret. da Receita Federal",
+   "tipo": "credor",
+   "pago": 241679193.53
+  },
+  {
+   "nome": "Instituto Nacional do Seguro Social - INSS",
+   "tipo": "credor",
+   "pago": 240762652.13
+  },
+  {
+   "nome": "Caixa Economica Federal",
+   "tipo": "credor",
+   "pago": 221609124.36
+  },
+  {
+   "nome": "Defensoria Pública do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 212274971.19
+  },
+  {
+   "nome": "Brasfort Empresa de Seguranca LTDA",
+   "tipo": "credor",
+   "pago": 203588357.52
+  },
+  {
+   "nome": "Valor Ambiental LTDA",
+   "tipo": "credor",
+   "pago": 183967167.41
+  },
+  {
+   "nome": "Instituto do Cancer Infantil e Pediatria Especiali",
+   "tipo": "credor",
+   "pago": 181628333.79
+  },
+  {
+   "nome": "Real Jg Facilities S/a",
+   "tipo": "credor",
+   "pago": 166412762.31
+  },
+  {
+   "nome": "Procuradoria - Geral do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 161595192.84
+  },
+  {
+   "nome": "Sustentare Saneamento S/a",
+   "tipo": "credor",
+   "pago": 145197467.88
+  },
+  {
+   "nome": "Secretaria de Est. de Cultura e Econ. Criat. do DF",
+   "tipo": "orgao",
+   "pago": 133491198.33
+  },
+  {
+   "nome": "Empresa Juiz de Fora de Servicos Gerais LTDA",
+   "tipo": "credor",
+   "pago": 133232283.5
+  },
+  {
+   "nome": "Empresa de Assist. Téc. e Ext. Rural do DF-Emater",
+   "tipo": "orgao",
+   "pago": 132642310.33
+  },
+  {
+   "nome": "Viação Pioneira LTDA",
+   "tipo": "credor",
+   "pago": 129464513.41
+  },
+  {
+   "nome": "Companhia de Planej. do Distrito Federal-Codeplan",
+   "tipo": "orgao",
+   "pago": 122203758.2
+  },
+  {
+   "nome": "Confederal Vigilancia e Transporte de Valores LTDA",
+   "tipo": "credor",
+   "pago": 115940253.85
+  },
+  {
+   "nome": "Ipanema Seguranca LTDA",
+   "tipo": "credor",
+   "pago": 114890943.28
+  },
+  {
+   "nome": "Global Segurança LTDA",
+   "tipo": "credor",
+   "pago": 111930723.88
+  },
+  {
+   "nome": "G&e Serviços Terceirizados LTDA",
+   "tipo": "credor",
+   "pago": 109734500.54
+  },
+  {
+   "nome": "Expresso Sao Jose LTDA",
+   "tipo": "credor",
+   "pago": 107391677.05
+  },
+  {
+   "nome": "Instituto Nacional do Seguro Social",
+   "tipo": "credor",
+   "pago": 105598139.45
+  },
+  {
+   "nome": "Consorcio Hp - ITA",
+   "tipo": "credor",
+   "pago": 102153484.12
+  },
+  {
+   "nome": "Sec. de Estado Prot. Ordem Urbanística - DF Legal",
+   "tipo": "orgao",
+   "pago": 101510603.45
+  },
+  {
+   "nome": "Viacao Piracicabana S.a",
+   "tipo": "credor",
+   "pago": 99536380.78
+  },
+  {
+   "nome": "Secretaria de Estado de Comunicação do Distrito F",
+   "tipo": "orgao",
+   "pago": 99346070.64
+  },
+  {
+   "nome": "Fundo de Assistência Social do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 96371365.14
+  },
+  {
+   "nome": "Auto Viação Marechal LTDA",
+   "tipo": "credor",
+   "pago": 96034836.75
+  },
+  {
+   "nome": "Agência de Fiscalização do Distrito Federal-Agefis",
+   "tipo": "orgao",
+   "pago": 95255787.22
+  },
+  {
+   "nome": "Polícia Civil do Distrito Federal - PCDF",
+   "tipo": "orgao",
+   "pago": 91845399.45
+  },
+  {
+   "nome": "Secretaria de Estado de Esporte e Lazer do DF",
+   "tipo": "orgao",
+   "pago": 86274462.45
+  },
+  {
+   "nome": "Casa Civil do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 85005028.36
+  },
+  {
+   "nome": "Sanoli Industria e Comercio de Alimentacao LTDA",
+   "tipo": "credor",
+   "pago": 83238053.75
+  },
+  {
+   "nome": "Instituto de Meio Ambiente e Rec. Hídricos do DF",
+   "tipo": "orgao",
+   "pago": 80222724.04
+  },
+  {
+   "nome": "Fundação Universitária de Cardiologia",
+   "tipo": "credor",
+   "pago": 79206033.25
+  },
+  {
+   "nome": "Sec. de Estado de Desenvolvimento Econômico do DF",
+   "tipo": "orgao",
+   "pago": 76042859.6
+  },
+  {
+   "nome": "Companhia de Saneamento Ambiental do DF - CAESB",
+   "tipo": "credor",
+   "pago": 75106059.74
+  },
+  {
+   "nome": "Fundo de Combate e Erradicação da Pobreza",
+   "tipo": "orgao",
+   "pago": 73505977.0
+  },
+  {
+   "nome": "Fundação de Apoio a Pesquisa do DF - FAP",
+   "tipo": "orgao",
+   "pago": 71201845.76
+  },
+  {
+   "nome": "Companhia de Desenv. da Habitação do DF - CODHAB",
+   "tipo": "orgao",
+   "pago": 70945496.31
+  },
+  {
+   "nome": "Companhia Energética de Brasília",
+   "tipo": "credor",
+   "pago": 69794915.16
+  },
+  {
+   "nome": "Fundação Hemocentro de Brasília - FHB",
+   "tipo": "orgao",
+   "pago": 69504446.01
+  },
+  {
+   "nome": "Secretaria de Agric. Abastecimento e Desenv Rural",
+   "tipo": "orgao",
+   "pago": 69399393.48
+  },
+  {
+   "nome": "Bndes - Banco Nacional de Desenvolvimento Economic",
+   "tipo": "credor",
+   "pago": 67622504.01
+  },
+  {
+   "nome": "Controladoria Geral do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 67552505.36
+  },
+  {
+   "nome": "Fcb - Transportes Logistica e Servicos Gerais LTDA",
+   "tipo": "credor",
+   "pago": 65606977.13
+  },
+  {
+   "nome": "Servegel Soluções LTDA",
+   "tipo": "credor",
+   "pago": 63421006.82
+  },
+  {
+   "nome": "Empa SA S de Engenharia",
+   "tipo": "credor",
+   "pago": 57064861.85
+  },
+  {
+   "nome": "Secretaria de Est. de Desenv. Urb. e Habit. do DF",
+   "tipo": "orgao",
+   "pago": 56684816.49
+  },
+  {
+   "nome": "Interativa Facilities LTDA",
+   "tipo": "credor",
+   "pago": 56292634.61
+  },
+  {
+   "nome": "Via Engenharia S.a",
+   "tipo": "credor",
+   "pago": 55000354.06
+  },
+  {
+   "nome": "Ipanema Empresa de Servicos Gerais e Transportes L",
+   "tipo": "credor",
+   "pago": 53711992.09
+  },
+  {
+   "nome": "Instituto de Previdência dos Servidores do DF",
+   "tipo": "orgao",
+   "pago": 52609398.34
+  },
+  {
+   "nome": "Ag. Reg. de Águas e San. Básico do DF - ADASA",
+   "tipo": "orgao",
+   "pago": 52035958.44
+  },
+  {
+   "nome": "Brasilia Seguranca S/a",
+   "tipo": "credor",
+   "pago": 50365002.22
+  },
+  {
+   "nome": "Coop. Caminhoneiros At de Carg e Pass em G LTDA",
+   "tipo": "credor",
+   "pago": 48494775.71
+  },
+  {
+   "nome": "Fundo de Desenv. do Distrito Federal - FUNDEFE",
+   "tipo": "orgao",
+   "pago": 48073163.85
+  },
+  {
+   "nome": "Binder+fc Comunicação LTDA",
+   "tipo": "credor",
+   "pago": 46511754.98
+  },
+  {
+   "nome": "Dinâmica Administração Serviços e Obras LTDA",
+   "tipo": "credor",
+   "pago": 46509392.82
+  },
+  {
+   "nome": "Cial Comércio Indústria de Alimentos LTDA",
+   "tipo": "credor",
+   "pago": 42215411.98
+  },
+  {
+   "nome": "Fundo de Assistência à Saúde da CLDF",
+   "tipo": "orgao",
+   "pago": 39459569.63
+  },
+  {
+   "nome": "Basevi Construcoes S/a",
+   "tipo": "credor",
+   "pago": 38627118.04
+  },
+  {
+   "nome": "Infra-Engeth Infra-Estrutura Construcao e Comercio",
+   "tipo": "credor",
+   "pago": 36836675.81
+  },
+  {
+   "nome": "Mpe Engenharia e Serviços S/a",
+   "tipo": "credor",
+   "pago": 36734086.78
+  },
+  {
+   "nome": "Governo do Distrito Federal",
+   "tipo": "credor",
+   "pago": 33520108.8
+  },
+  {
+   "nome": "Apece Servicos Gerais LTDA",
+   "tipo": "credor",
+   "pago": 33114167.58
+  },
+  {
+   "nome": "Polícia Militar do Distrito Federal - PMDF",
+   "tipo": "orgao",
+   "pago": 32320810.23
+  },
+  {
+   "nome": "Cm Hospitalar S.a",
+   "tipo": "credor",
+   "pago": 31828468.45
+  },
+  {
+   "nome": "Jm Terraplanagem e Construcoes LTDA",
+   "tipo": "credor",
+   "pago": 30921087.12
+  },
+  {
+   "nome": "Fundo de Apoio à Cultura - FAC",
+   "tipo": "orgao",
+   "pago": 29502814.5
+  },
+  {
+   "nome": "Sociedade de Abastecimento de Brasília - SAB",
+   "tipo": "orgao",
+   "pago": 29392298.01
+  },
+  {
+   "nome": "Medcomerce Comercial de Medicamentos e Produtos Ho",
+   "tipo": "credor",
+   "pago": 29223019.41
+  },
+  {
+   "nome": "Pluxee Benefícios Brasil S.a",
+   "tipo": "credor",
+   "pago": 29155854.18
+  },
+  {
+   "nome": "Av Comunicação e Marketing LTDA",
+   "tipo": "credor",
+   "pago": 28512022.51
+  },
+  {
+   "nome": "Brasfort Administração e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 28212820.58
+  },
+  {
+   "nome": "Gae Construção & Comércio LTDA",
+   "tipo": "credor",
+   "pago": 28142853.6
+  },
+  {
+   "nome": "Cook Empreendimentos em Alimentação Coletiva LTDA",
+   "tipo": "credor",
+   "pago": 28039235.35
+  },
+  {
+   "nome": "Vogue - Alimentação e Nutrição LTDA",
+   "tipo": "credor",
+   "pago": 27710911.49
+  },
+  {
+   "nome": "J. C. Peres Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 27134457.33
+  },
+  {
+   "nome": "Propeg Comunicacao S.a",
+   "tipo": "credor",
+   "pago": 26692394.92
+  },
+  {
+   "nome": "Agil Empresa de Vigilancia LTDA",
+   "tipo": "credor",
+   "pago": 26594851.42
+  },
+  {
+   "nome": "Visan Segurança Privada EIRELI",
+   "tipo": "credor",
+   "pago": 24738512.59
+  },
+  {
+   "nome": "Empresa Brasileira de Correios e Telegrafos",
+   "tipo": "credor",
+   "pago": 24292925.93
+  },
+  {
+   "nome": "BRB - Banco de Brasilia S/a",
+   "tipo": "credor",
+   "pago": 24063019.13
+  },
+  {
+   "nome": "Pollo Viagens e Transporte LTDA",
+   "tipo": "credor",
+   "pago": 23502361.3
+  },
+  {
+   "nome": "Jvc Ind com Atacado Logist e Distrib de Alim. LTDA",
+   "tipo": "credor",
+   "pago": 23499027.08
+  },
+  {
+   "nome": "Fundo da Procuradoria do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 23444766.52
+  },
+  {
+   "nome": "Hospfar Industria e Comercio de Produtos Hospitala",
+   "tipo": "credor",
+   "pago": 22838375.64
+  },
+  {
+   "nome": "Domed Produtos e Servicos de Saude LTDA EPP",
+   "tipo": "credor",
+   "pago": 22620775.13
+  },
+  {
+   "nome": "Suma Brasil - Serviços Urbanos e Meio Ambiente S.a",
+   "tipo": "credor",
+   "pago": 22295181.81
+  },
+  {
+   "nome": "Prime Home Care Assistencia Medica Domiciliar LTDA",
+   "tipo": "credor",
+   "pago": 22116800.3
+  },
+  {
+   "nome": "Aval Empresa de Segurança LTDA",
+   "tipo": "credor",
+   "pago": 21939834.28
+  },
+  {
+   "nome": "Socied. de Transp. Coletivos de Brasilia - TCB",
+   "tipo": "orgao",
+   "pago": 21928210.39
+  },
+  {
+   "nome": "Brasal Refrigerantes S/a",
+   "tipo": "credor",
+   "pago": 21894554.71
+  },
+  {
+   "nome": "Fundação de Amparo ao Trabalhador Preso - FUNAP",
+   "tipo": "orgao",
+   "pago": 21878497.5
+  },
+  {
+   "nome": "Gw Construcoes e Incorporacoes LTDA",
+   "tipo": "credor",
+   "pago": 21845314.33
+  },
+  {
+   "nome": "Vp Construçoes LTDA EPP",
+   "tipo": "credor",
+   "pago": 21648156.78
+  },
+  {
+   "nome": "Guarda Bem Patio de Recolhimento, Importacao e Exp",
+   "tipo": "credor",
+   "pago": 21519093.55
+  },
+  {
+   "nome": "Sitran Comércio e Indústria de Eletrônica LTDA",
+   "tipo": "credor",
+   "pago": 20830491.65
+  },
+  {
+   "nome": "Fundação Assis Chateaubriand",
+   "tipo": "credor",
+   "pago": 20785451.03
+  },
+  {
+   "nome": "Garden Concreto e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 20349429.02
+  },
+  {
+   "nome": "5 Estrelas Sistema de Seguranca LTDA",
+   "tipo": "credor",
+   "pago": 19948314.15
+  },
+  {
+   "nome": "Transfer Logistica LTDA",
+   "tipo": "credor",
+   "pago": 19780787.65
+  },
+  {
+   "nome": "Meta Servicos e Projetos LTDA",
+   "tipo": "credor",
+   "pago": 19768852.5
+  },
+  {
+   "nome": "Fundação Jardim Zoológico de Brasília",
+   "tipo": "orgao",
+   "pago": 19358054.32
+  },
+  {
+   "nome": "Hytec - Construcoes, Terraplenagem e Incorporacao",
+   "tipo": "credor",
+   "pago": 18750479.73
+  },
+  {
+   "nome": "Tripar Bsb Administradora de Cartões LTDA",
+   "tipo": "credor",
+   "pago": 18292962.19
+  },
+  {
+   "nome": "Secretaria de Est. de Turismo do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 17598890.27
+  },
+  {
+   "nome": "Sigma Incorporações e Construções LTDA",
+   "tipo": "credor",
+   "pago": 17308089.11
+  },
+  {
+   "nome": "Contarpp Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 16895680.08
+  },
+  {
+   "nome": "Auto Posto Millennium 2000 LTDA",
+   "tipo": "credor",
+   "pago": 16643977.8
+  },
+  {
+   "nome": "Caixa Economica Federal",
+   "tipo": "credor",
+   "pago": 15995234.63
+  },
+  {
+   "nome": "Rede Nacional de Aprendizagem Promocao Social e In",
+   "tipo": "credor",
+   "pago": 15944566.69
+  },
+  {
+   "nome": "Administração Regional de Taguatinga",
+   "tipo": "orgao",
+   "pago": 15813369.23
+  },
+  {
+   "nome": "Expresso Vila Rica LTDA",
+   "tipo": "credor",
+   "pago": 15398076.7
+  },
+  {
+   "nome": "Fundacao de Previdencia Complementar dos Servidore",
+   "tipo": "credor",
+   "pago": 15201634.05
+  },
+  {
+   "nome": "Conterc Construcao, Terraplenagem e Consultoria Lt",
+   "tipo": "credor",
+   "pago": 14903840.56
+  },
+  {
+   "nome": "Rdj -Assessoria e Gestao Empresarial EIRELI",
+   "tipo": "credor",
+   "pago": 14896438.36
+  },
+  {
+   "nome": "Secretaria de Estado do Meio Ambiente",
+   "tipo": "orgao",
+   "pago": 14675208.21
+  },
+  {
+   "nome": "Concrepoxi Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 14657783.94
+  },
+  {
+   "nome": "Hl Terraplenagem LTDA",
+   "tipo": "credor",
+   "pago": 14095568.63
+  },
+  {
+   "nome": "Confere Serviços LTDA",
+   "tipo": "credor",
+   "pago": 14026323.75
+  },
+  {
+   "nome": "Instituto P/desenv. da Criança e Adolescente Pela",
+   "tipo": "credor",
+   "pago": 13814859.21
+  },
+  {
+   "nome": "Associacao dos Servidores da Coord Reg de Ensino D",
+   "tipo": "credor",
+   "pago": 13511608.07
+  },
+  {
+   "nome": "Propaganda Desigual LTDA - ME",
+   "tipo": "credor",
+   "pago": 13219670.0
+  },
+  {
+   "nome": "Eden Instituto de Apoio ao Desenvolvimento Humano",
+   "tipo": "credor",
+   "pago": 13167529.68
+  },
+  {
+   "nome": "Centro Social Comunitario Tia Angelina",
+   "tipo": "credor",
+   "pago": 12994907.04
+  },
+  {
+   "nome": "Instituto de Defesa do Consumidor do DF",
+   "tipo": "orgao",
+   "pago": 12877958.02
+  },
+  {
+   "nome": "BRB - Banco de Brasilia S/a",
+   "tipo": "credor",
+   "pago": 12457577.22
+  },
+  {
+   "nome": "Fundo do Direito da Crianca e do Adolescente",
+   "tipo": "orgao",
+   "pago": 12343121.91
+  },
+  {
+   "nome": "Associação da Dre Plano Piloto e Cruzeiro",
+   "tipo": "credor",
+   "pago": 12337902.2
+  },
+  {
+   "nome": "Barbosa & Oliveira Comercio de Hortifrutigranjeiro",
+   "tipo": "credor",
+   "pago": 12299953.59
+  },
+  {
+   "nome": "Associação das Obras Pavonianas de Assistência",
+   "tipo": "credor",
+   "pago": 12233692.12
+  },
+  {
+   "nome": "Administração Regional de Ceilândia",
+   "tipo": "orgao",
+   "pago": 12214397.18
+  },
+  {
+   "nome": "Fundação de Ens. e Pesq. em Ciênc. da Saúde-Fepecs",
+   "tipo": "orgao",
+   "pago": 12207161.03
+  },
+  {
+   "nome": "Administração Regional do Plano Piloto",
+   "tipo": "orgao",
+   "pago": 12183847.6
+  },
+  {
+   "nome": "Maximus Transporte Escolar e Turismo EIRELI ME",
+   "tipo": "credor",
+   "pago": 12040362.92
+  },
+  {
+   "nome": "Central Engenharia e Construtora LTDA",
+   "tipo": "credor",
+   "pago": 11914512.12
+  },
+  {
+   "nome": "Abbvie Farmaceutica LTDA",
+   "tipo": "credor",
+   "pago": 11740139.98
+  },
+  {
+   "nome": "Ng Engenharia e Construçoes LTDA",
+   "tipo": "credor",
+   "pago": 11680218.87
+  },
+  {
+   "nome": "Hospital Sao Mateus",
+   "tipo": "credor",
+   "pago": 11675726.45
+  },
+  {
+   "nome": "Centro Oeste Asfaltos S.a",
+   "tipo": "credor",
+   "pago": 11645839.22
+  },
+  {
+   "nome": "Associacao Beneficente Coracao de Cristo",
+   "tipo": "credor",
+   "pago": 11588398.2
+  },
+  {
+   "nome": "Obras Sociais do Centro Espirita Jerônimo Candinho",
+   "tipo": "credor",
+   "pago": 11556204.46
+  },
+  {
+   "nome": "Energoato Eletricidade LTDA",
+   "tipo": "credor",
+   "pago": 11509383.08
+  },
+  {
+   "nome": "Acao Social Renascer",
+   "tipo": "credor",
+   "pago": 11380849.73
+  },
+  {
+   "nome": "Maxima Refeicoes e Seguranca Eletronica LTDA",
+   "tipo": "credor",
+   "pago": 11303357.04
+  },
+  {
+   "nome": "Administração Regional do Gama",
+   "tipo": "orgao",
+   "pago": 11167840.86
+  },
+  {
+   "nome": "Hospital Santa Lucia S/a",
+   "tipo": "credor",
+   "pago": 11163088.12
+  },
+  {
+   "nome": "Associacao Benef Evangelica Abe",
+   "tipo": "credor",
+   "pago": 11141510.31
+  },
+  {
+   "nome": "Associação Cruz de Malta",
+   "tipo": "credor",
+   "pago": 11084161.0
+  },
+  {
+   "nome": "Pmh Produtos Medicos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 11046428.28
+  },
+  {
+   "nome": "Fresenius Kabi Brasil LTDA",
+   "tipo": "credor",
+   "pago": 10996902.57
+  },
+  {
+   "nome": "Soluções Serviços Terceirizados LTDA",
+   "tipo": "credor",
+   "pago": 10980502.28
+  },
+  {
+   "nome": "Link Card Administradora de Benefícios EIRELI",
+   "tipo": "credor",
+   "pago": 10858019.98
+  },
+  {
+   "nome": "Debrito Propaganda LTDA",
+   "tipo": "credor",
+   "pago": 10856193.73
+  },
+  {
+   "nome": "Viabrasil Mobilidade e Turísmo LTDA",
+   "tipo": "credor",
+   "pago": 10803255.12
+  },
+  {
+   "nome": "Centro de Integracao Empresa Escola Ciee",
+   "tipo": "credor",
+   "pago": 10718102.18
+  },
+  {
+   "nome": "Fundo P/a Geração de Emp. e Renda do DF - FUNGER",
+   "tipo": "orgao",
+   "pago": 10696081.65
+  },
+  {
+   "nome": "Trier Engenharia S/a",
+   "tipo": "credor",
+   "pago": 10657504.25
+  },
+  {
+   "nome": "Talentech - Tecnologia LTDA",
+   "tipo": "credor",
+   "pago": 10431065.94
+  },
+  {
+   "nome": "Fundo de Mod., Manut. e Reeq. do CBMDF - FUNCBM",
+   "tipo": "orgao",
+   "pago": 10397347.18
+  },
+  {
+   "nome": "Mardisa Veiculos S/a",
+   "tipo": "credor",
+   "pago": 10369670.0
+  },
+  {
+   "nome": "Centro de Integracao Empresa-Escola - CIEE",
+   "tipo": "credor",
+   "pago": 10139541.9
+  },
+  {
+   "nome": "Atp Tecnologia e Produtos S/a",
+   "tipo": "credor",
+   "pago": 10128534.2
+  },
+  {
+   "nome": "Associacao Adm da Dir Regl de Ensino de Taguating",
+   "tipo": "credor",
+   "pago": 10050856.77
+  },
+  {
+   "nome": "Servico Federal de Processamento de Dados - SERPRO",
+   "tipo": "credor",
+   "pago": 9997964.85
+  },
+  {
+   "nome": "Max Comércio e Serviços de Caminhões LTDA",
+   "tipo": "credor",
+   "pago": 9852175.0
+  },
+  {
+   "nome": "Murano Construcoes LTDA",
+   "tipo": "credor",
+   "pago": 9839314.54
+  },
+  {
+   "nome": "Vanerven - Soluções em Tecnologia e Teleatendiment",
+   "tipo": "credor",
+   "pago": 9834918.57
+  },
+  {
+   "nome": "Caixa Escolar da Dre de Planaltina",
+   "tipo": "credor",
+   "pago": 9801670.58
+  },
+  {
+   "nome": "Wf Construções e Incorporações LTDA",
+   "tipo": "credor",
+   "pago": 9792446.45
+  },
+  {
+   "nome": "Fundo Nacional de Saude",
+   "tipo": "credor",
+   "pago": 9657109.96
+  },
+  {
+   "nome": "Associacao de Medicos, Clinicas e Hospitais Privad",
+   "tipo": "credor",
+   "pago": 9560715.3
+  },
+  {
+   "nome": "Instituto Socio Cultural Amb e Tecnol de Proj de e",
+   "tipo": "credor",
+   "pago": 9259800.0
+  },
+  {
+   "nome": "Produtos Roche Quimicos e Farmaceuticos S a 2054",
+   "tipo": "credor",
+   "pago": 9054909.05
+  },
+  {
+   "nome": "Travel Bus LTDA",
+   "tipo": "credor",
+   "pago": 9044102.98
+  },
+  {
+   "nome": "Oliveira Transportes e Turismo LTDA",
+   "tipo": "credor",
+   "pago": 9022218.8
+  },
+  {
+   "nome": "Sinasc - Sinalização e Construção de Rodovias LTDA",
+   "tipo": "credor",
+   "pago": 8977332.42
+  },
+  {
+   "nome": "Fca Fiat Chrysler Automoveis Brasil LTDA",
+   "tipo": "credor",
+   "pago": 8810107.0
+  },
+  {
+   "nome": "Life Tecnologia e Consultoria LTDA",
+   "tipo": "credor",
+   "pago": 8796407.19
+  },
+  {
+   "nome": "Valid Solucoes S.a",
+   "tipo": "credor",
+   "pago": 8602067.46
+  },
+  {
+   "nome": "Administração Regional de Águas Claras",
+   "tipo": "orgao",
+   "pago": 8552151.16
+  },
+  {
+   "nome": "Estrutural Empreendimentos LTDA",
+   "tipo": "credor",
+   "pago": 8448121.96
+  },
+  {
+   "nome": "Administração Regional de Brazlandia",
+   "tipo": "orgao",
+   "pago": 8438710.7
+  },
+  {
+   "nome": "Associação de Apoio da Diretoria Regional de Ensin",
+   "tipo": "credor",
+   "pago": 8434119.69
+  },
+  {
+   "nome": "R Moraes Agencia de Turismo LTDA",
+   "tipo": "credor",
+   "pago": 8399352.24
+  },
+  {
+   "nome": "Administração Regional do Guará",
+   "tipo": "orgao",
+   "pago": 8363160.34
+  },
+  {
+   "nome": "White Martins Gases Industriais LTDA",
+   "tipo": "credor",
+   "pago": 8349494.9
+  },
+  {
+   "nome": "Construtora Burity LTDA",
+   "tipo": "credor",
+   "pago": 8331181.67
+  },
+  {
+   "nome": "Construtora Artec S/a",
+   "tipo": "credor",
+   "pago": 8286190.42
+  },
+  {
+   "nome": "Adtel Facilities LTDA",
+   "tipo": "credor",
+   "pago": 8261365.58
+  },
+  {
+   "nome": "Administração Regional de Sobradinho",
+   "tipo": "orgao",
+   "pago": 8225046.95
+  },
+  {
+   "nome": "Belavia Comercio e Construcoes LTDA",
+   "tipo": "credor",
+   "pago": 8221725.42
+  },
+  {
+   "nome": "Fundo de Mod., Manutenção e Reeq. da PMDF - FUNPM",
+   "tipo": "orgao",
+   "pago": 8190000.0
+  },
+  {
+   "nome": "Administração Regional de Planaltina",
+   "tipo": "orgao",
+   "pago": 8189672.59
+  },
+  {
+   "nome": "General Motors do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 8121763.3
+  },
+  {
+   "nome": "A7 Distribuidora de Medicamentos EIRELI",
+   "tipo": "credor",
+   "pago": 8050847.78
+  },
+  {
+   "nome": "Phenicia Comércio Construtora e Incorporadora LTDA",
+   "tipo": "credor",
+   "pago": 8050531.85
+  },
+  {
+   "nome": "Administração Regional do Núcleo Bandeirante",
+   "tipo": "orgao",
+   "pago": 8001978.25
+  },
+  {
+   "nome": "Dan Engenharia e Consultoria LTDA",
+   "tipo": "credor",
+   "pago": 7942786.28
+  },
+  {
+   "nome": "Cf Santos Terraplenagem - EIRELI",
+   "tipo": "credor",
+   "pago": 7895572.02
+  },
+  {
+   "nome": "Lavebras Gestão Têxteis S/a",
+   "tipo": "credor",
+   "pago": 7878259.88
+  },
+  {
+   "nome": "Cef - Programas de Desenvolvimento Urbano",
+   "tipo": "credor",
+   "pago": 7836677.92
+  },
+  {
+   "nome": "Oapnb -Obras Assistenciais Padre Natale Battezzi",
+   "tipo": "credor",
+   "pago": 7705864.8
+  },
+  {
+   "nome": "Consorcio Mpe /enfase - Sinalização",
+   "tipo": "credor",
+   "pago": 7672709.22
+  },
+  {
+   "nome": "F.b.m. Industria Farmaceutica LTDA 2062",
+   "tipo": "credor",
+   "pago": 7653936.09
+  },
+  {
+   "nome": "Administração Regional de Samambaia",
+   "tipo": "orgao",
+   "pago": 7633806.99
+  },
+  {
+   "nome": "Canon Medical Systems do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 7631150.0
+  },
+  {
+   "nome": "Casa de Ismael - Lar da Criança",
+   "tipo": "credor",
+   "pago": 7530011.3
+  },
+  {
+   "nome": "Afma Acao Social Comunitaria",
+   "tipo": "credor",
+   "pago": 7491981.48
+  },
+  {
+   "nome": "Administração Regional de Santa Maria",
+   "tipo": "orgao",
+   "pago": 7461199.9
+  },
+  {
+   "nome": "Centro Comunitario da Crianca",
+   "tipo": "credor",
+   "pago": 7232122.86
+  },
+  {
+   "nome": "Associação dos Procuradores do DF",
+   "tipo": "credor",
+   "pago": 7228825.26
+  },
+  {
+   "nome": "Vital Produtos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 7125746.79
+  },
+  {
+   "nome": "Neo Consult. e Administ. de Benefícios EIRELI EPP",
+   "tipo": "credor",
+   "pago": 7116189.11
+  },
+  {
+   "nome": "Gemalto do Brasil Cartoes e Terminais LTDA",
+   "tipo": "credor",
+   "pago": 7093980.23
+  },
+  {
+   "nome": "Cal Comercio de Alimentos EIRELI",
+   "tipo": "credor",
+   "pago": 7047754.08
+  },
+  {
+   "nome": "Davita Servicos de Nefrologia Planalto LTDA",
+   "tipo": "credor",
+   "pago": 7040015.61
+  },
+  {
+   "nome": "Corpo de Bomb. Militar do Distrito Federal - CBMDF",
+   "tipo": "orgao",
+   "pago": 7017048.62
+  },
+  {
+   "nome": "Man Latin América Ind. e Com. de Veículos LTDA",
+   "tipo": "credor",
+   "pago": 6924000.0
+  },
+  {
+   "nome": "Eli Lilly do Brasil LTDA 2062",
+   "tipo": "credor",
+   "pago": 6893740.0
+  },
+  {
+   "nome": "Epccon Construcoes S.a",
+   "tipo": "credor",
+   "pago": 6864386.63
+  },
+  {
+   "nome": "Caixa Escolar da Coordenacao Reg. de Ensino de Sam",
+   "tipo": "credor",
+   "pago": 6859035.97
+  },
+  {
+   "nome": "Braz & Braz LTDA",
+   "tipo": "credor",
+   "pago": 6835098.08
+  },
+  {
+   "nome": "Inova Comunicacoes e Sistemas LTDA EPP",
+   "tipo": "credor",
+   "pago": 6829323.34
+  },
+  {
+   "nome": "Fiotec-Fundacao para Desenvolvimento Cientifico e",
+   "tipo": "credor",
+   "pago": 6685119.09
+  },
+  {
+   "nome": "Baumer S/a",
+   "tipo": "credor",
+   "pago": 6654569.84
+  },
+  {
+   "nome": "Labinbraz Comercial LTDA",
+   "tipo": "credor",
+   "pago": 6644836.71
+  },
+  {
+   "nome": "Costa Camargo Comercio de Produtos Hospitalares Lt",
+   "tipo": "credor",
+   "pago": 6589101.93
+  },
+  {
+   "nome": "Litoral Pescados LTDA",
+   "tipo": "credor",
+   "pago": 6583810.0
+  },
+  {
+   "nome": "Daten Tecnologia LTDA",
+   "tipo": "credor",
+   "pago": 6470519.0
+  },
+  {
+   "nome": "Lar e Educandario Nossa Senhora Monte Serrat",
+   "tipo": "credor",
+   "pago": 6435744.2
+  },
+  {
+   "nome": "Mi Montreal Informática LTDA",
+   "tipo": "credor",
+   "pago": 6425712.88
+  },
+  {
+   "nome": "Cotasa Construções, Terraplenagem e Saneamentos Lt",
+   "tipo": "credor",
+   "pago": 6407660.58
+  },
+  {
+   "nome": "Lar da Criança Padre Cícero",
+   "tipo": "credor",
+   "pago": 6382856.04
+  },
+  {
+   "nome": "Tangara Importadora e Exportadora SA",
+   "tipo": "credor",
+   "pago": 6378252.2
+  },
+  {
+   "nome": "Fresenius Hemocare Brasil Ltda. 2062",
+   "tipo": "credor",
+   "pago": 6338187.95
+  },
+  {
+   "nome": "Construrban Logística Ambiental LTDA",
+   "tipo": "credor",
+   "pago": 6327402.02
+  },
+  {
+   "nome": "Institutum Pax Et Vitae",
+   "tipo": "credor",
+   "pago": 6326233.44
+  },
+  {
+   "nome": "Ecoterra Serviços de Limpeza LTDA",
+   "tipo": "credor",
+   "pago": 6310149.84
+  },
+  {
+   "nome": "Biometrix Diagnostica LTDA 2062",
+   "tipo": "credor",
+   "pago": 6241798.96
+  },
+  {
+   "nome": "Servico Social da Industria Departamento Regional",
+   "tipo": "credor",
+   "pago": 6231258.25
+  },
+  {
+   "nome": "Sanofi Medley Farmaceutica LTDA",
+   "tipo": "credor",
+   "pago": 6196640.62
+  },
+  {
+   "nome": "Oi S/a. - em Recuperacao Judicial",
+   "tipo": "credor",
+   "pago": 6195193.79
+  },
+  {
+   "nome": "Belbi Comercio, Importacao e Exportacao Comercial",
+   "tipo": "credor",
+   "pago": 6185639.14
+  },
+  {
+   "nome": "Caixa Economica Federal",
+   "tipo": "credor",
+   "pago": 6081088.04
+  },
+  {
+   "nome": "Administração Regional de São Sebastião",
+   "tipo": "orgao",
+   "pago": 6050627.21
+  },
+  {
+   "nome": "Sefix - Gestao de Profissionais EIRELI",
+   "tipo": "credor",
+   "pago": 6023758.76
+  },
+  {
+   "nome": "Associacao de Apoio a Coordenacao Regional de Ensi",
+   "tipo": "credor",
+   "pago": 5992309.72
+  },
+  {
+   "nome": "Cirurgica Sao Bernardo LTDA",
+   "tipo": "credor",
+   "pago": 5975063.29
+  },
+  {
+   "nome": "Vila Rica Engenharia EIRELI",
+   "tipo": "credor",
+   "pago": 5951736.55
+  },
+  {
+   "nome": "Jardim Botânico de Brasília",
+   "tipo": "orgao",
+   "pago": 5931022.67
+  },
+  {
+   "nome": "Administração Regional do Jardim Botânico",
+   "tipo": "orgao",
+   "pago": 5876489.79
+  },
+  {
+   "nome": "Msf Serviços Médicos 215df EIRELI",
+   "tipo": "credor",
+   "pago": 5875145.12
+  },
+  {
+   "nome": "Claro S.a",
+   "tipo": "credor",
+   "pago": 5768309.53
+  },
+  {
+   "nome": "Tribunal Regional do Trabalho da 10 Regiao",
+   "tipo": "credor",
+   "pago": 5767045.53
+  },
+  {
+   "nome": "Ste Serviços Tecnicos de Engenharia S/a",
+   "tipo": "credor",
+   "pago": 5746975.19
+  },
+  {
+   "nome": "Gabinete do Vice-Governador do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 5722579.79
+  },
+  {
+   "nome": "Assistencia Social Casa Azul",
+   "tipo": "credor",
+   "pago": 5670662.5
+  },
+  {
+   "nome": "Instituto Vitoria- Regia para o Desenvolvimento Hu",
+   "tipo": "credor",
+   "pago": 5669064.36
+  },
+  {
+   "nome": "Quality Aluguel de Veiculos S.a",
+   "tipo": "credor",
+   "pago": 5633667.25
+  },
+  {
+   "nome": "Arquivo Público do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 5623021.94
+  },
+  {
+   "nome": "Associacao de Apoio a Diretoria Regional de Ensino",
+   "tipo": "credor",
+   "pago": 5540292.14
+  },
+  {
+   "nome": "Fundo de Modernização e Reapar. da Adm. Fazendária",
+   "tipo": "orgao",
+   "pago": 5534754.18
+  },
+  {
+   "nome": "Panavideo Tecnologia Eletronica LTDA",
+   "tipo": "credor",
+   "pago": 5489204.61
+  },
+  {
+   "nome": "Perkons S/a",
+   "tipo": "credor",
+   "pago": 5489204.59
+  },
+  {
+   "nome": "Brakko Comercio e Importacao LTDA",
+   "tipo": "credor",
+   "pago": 5451019.39
+  },
+  {
+   "nome": "Sociedade Espirita de Amparo ao Menor Casa do Cami",
+   "tipo": "credor",
+   "pago": 5433026.25
+  },
+  {
+   "nome": "Apollo Materiais Medico Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 5410414.6
+  },
+  {
+   "nome": "Administração Regional do Riacho Fundo",
+   "tipo": "orgao",
+   "pago": 5391106.09
+  },
+  {
+   "nome": "Engemil Engenharia Empreendimentos Manutencao e In",
+   "tipo": "credor",
+   "pago": 5377462.41
+  },
+  {
+   "nome": "Caixa Escolar da Coordenacao Regional de Ensino do",
+   "tipo": "credor",
+   "pago": 5363914.6
+  },
+  {
+   "nome": "Dl Distribuidora de Medicamentos EIRELI",
+   "tipo": "credor",
+   "pago": 5339357.94
+  },
+  {
+   "nome": "Ticket Soluções Hdfgt S.a",
+   "tipo": "credor",
+   "pago": 5330688.22
+  },
+  {
+   "nome": "Davita Serviços de Nefrologia Pacini LTDA",
+   "tipo": "credor",
+   "pago": 5313208.83
+  },
+  {
+   "nome": "Instituto Campus Party",
+   "tipo": "credor",
+   "pago": 5277134.35
+  },
+  {
+   "nome": "Sociedade do Amor em Ação",
+   "tipo": "credor",
+   "pago": 5211696.0
+  },
+  {
+   "nome": "Gps Transportes LTDA ME",
+   "tipo": "credor",
+   "pago": 5157542.13
+  },
+  {
+   "nome": "Mpa Construções e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 5144484.08
+  },
+  {
+   "nome": "Administração Regional do Lago Norte",
+   "tipo": "orgao",
+   "pago": 5116717.94
+  },
+  {
+   "nome": "Hotelzinho São Vicente de Paulo",
+   "tipo": "credor",
+   "pago": 5094622.11
+  },
+  {
+   "nome": "Janssen-Cilag Farmaceutica LTDA 2062",
+   "tipo": "credor",
+   "pago": 5080829.51
+  },
+  {
+   "nome": "Politecnica Saude EIRELI ME",
+   "tipo": "credor",
+   "pago": 5066309.55
+  },
+  {
+   "nome": "Air Liquide Brasil LTDA",
+   "tipo": "credor",
+   "pago": 5002511.42
+  },
+  {
+   "nome": "Ebf Industria, Comercio e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 4997177.52
+  },
+  {
+   "nome": "Intersystems do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 4980000.0
+  },
+  {
+   "nome": "Vega Empresa de Serviços Gerais LTDA",
+   "tipo": "credor",
+   "pago": 4953390.36
+  },
+  {
+   "nome": "Fundo Penitenciário do DF - FUNPDF",
+   "tipo": "orgao",
+   "pago": 4942911.55
+  },
+  {
+   "nome": "Strata Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 4897783.45
+  },
+  {
+   "nome": "Dell Computadores do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 4873495.0
+  },
+  {
+   "nome": "Amil Assistencia Medica Internacional S/a",
+   "tipo": "credor",
+   "pago": 4870836.03
+  },
+  {
+   "nome": "Gravia Industria de Perfilados de Aco LTDA",
+   "tipo": "credor",
+   "pago": 4843310.68
+  },
+  {
+   "nome": "Biohosp Produtos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 4809503.36
+  },
+  {
+   "nome": "Ball Beverage Can South America S.a",
+   "tipo": "credor",
+   "pago": 4788348.33
+  },
+  {
+   "nome": "Administração Regional de Vicente Pires",
+   "tipo": "orgao",
+   "pago": 4782700.16
+  },
+  {
+   "nome": "Fndct - Fundo Nacional de Desenvol Cient e Tecnol",
+   "tipo": "credor",
+   "pago": 4676350.37
+  },
+  {
+   "nome": "Administração Regional da Candangolândia",
+   "tipo": "orgao",
+   "pago": 4645766.36
+  },
+  {
+   "nome": "Knc Medicina Diagnóstica LTDA",
+   "tipo": "credor",
+   "pago": 4619029.8
+  },
+  {
+   "nome": "Globalizacao Empresa de Servicos Gerais e Tecnolog",
+   "tipo": "credor",
+   "pago": 4597995.24
+  },
+  {
+   "nome": "Zepim Seguranca e Vigilancia EIRELI",
+   "tipo": "credor",
+   "pago": 4586574.38
+  },
+  {
+   "nome": "Prm Serviços e Mão de Obra Especializada EIRELI",
+   "tipo": "credor",
+   "pago": 4537951.3
+  },
+  {
+   "nome": "Administração Regional do Cruzeiro",
+   "tipo": "orgao",
+   "pago": 4510751.03
+  },
+  {
+   "nome": "Caixa Escolar da Dre de Santa Maria",
+   "tipo": "credor",
+   "pago": 4464963.18
+  },
+  {
+   "nome": "Administração Regional do Recanto das Emas",
+   "tipo": "orgao",
+   "pago": 4435712.89
+  },
+  {
+   "nome": "Agencia Brasileira de Desenvolvimento Industrial -",
+   "tipo": "credor",
+   "pago": 4410370.65
+  },
+  {
+   "nome": "Jd Construções e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 4403504.07
+  },
+  {
+   "nome": "Digidata Consultoria e Serviços de Processamento D",
+   "tipo": "credor",
+   "pago": 4383924.4
+  },
+  {
+   "nome": "Mercantil Barreto com de Prod Hospitalar",
+   "tipo": "credor",
+   "pago": 4380342.63
+  },
+  {
+   "nome": "União Química Farmacêutica Nacional S/a",
+   "tipo": "credor",
+   "pago": 4344782.65
+  },
+  {
+   "nome": "Hot Cozinha Industrial LTDA",
+   "tipo": "credor",
+   "pago": 4298053.68
+  },
+  {
+   "nome": "Combrasen - Companhia Brasileira de Solucoes em En",
+   "tipo": "credor",
+   "pago": 4276755.54
+  },
+  {
+   "nome": "Tecnolta Equipamentos Eletronicos LTDA",
+   "tipo": "credor",
+   "pago": 4273288.35
+  },
+  {
+   "nome": "Jbs S/a",
+   "tipo": "credor",
+   "pago": 4239076.01
+  },
+  {
+   "nome": "Especialy Terceirização EIRELI",
+   "tipo": "credor",
+   "pago": 4225402.11
+  },
+  {
+   "nome": "Sarkis Empreendimentos LTDA",
+   "tipo": "credor",
+   "pago": 4211824.6
+  },
+  {
+   "nome": "Inst Inclusao de Desen e Promocao Social",
+   "tipo": "credor",
+   "pago": 4191207.4
+  },
+  {
+   "nome": "Administração Regional do Lago Sul",
+   "tipo": "orgao",
+   "pago": 4160630.1
+  },
+  {
+   "nome": "Cqo Construtora Queiroz Oliveira LTDA-EPP",
+   "tipo": "credor",
+   "pago": 4153233.77
+  },
+  {
+   "nome": "Servico Nacional de Aprendizagem Industrial Depart",
+   "tipo": "credor",
+   "pago": 4085550.0
+  },
+  {
+   "nome": "Fundo Antidrogas do Distrito Federal - FUNPAD",
+   "tipo": "orgao",
+   "pago": 4037000.0
+  },
+  {
+   "nome": "Distribuidora Brasil Cml de Produtos Medicos Hospi",
+   "tipo": "credor",
+   "pago": 3995234.33
+  },
+  {
+   "nome": "Sollar Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 3992725.93
+  },
+  {
+   "nome": "Regius Sociedade Civil de Previdencia Privada",
+   "tipo": "credor",
+   "pago": 3989995.24
+  },
+  {
+   "nome": "Utilab Comercio Atacadista de Produtos Medico Hosp",
+   "tipo": "credor",
+   "pago": 3959188.32
+  },
+  {
+   "nome": "Novafarma Industria Farmaceutica LTDA 2062",
+   "tipo": "credor",
+   "pago": 3952759.1
+  },
+  {
+   "nome": "Casa Transitoria de Brasilia",
+   "tipo": "credor",
+   "pago": 3944497.33
+  },
+  {
+   "nome": "Infoshot Serviços Soluções em T.i. LTDA",
+   "tipo": "credor",
+   "pago": 3929365.9
+  },
+  {
+   "nome": "Associacao Nac. de Clinicos Vet. de Peq. Animais",
+   "tipo": "credor",
+   "pago": 3920640.47
+  },
+  {
+   "nome": "Antibioticos do Brasil Ltda. 2062",
+   "tipo": "credor",
+   "pago": 3899441.65
+  },
+  {
+   "nome": "Investicar Veiculos LTDA EPP",
+   "tipo": "credor",
+   "pago": 3895899.59
+  },
+  {
+   "nome": "Administração Regional do Sudoeste/octogonal",
+   "tipo": "orgao",
+   "pago": 3814842.03
+  },
+  {
+   "nome": "Vila do Pequenino Jesus",
+   "tipo": "credor",
+   "pago": 3803057.01
+  },
+  {
+   "nome": "Revvity do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 3792743.99
+  },
+  {
+   "nome": "Encom Energia e Comercio LTDA",
+   "tipo": "credor",
+   "pago": 3778040.62
+  },
+  {
+   "nome": "Cristalia Produtos Quimicos Farmaceuticos LTDA",
+   "tipo": "credor",
+   "pago": 3743410.21
+  },
+  {
+   "nome": "Instituto Integridade",
+   "tipo": "credor",
+   "pago": 3730574.42
+  },
+  {
+   "nome": "Civil Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 3706107.8
+  },
+  {
+   "nome": "Clinica de Nefrologia Renal Vida LTDA",
+   "tipo": "credor",
+   "pago": 3656187.76
+  },
+  {
+   "nome": "Coloplast do Brasil Ltda. 2062",
+   "tipo": "credor",
+   "pago": 3654531.8
+  },
+  {
+   "nome": "Nds Distribuidora de Medicamentos LTDA",
+   "tipo": "credor",
+   "pago": 3630238.16
+  },
+  {
+   "nome": "Sociedade Civil Memorial Juscelino Kubitschek",
+   "tipo": "credor",
+   "pago": 3616000.0
+  },
+  {
+   "nome": "Ipcb- Instituto de Producao Socioeducativo e Cultu",
+   "tipo": "credor",
+   "pago": 3599093.27
+  },
+  {
+   "nome": "Grifols Brasil LTDA 2062",
+   "tipo": "credor",
+   "pago": 3593284.59
+  },
+  {
+   "nome": "Nephron Brasilia Servicos Medicos LTDA",
+   "tipo": "credor",
+   "pago": 3586414.53
+  },
+  {
+   "nome": "Hospital Maria Auxiliadora S/a",
+   "tipo": "credor",
+   "pago": 3566666.76
+  },
+  {
+   "nome": "Weg Equipamentos Elétricos S/a",
+   "tipo": "credor",
+   "pago": 3557368.8
+  },
+  {
+   "nome": "Climatica Engenharia EIRELI",
+   "tipo": "credor",
+   "pago": 3557089.35
+  },
+  {
+   "nome": "Administração Regional do Paranoá",
+   "tipo": "orgao",
+   "pago": 3556000.54
+  },
+  {
+   "nome": "Cdl Engenharia de Montagens LTDA",
+   "tipo": "credor",
+   "pago": 3543780.1
+  },
+  {
+   "nome": "Servico Social da Industria",
+   "tipo": "credor",
+   "pago": 3540069.84
+  },
+  {
+   "nome": "B2br Business To Business Informatica do Brasil Lt",
+   "tipo": "credor",
+   "pago": 3520066.56
+  },
+  {
+   "nome": "União Química Farmaceutica Nacional S/a",
+   "tipo": "credor",
+   "pago": 3491323.45
+  },
+  {
+   "nome": "Administração Regional do Park Way",
+   "tipo": "orgao",
+   "pago": 3491075.52
+  },
+  {
+   "nome": "Emibm Engenharia e Inovacao LTDA",
+   "tipo": "credor",
+   "pago": 3488616.85
+  },
+  {
+   "nome": "Connecta - Servicos Graficos e Distribuicao LTDA",
+   "tipo": "credor",
+   "pago": 3485903.05
+  },
+  {
+   "nome": "Plan Comercial e Serviços LTDA EPP",
+   "tipo": "credor",
+   "pago": 3480000.0
+  },
+  {
+   "nome": "Administração Regional da Fercal - Ra Xxxi",
+   "tipo": "orgao",
+   "pago": 3475941.26
+  },
+  {
+   "nome": "Belfort Gerenciamento de Resíduos LTDA",
+   "tipo": "credor",
+   "pago": 3466609.33
+  },
+  {
+   "nome": "Soltec Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 3466165.72
+  },
+  {
+   "nome": "Engix Construcoes e Servicos LTDA ME",
+   "tipo": "credor",
+   "pago": 3446338.68
+  },
+  {
+   "nome": "Somovi Representações Comerciais LTDA - ME",
+   "tipo": "credor",
+   "pago": 3432614.4
+  },
+  {
+   "nome": "Sferas Construções & Empreendimentos LTDA",
+   "tipo": "credor",
+   "pago": 3425882.51
+  },
+  {
+   "nome": "Comunidade Evangelica de Confissao Luterana de Bra",
+   "tipo": "credor",
+   "pago": 3415215.42
+  },
+  {
+   "nome": "Siemens Healthcare Diagnosticos LTDA",
+   "tipo": "credor",
+   "pago": 3409820.6
+  },
+  {
+   "nome": "Poli Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 3405459.77
+  },
+  {
+   "nome": "Logo It S/a",
+   "tipo": "credor",
+   "pago": 3405094.32
+  },
+  {
+   "nome": "Laboratorios Pfizer LTDA",
+   "tipo": "credor",
+   "pago": 3403338.4
+  },
+  {
+   "nome": "Sabor Essencial Industria e Comercio de Alimentos",
+   "tipo": "credor",
+   "pago": 3371692.03
+  },
+  {
+   "nome": "Associação de Apoio a Dre do Nucleo Bandeirante",
+   "tipo": "credor",
+   "pago": 3357939.41
+  },
+  {
+   "nome": "Topocart Topografia Engenharia e Aerolevantamentos",
+   "tipo": "credor",
+   "pago": 3330160.07
+  },
+  {
+   "nome": "Prodiet Nutrição Clinica LTDA",
+   "tipo": "credor",
+   "pago": 3323823.68
+  },
+  {
+   "nome": "Instituto Alvorada Brasil de Arte Cultura Comunica",
+   "tipo": "credor",
+   "pago": 3300000.0
+  },
+  {
+   "nome": "Administração Regional Setor Compl. Ind. e Abast",
+   "tipo": "orgao",
+   "pago": 3298808.44
+  },
+  {
+   "nome": "Ministerio da Justiça",
+   "tipo": "credor",
+   "pago": 3293858.54
+  },
+  {
+   "nome": "Industrias Rossi Eletromecanica EIRELI",
+   "tipo": "credor",
+   "pago": 3268826.44
+  },
+  {
+   "nome": "Fundo de Saúde do Corpo de Bombeiros",
+   "tipo": "orgao",
+   "pago": 3258580.19
+  },
+  {
+   "nome": "Lm Farma Industria e Comercio LTDA 2062",
+   "tipo": "credor",
+   "pago": 3256254.23
+  },
+  {
+   "nome": "Associacao Administrativa da Coordenacao Regional",
+   "tipo": "credor",
+   "pago": 3211450.01
+  },
+  {
+   "nome": "Softplan Planejamento e Sistemas LTDA",
+   "tipo": "credor",
+   "pago": 3209779.72
+  },
+  {
+   "nome": "Gráfica e Editora Movimento LTDA",
+   "tipo": "credor",
+   "pago": 3198147.28
+  },
+  {
+   "nome": "Indt - Instituto de Desenvolvimento Tecnológico",
+   "tipo": "credor",
+   "pago": 3187545.45
+  },
+  {
+   "nome": "Empresa Brasileira de Engenharia de Infraestrutura",
+   "tipo": "credor",
+   "pago": 3168749.67
+  },
+  {
+   "nome": "Casa do Candango",
+   "tipo": "credor",
+   "pago": 3164244.0
+  },
+  {
+   "nome": "Fundo Constitucional do Distrito Federal - FCDF",
+   "tipo": "credor",
+   "pago": 3157869.34
+  },
+  {
+   "nome": "Associacao de Apoio a Diretoria Regional de Ensino",
+   "tipo": "credor",
+   "pago": 3147927.58
+  },
+  {
+   "nome": "Juiz de Fora Empresa de Vigilância LTDA",
+   "tipo": "credor",
+   "pago": 3135667.76
+  },
+  {
+   "nome": "Multpaper Distribuidora de Papeis LTDA",
+   "tipo": "credor",
+   "pago": 3123472.65
+  },
+  {
+   "nome": "Betta Instalacao Manutencao e Comercio LTDA",
+   "tipo": "credor",
+   "pago": 3098635.1
+  },
+  {
+   "nome": "Administração Regional do Riacho Fundo Ii",
+   "tipo": "orgao",
+   "pago": 3086006.55
+  },
+  {
+   "nome": "Roberto Bezerra de Melo EPP",
+   "tipo": "credor",
+   "pago": 3084000.0
+  },
+  {
+   "nome": "Projeto Socio-Educativo Santa Luzia",
+   "tipo": "credor",
+   "pago": 3071175.0
+  },
+  {
+   "nome": "Secretaria de Planejamento, Orçamento e Gestão",
+   "tipo": "orgao",
+   "pago": 3069640.34
+  },
+  {
+   "nome": "Assoc de Apoio a Dre do Guará",
+   "tipo": "credor",
+   "pago": 3037804.08
+  },
+  {
+   "nome": "J Macedo Pereira-ME",
+   "tipo": "credor",
+   "pago": 3006974.84
+  },
+  {
+   "nome": "Wm Paisagismo, Urbanismo e Comercio EIRELI ME",
+   "tipo": "credor",
+   "pago": 2998885.29
+  },
+  {
+   "nome": "Eliseu Kopp & Cia LTDA",
+   "tipo": "credor",
+   "pago": 2989748.49
+  },
+  {
+   "nome": "Consórcio Via Service DF",
+   "tipo": "credor",
+   "pago": 2983368.64
+  },
+  {
+   "nome": "Administração Regional de Sobradinho Ii",
+   "tipo": "orgao",
+   "pago": 2979965.45
+  },
+  {
+   "nome": "Jjpp Construtora LTDA",
+   "tipo": "credor",
+   "pago": 2977123.53
+  },
+  {
+   "nome": "A Popular Cestas Básicas de Alimentos EIRELI",
+   "tipo": "credor",
+   "pago": 2970000.0
+  },
+  {
+   "nome": "Hotel Phenicia LTDA",
+   "tipo": "credor",
+   "pago": 2941432.96
+  },
+  {
+   "nome": "Sos Tecnologia e Gestão da Informação LTDA - EPP",
+   "tipo": "credor",
+   "pago": 2920341.43
+  },
+  {
+   "nome": "Accord Farmacêutica LTDA",
+   "tipo": "credor",
+   "pago": 2913399.16
+  },
+  {
+   "nome": "Tva Construção LTDA",
+   "tipo": "credor",
+   "pago": 2909126.47
+  },
+  {
+   "nome": "Bk Consultoria e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 2902688.98
+  },
+  {
+   "nome": "Administração Regional do Itapoã",
+   "tipo": "orgao",
+   "pago": 2881928.18
+  },
+  {
+   "nome": "World Center Comercio Importacao e Exportacao LTDA",
+   "tipo": "credor",
+   "pago": 2875040.0
+  },
+  {
+   "nome": "Fison Comercio e Representacao de Moveis LTDA",
+   "tipo": "credor",
+   "pago": 2864899.0
+  },
+  {
+   "nome": "Gran Prime Desenvolvimento e Educacao EIRELI",
+   "tipo": "credor",
+   "pago": 2854800.0
+  },
+  {
+   "nome": "Laboratório Sabin de Análises Clínicas S.a",
+   "tipo": "credor",
+   "pago": 2852104.96
+  },
+  {
+   "nome": "Instituto de Educação, Esport, Cultura e Artes Pop",
+   "tipo": "credor",
+   "pago": 2835114.64
+  },
+  {
+   "nome": "Servico Nacional de Aprendizagem Industrial-Senai",
+   "tipo": "credor",
+   "pago": 2832055.8
+  },
+  {
+   "nome": "Avantia Tecnologia e Engenharia S/a",
+   "tipo": "credor",
+   "pago": 2796299.31
+  },
+  {
+   "nome": "Coobrataete Transportes e Turismo do DF LTDA",
+   "tipo": "credor",
+   "pago": 2785199.1
+  },
+  {
+   "nome": "Centro Médico de Check Up LTDA",
+   "tipo": "credor",
+   "pago": 2771238.98
+  },
+  {
+   "nome": "Coss Construções LTDA",
+   "tipo": "credor",
+   "pago": 2758660.25
+  },
+  {
+   "nome": "Laboratórios B Braun S/a",
+   "tipo": "credor",
+   "pago": 2752094.8
+  },
+  {
+   "nome": "Methabio Farmacêutica do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 2740375.79
+  },
+  {
+   "nome": "Mg Terceirização de Serviços LTDA",
+   "tipo": "credor",
+   "pago": 2738328.67
+  },
+  {
+   "nome": "Confederação Brasileira de Judô",
+   "tipo": "credor",
+   "pago": 2730687.01
+  },
+  {
+   "nome": "Ar Empreendimentos Participacoes e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 2720814.65
+  },
+  {
+   "nome": "Valid Solucoes S a",
+   "tipo": "credor",
+   "pago": 2719535.57
+  },
+  {
+   "nome": "Urso Branco Serviços de Instalações e Manutenções",
+   "tipo": "credor",
+   "pago": 2712090.82
+  },
+  {
+   "nome": "Sanecon Saneamento e Construção Civil EIRELI",
+   "tipo": "credor",
+   "pago": 2711520.05
+  },
+  {
+   "nome": "Administração Regional Setor Ind. e Abastecimento",
+   "tipo": "orgao",
+   "pago": 2689638.66
+  },
+  {
+   "nome": "Cbv Centro Brasileiro da Visao S.a",
+   "tipo": "credor",
+   "pago": 2659307.13
+  },
+  {
+   "nome": "Atlântico Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 2652018.21
+  },
+  {
+   "nome": "Jdr Services LTDA ME",
+   "tipo": "credor",
+   "pago": 2651214.39
+  },
+  {
+   "nome": "Congregacao Irmas Oblatas do Menino Jesus",
+   "tipo": "credor",
+   "pago": 2629954.6
+  },
+  {
+   "nome": "Lar de São Jose",
+   "tipo": "credor",
+   "pago": 2629016.87
+  },
+  {
+   "nome": "Brasilia Medico Hospitalar LTDA - EPP",
+   "tipo": "credor",
+   "pago": 2622366.41
+  },
+  {
+   "nome": "Unique Distribuidora de Medicamentos EIRELI",
+   "tipo": "credor",
+   "pago": 2622156.66
+  },
+  {
+   "nome": "Comlab Partes e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 2615829.36
+  },
+  {
+   "nome": "Gasball Armazenadora e Distribuidora LTDA 2062",
+   "tipo": "credor",
+   "pago": 2610862.23
+  },
+  {
+   "nome": "Instituto de Radioterapia de Taguatinga LTDA",
+   "tipo": "credor",
+   "pago": 2605530.77
+  },
+  {
+   "nome": "Associacao Medica de Assistencia Integrada",
+   "tipo": "credor",
+   "pago": 2598475.08
+  },
+  {
+   "nome": "Baxter Hospitalar LTDA",
+   "tipo": "credor",
+   "pago": 2579580.7
+  },
+  {
+   "nome": "Converge Data Tecnologia da Informação LTDA",
+   "tipo": "credor",
+   "pago": 2568800.0
+  },
+  {
+   "nome": "Qualitech Terceirização LTDA",
+   "tipo": "credor",
+   "pago": 2544419.07
+  },
+  {
+   "nome": "Torino Informática LTDA",
+   "tipo": "credor",
+   "pago": 2534310.0
+  },
+  {
+   "nome": "Hpe Automotores do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 2518200.0
+  },
+  {
+   "nome": "Administração Regional do Varjão",
+   "tipo": "orgao",
+   "pago": 2516935.41
+  },
+  {
+   "nome": "True Change Tecnologia LTDA",
+   "tipo": "credor",
+   "pago": 2514549.0
+  },
+  {
+   "nome": "Construções Acnt LTDA",
+   "tipo": "credor",
+   "pago": 2505888.0
+  },
+  {
+   "nome": "Fabio Jose Galvao dos Santos ME",
+   "tipo": "credor",
+   "pago": 2499999.79
+  },
+  {
+   "nome": "Central It Tecnologia da Informação S.a",
+   "tipo": "credor",
+   "pago": 2480692.43
+  },
+  {
+   "nome": "Wr Comercial de Alimentos e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 2479879.73
+  },
+  {
+   "nome": "Hospital Santa Helena S/a",
+   "tipo": "credor",
+   "pago": 2467746.25
+  },
+  {
+   "nome": "Coordenação Geral de Gestão de Pessoas-Mf",
+   "tipo": "credor",
+   "pago": 2464963.79
+  },
+  {
+   "nome": "Exact Clean Serviços LTDA",
+   "tipo": "credor",
+   "pago": 2462026.37
+  },
+  {
+   "nome": "Construtora Anhanguera LTDA",
+   "tipo": "credor",
+   "pago": 2447845.94
+  },
+  {
+   "nome": "Olympus Optical do Brasil Ltda. 2062",
+   "tipo": "credor",
+   "pago": 2422160.0
+  },
+  {
+   "nome": "Bsb Medical Assistencia Tecnica e Comercio de Equi",
+   "tipo": "credor",
+   "pago": 2412282.48
+  },
+  {
+   "nome": "Shox do Brasil Construcoes LTDA",
+   "tipo": "credor",
+   "pago": 2407991.27
+  },
+  {
+   "nome": "Transmonici Transporte e Turismo LTDA- ME",
+   "tipo": "credor",
+   "pago": 2394626.37
+  },
+  {
+   "nome": "Impar Construções LTDA",
+   "tipo": "credor",
+   "pago": 2371416.14
+  },
+  {
+   "nome": "Obras das Filhas do Amor de Jesus",
+   "tipo": "credor",
+   "pago": 2362276.32
+  },
+  {
+   "nome": "Cinnanti Arquitetura e Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 2352035.61
+  },
+  {
+   "nome": "Sulmedic Comercio de Medicamentos LTDA",
+   "tipo": "credor",
+   "pago": 2346013.94
+  },
+  {
+   "nome": "Construteq Construcoes e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 2323826.56
+  },
+  {
+   "nome": "Frioli Distribucao LTDA",
+   "tipo": "credor",
+   "pago": 2307860.27
+  },
+  {
+   "nome": "Santa Fe Lanternagem e Pintura LTDA",
+   "tipo": "credor",
+   "pago": 2289815.04
+  },
+  {
+   "nome": "Haiael Comercial EIRELI",
+   "tipo": "credor",
+   "pago": 2282124.0
+  },
+  {
+   "nome": "Apaed-Associacao de Pais e Amigos dos Exc e Defici",
+   "tipo": "credor",
+   "pago": 2273010.21
+  },
+  {
+   "nome": "Instituto Rosa dos Ventos de Arte, Cultura e Cidad",
+   "tipo": "credor",
+   "pago": 2256607.98
+  },
+  {
+   "nome": "Nacional Comercial Hospitalar S.a",
+   "tipo": "credor",
+   "pago": 2254901.8
+  },
+  {
+   "nome": "Instituto Lucimar Malaquias",
+   "tipo": "credor",
+   "pago": 2253757.25
+  },
+  {
+   "nome": "Edilson Januario Teixeira -ME",
+   "tipo": "credor",
+   "pago": 2244793.42
+  },
+  {
+   "nome": "Apae Associacao de Pais e Amigos dos Excepcionais",
+   "tipo": "credor",
+   "pago": 2241854.68
+  },
+  {
+   "nome": "Gravia Industria de Perfilados de Aço LTDA",
+   "tipo": "credor",
+   "pago": 2230832.49
+  },
+  {
+   "nome": "Ministério da Fazenda",
+   "tipo": "credor",
+   "pago": 2222800.99
+  },
+  {
+   "nome": "Associação Traços de Comunicação e Cultura",
+   "tipo": "credor",
+   "pago": 2216682.1
+  },
+  {
+   "nome": "Vibra Energia S-A",
+   "tipo": "credor",
+   "pago": 2199670.46
+  },
+  {
+   "nome": "Instituto Eleva",
+   "tipo": "credor",
+   "pago": 2199213.57
+  },
+  {
+   "nome": "Ems S/a",
+   "tipo": "credor",
+   "pago": 2199041.0
+  },
+  {
+   "nome": "Aaz Comercial LTDA",
+   "tipo": "credor",
+   "pago": 2196001.97
+  },
+  {
+   "nome": "Bk Engenharia e Metrologia LTDA",
+   "tipo": "credor",
+   "pago": 2193928.96
+  },
+  {
+   "nome": "Pastificio Selmi S/a",
+   "tipo": "credor",
+   "pago": 2191543.81
+  },
+  {
+   "nome": "Stylos Engenharia S/a",
+   "tipo": "credor",
+   "pago": 2182218.7
+  },
+  {
+   "nome": "Fundacao de Empreendimentos Cientificos e Tecnolog",
+   "tipo": "credor",
+   "pago": 2178239.25
+  },
+  {
+   "nome": "Geolab Industria Farmaceutica S/a 2054",
+   "tipo": "credor",
+   "pago": 2166645.57
+  },
+  {
+   "nome": "Cirurgica Fernandes - Comercio de Materiais Cirurg",
+   "tipo": "credor",
+   "pago": 2163418.46
+  },
+  {
+   "nome": "Comercial Jsm Produtos Agropecuários LTDA",
+   "tipo": "credor",
+   "pago": 2162588.05
+  },
+  {
+   "nome": "Excimer Tecnologia, Com. e Assist. de Equip. Medic",
+   "tipo": "credor",
+   "pago": 2162132.51
+  },
+  {
+   "nome": "Pregweb LTDA-ME",
+   "tipo": "credor",
+   "pago": 2159000.0
+  },
+  {
+   "nome": "Transcodil Transporte e Comercio de Diesel LTDA",
+   "tipo": "credor",
+   "pago": 2153400.0
+  },
+  {
+   "nome": "Serra Bonita Imoveis LTDA",
+   "tipo": "credor",
+   "pago": 2144639.72
+  },
+  {
+   "nome": "Gsk Produtos Laboratoriais LTDA",
+   "tipo": "credor",
+   "pago": 2138598.72
+  },
+  {
+   "nome": "Associaçao Amigos do Futuro",
+   "tipo": "credor",
+   "pago": 2136820.23
+  },
+  {
+   "nome": "Comercial Valfarma EIRELI",
+   "tipo": "credor",
+   "pago": 2124859.42
+  },
+  {
+   "nome": "Goldi Serviços e Administração LTDA - EPP",
+   "tipo": "credor",
+   "pago": 2114715.52
+  },
+  {
+   "nome": "Hospital Regional de Taguatinga",
+   "tipo": "credor",
+   "pago": 2103340.83
+  },
+  {
+   "nome": "Distrital Medico Hospitalar LTDA - ME",
+   "tipo": "credor",
+   "pago": 2099968.65
+  },
+  {
+   "nome": "Support Produtos Nutricionais LTDA",
+   "tipo": "credor",
+   "pago": 2097023.8
+  },
+  {
+   "nome": "Universidade Patativa do Assare",
+   "tipo": "credor",
+   "pago": 2075688.24
+  },
+  {
+   "nome": "Winner Indústria de Descartáveis LTDA EPP",
+   "tipo": "credor",
+   "pago": 2064694.63
+  },
+  {
+   "nome": "Condor S/a Industria Quimica 2054",
+   "tipo": "credor",
+   "pago": 2055689.1
+  },
+  {
+   "nome": "Associacao para Promocao da Excelencia do Software",
+   "tipo": "credor",
+   "pago": 2052767.33
+  },
+  {
+   "nome": "Hosp-Log Comércio de Produtos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 2050468.8
+  },
+  {
+   "nome": "Vital Engenharia e Arquitetura EIRELI",
+   "tipo": "credor",
+   "pago": 2048954.29
+  },
+  {
+   "nome": "Projeto Int de Vida Pro Vida",
+   "tipo": "credor",
+   "pago": 2044181.8
+  },
+  {
+   "nome": "Vasconcelos Industria e Comercio Importacao e Expo",
+   "tipo": "credor",
+   "pago": 2038258.95
+  },
+  {
+   "nome": "Estudio 41 Arquitetura Ss LTDA",
+   "tipo": "credor",
+   "pago": 2024434.16
+  },
+  {
+   "nome": "Abrigo dos Excepcionais de Ceilandia",
+   "tipo": "credor",
+   "pago": 2023608.0
+  },
+  {
+   "nome": "Prati, Donaduzzi & Cia LTDA 2062",
+   "tipo": "credor",
+   "pago": 2010708.57
+  },
+  {
+   "nome": "Ciga Cozinha Industrial e Gestao Alimentar LTDA",
+   "tipo": "credor",
+   "pago": 1998939.82
+  },
+  {
+   "nome": "Clinica Recanto de Orientacao Psicossocial LTDA",
+   "tipo": "credor",
+   "pago": 1993342.39
+  },
+  {
+   "nome": "Ministério da Cidadania",
+   "tipo": "credor",
+   "pago": 1992006.74
+  },
+  {
+   "nome": "Obras Assistenciais Bezerra de Menezes",
+   "tipo": "credor",
+   "pago": 1990064.6
+  },
+  {
+   "nome": "Toyota do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 1985484.8
+  },
+  {
+   "nome": "Lotus - DF Servicos e Logistica LTDA",
+   "tipo": "credor",
+   "pago": 1971670.75
+  },
+  {
+   "nome": "Congregação de Santa Doroteia do Brasil - SUL",
+   "tipo": "credor",
+   "pago": 1963692.6
+  },
+  {
+   "nome": "Instituto Nair Valadares - INAV",
+   "tipo": "credor",
+   "pago": 1956215.36
+  },
+  {
+   "nome": "Vila Sao Jose Bento Cottolengo",
+   "tipo": "credor",
+   "pago": 1955684.76
+  },
+  {
+   "nome": "Stefanini Consult.e Assessoria em Informatica SA",
+   "tipo": "credor",
+   "pago": 1948773.98
+  },
+  {
+   "nome": "Rva Comercio e Servicos de Construcoes EIRELI ME",
+   "tipo": "credor",
+   "pago": 1942386.08
+  },
+  {
+   "nome": "Fundo de Desenvolv. Rural do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 1941623.61
+  },
+  {
+   "nome": "Confederação Brasileira de Voleibol",
+   "tipo": "credor",
+   "pago": 1930561.17
+  },
+  {
+   "nome": "Biobase Indústria e Comércio LTDA",
+   "tipo": "credor",
+   "pago": 1919180.92
+  },
+  {
+   "nome": "Implanta Construcoes LTDA",
+   "tipo": "credor",
+   "pago": 1885268.69
+  },
+  {
+   "nome": "Avantsec - Prestacao de Serv. e Com. de Prod. de I",
+   "tipo": "credor",
+   "pago": 1872767.0
+  },
+  {
+   "nome": "Health Nutricao e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 1864357.1
+  },
+  {
+   "nome": "Instituto Dom Orione",
+   "tipo": "credor",
+   "pago": 1849889.11
+  },
+  {
+   "nome": "Saldanha Rodrigues LTDA 2062",
+   "tipo": "credor",
+   "pago": 1844265.21
+  },
+  {
+   "nome": "Novartis Biociencias S.a",
+   "tipo": "credor",
+   "pago": 1831934.24
+  },
+  {
+   "nome": "Super Estágios LTDA",
+   "tipo": "credor",
+   "pago": 1813205.74
+  },
+  {
+   "nome": "Valence Máquinas e Equipamentos LTDA",
+   "tipo": "credor",
+   "pago": 1808040.0
+  },
+  {
+   "nome": "Ccreche Frederico Ozanam",
+   "tipo": "credor",
+   "pago": 1806825.36
+  },
+  {
+   "nome": "Serasa S/a",
+   "tipo": "credor",
+   "pago": 1796869.83
+  },
+  {
+   "nome": "Servico Nacional de Aprendizagem Industrial Senai",
+   "tipo": "credor",
+   "pago": 1790495.01
+  },
+  {
+   "nome": "Oracle do Brasil Sistemas LTDA",
+   "tipo": "credor",
+   "pago": 1788071.64
+  },
+  {
+   "nome": "Congregacao de Sao Joao Batista",
+   "tipo": "credor",
+   "pago": 1786867.2
+  },
+  {
+   "nome": "Centro Comunitario de Assistencia a Candangolandia",
+   "tipo": "credor",
+   "pago": 1786080.66
+  },
+  {
+   "nome": "Grupo da Fraternidade Cicero Pereira",
+   "tipo": "credor",
+   "pago": 1777560.6
+  },
+  {
+   "nome": "Farmace - Industria Quimico-Farmaceutica Cearense",
+   "tipo": "credor",
+   "pago": 1759173.98
+  },
+  {
+   "nome": "Alvorada Servicos de Reforma em Geral LTDA",
+   "tipo": "credor",
+   "pago": 1753302.06
+  },
+  {
+   "nome": "Gabinete Assessoria Juridica As Organizacoes Popul",
+   "tipo": "credor",
+   "pago": 1749999.21
+  },
+  {
+   "nome": "Servix Informática LTDA",
+   "tipo": "credor",
+   "pago": 1749071.23
+  },
+  {
+   "nome": "Ingram Micro Brasil LTDA",
+   "tipo": "credor",
+   "pago": 1748788.19
+  },
+  {
+   "nome": "Topmedlar Nutricao Clinica e Produtos Hospitalares",
+   "tipo": "credor",
+   "pago": 1747507.1
+  },
+  {
+   "nome": "Obra de Assistencia a Infancia e a Sociedade - OAS",
+   "tipo": "credor",
+   "pago": 1738607.06
+  },
+  {
+   "nome": "Mundial Indústria e Comércio de Móveis LTDA EPP",
+   "tipo": "credor",
+   "pago": 1738020.0
+  },
+  {
+   "nome": "Ciga Cozinha Industrial e Gestao Alimentar LTDA",
+   "tipo": "credor",
+   "pago": 1734746.57
+  },
+  {
+   "nome": "Ligmóbile Telecomunicações LTDA",
+   "tipo": "credor",
+   "pago": 1703483.8
+  },
+  {
+   "nome": "Lar Assistencial Maria de Nazaré",
+   "tipo": "credor",
+   "pago": 1703107.8
+  },
+  {
+   "nome": "La Dart Indústria e Comércio EIRELI EPP",
+   "tipo": "credor",
+   "pago": 1700976.79
+  },
+  {
+   "nome": "Hospital Regional do Gama",
+   "tipo": "credor",
+   "pago": 1687210.07
+  },
+  {
+   "nome": "Escola de Música de Brasília",
+   "tipo": "credor",
+   "pago": 1657936.42
+  },
+  {
+   "nome": "Instituto Magia dos Sonhos",
+   "tipo": "credor",
+   "pago": 1656574.8
+  },
+  {
+   "nome": "Transcooper Transporte e Turismo LTDA",
+   "tipo": "credor",
+   "pago": 1647222.45
+  },
+  {
+   "nome": "Ampare-Associacao de Maes Paes Amigos e Reabilitad",
+   "tipo": "credor",
+   "pago": 1635626.8
+  },
+  {
+   "nome": "Bayer S.a",
+   "tipo": "credor",
+   "pago": 1633812.36
+  },
+  {
+   "nome": "Ciga Cozinha Industrial e Gestão Alimentar LTDA",
+   "tipo": "credor",
+   "pago": 1631806.91
+  },
+  {
+   "nome": "Roche Diagnostica Brasil Ltda. 2062",
+   "tipo": "credor",
+   "pago": 1631115.0
+  },
+  {
+   "nome": "Cobrape Companhia Brasileira de Proj e Empreendime",
+   "tipo": "credor",
+   "pago": 1631063.94
+  },
+  {
+   "nome": "Duelav Lavanderias LTDA",
+   "tipo": "credor",
+   "pago": 1629447.93
+  },
+  {
+   "nome": "Centro Comunitario Sao Lucas",
+   "tipo": "credor",
+   "pago": 1625446.4
+  },
+  {
+   "nome": "Soc Esp de Educ do Menor Semente de Luz",
+   "tipo": "credor",
+   "pago": 1619993.38
+  },
+  {
+   "nome": "Impar Serviços Hospitalares S/a",
+   "tipo": "credor",
+   "pago": 1619193.02
+  },
+  {
+   "nome": "Instituto Desponta Brasil",
+   "tipo": "credor",
+   "pago": 1616460.67
+  },
+  {
+   "nome": "Elogroup Desenvolvimento e Consultoria LTDA",
+   "tipo": "credor",
+   "pago": 1601893.53
+  },
+  {
+   "nome": "Associacao Benefica Crista Promotora do Desenv. In",
+   "tipo": "credor",
+   "pago": 1591876.74
+  },
+  {
+   "nome": "Smith & Nephew Comércio de Produtos Médicos LTDA",
+   "tipo": "credor",
+   "pago": 1589495.0
+  },
+  {
+   "nome": "Global Web Outsourcing do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 1588741.88
+  },
+  {
+   "nome": "Asforro-DF",
+   "tipo": "credor",
+   "pago": 1579650.15
+  },
+  {
+   "nome": "Obras Sociais do Centro Espiríta Batuira",
+   "tipo": "credor",
+   "pago": 1574848.05
+  },
+  {
+   "nome": "Junta Comercial, Industrial e Serviços do DF",
+   "tipo": "orgao",
+   "pago": 1568464.95
+  },
+  {
+   "nome": "Websis Tecnologia e Sistemas LTDA ME",
+   "tipo": "credor",
+   "pago": 1562487.17
+  },
+  {
+   "nome": "Orthoflex Indústria e Comércio de Colchões LTDA",
+   "tipo": "credor",
+   "pago": 1556669.88
+  },
+  {
+   "nome": "Autotrac Comercio Telecomunicacoes SA",
+   "tipo": "credor",
+   "pago": 1555519.35
+  },
+  {
+   "nome": "Nutrini Alimentos e Serviços EIRELI",
+   "tipo": "credor",
+   "pago": 1543093.44
+  },
+  {
+   "nome": "3m do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 1536759.0
+  },
+  {
+   "nome": "Casa do Pequeno Polegar",
+   "tipo": "credor",
+   "pago": 1526282.4
+  },
+  {
+   "nome": "Creche Pioneira da Vila Planalto",
+   "tipo": "credor",
+   "pago": 1516975.8
+  },
+  {
+   "nome": "Sollo Serviços LTDA",
+   "tipo": "credor",
+   "pago": 1510215.19
+  },
+  {
+   "nome": "Julybento Serviços de Rastreamentos LTDA",
+   "tipo": "credor",
+   "pago": 1504818.14
+  },
+  {
+   "nome": "Hepta Tecnologia e Informatica LTDA",
+   "tipo": "credor",
+   "pago": 1504291.86
+  },
+  {
+   "nome": "Recicle a Vida Cooperativa de Catadores do DF",
+   "tipo": "credor",
+   "pago": 1500575.32
+  },
+  {
+   "nome": "Ccm Ind e com de Prod Descartáveis LTDA",
+   "tipo": "credor",
+   "pago": 1498884.32
+  },
+  {
+   "nome": "Instituto de Servico Social Pax",
+   "tipo": "credor",
+   "pago": 1498362.6
+  },
+  {
+   "nome": "Instituto Brasil Sapiens",
+   "tipo": "credor",
+   "pago": 1496031.89
+  },
+  {
+   "nome": "Armco Staco S.a. Industria Metalurgica 2054",
+   "tipo": "credor",
+   "pago": 1494000.0
+  },
+  {
+   "nome": "Instituto Aprender",
+   "tipo": "credor",
+   "pago": 1492508.0
+  },
+  {
+   "nome": "Baxter Hospitalar LTDA",
+   "tipo": "credor",
+   "pago": 1488449.9
+  },
+  {
+   "nome": "Fundação Universidade Aberta do DF - FUNAB",
+   "tipo": "orgao",
+   "pago": 1485862.93
+  },
+  {
+   "nome": "Consult Midia Comercio e Servicos de Informatica L",
+   "tipo": "credor",
+   "pago": 1476371.2
+  },
+  {
+   "nome": "Instituto Soubras",
+   "tipo": "credor",
+   "pago": 1472753.06
+  },
+  {
+   "nome": "Positivo Tecnologia S/a",
+   "tipo": "credor",
+   "pago": 1466865.6
+  },
+  {
+   "nome": "Ministerio da Cultura",
+   "tipo": "credor",
+   "pago": 1466631.39
+  },
+  {
+   "nome": "Software Ag Brasil Informática e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 1466491.28
+  },
+  {
+   "nome": "Associacao Nossa Senhora Mae dos Homens",
+   "tipo": "credor",
+   "pago": 1461136.2
+  },
+  {
+   "nome": "Abcdf - Associação Brs. de Promoção a Cult Div. e",
+   "tipo": "credor",
+   "pago": 1455812.0
+  },
+  {
+   "nome": "Vision Net Ltda. EPP",
+   "tipo": "credor",
+   "pago": 1452775.31
+  },
+  {
+   "nome": "Indumed Comercio Importacao e Exportacao de Produt",
+   "tipo": "credor",
+   "pago": 1451126.88
+  },
+  {
+   "nome": "Indústria de Água Mineral Ibiá LTDA",
+   "tipo": "credor",
+   "pago": 1445744.5
+  },
+  {
+   "nome": "Gct Gerenciamento e Controle de Trãnsito S/a",
+   "tipo": "credor",
+   "pago": 1434214.16
+  },
+  {
+   "nome": "Serget Mobilidade Viária LTDA",
+   "tipo": "credor",
+   "pago": 1434214.16
+  },
+  {
+   "nome": "Amc Informática LTDA",
+   "tipo": "credor",
+   "pago": 1432012.74
+  },
+  {
+   "nome": "Secretaria de Saude DF Hospital Reg Ceilandia",
+   "tipo": "credor",
+   "pago": 1431777.58
+  },
+  {
+   "nome": "Aria Engenharia S/s LTDA",
+   "tipo": "credor",
+   "pago": 1431612.92
+  },
+  {
+   "nome": "Fundação Universidade de Brasília",
+   "tipo": "credor",
+   "pago": 1423801.22
+  },
+  {
+   "nome": "Fundo de Melhoria da Gestão Pública - Pró-Gestão",
+   "tipo": "orgao",
+   "pago": 1418746.98
+  },
+  {
+   "nome": "J. F. Construtora e Serviços EIRELI ME",
+   "tipo": "credor",
+   "pago": 1418338.63
+  },
+  {
+   "nome": "Fibra Construcoes EIRELI",
+   "tipo": "credor",
+   "pago": 1418199.91
+  },
+  {
+   "nome": "Multicom Com. Multiplo de Alimentos LTDA",
+   "tipo": "credor",
+   "pago": 1416100.0
+  },
+  {
+   "nome": "Vogue - Alimentacao e Nutricao LTDA",
+   "tipo": "credor",
+   "pago": 1415179.76
+  },
+  {
+   "nome": "Lider Signature S.a",
+   "tipo": "credor",
+   "pago": 1410210.49
+  },
+  {
+   "nome": "Associacao Pestalozzi de Brasilia",
+   "tipo": "credor",
+   "pago": 1405755.0
+  },
+  {
+   "nome": "Usatec Bsb Veiculos Especiais LTDA",
+   "tipo": "credor",
+   "pago": 1401000.0
+  },
+  {
+   "nome": "Hospital Materno Infantil de Brasilia - HMIB",
+   "tipo": "credor",
+   "pago": 1400970.07
+  },
+  {
+   "nome": "Ciamed - Distribuidora de Medicamentos Ltda. 2062",
+   "tipo": "credor",
+   "pago": 1400915.09
+  },
+  {
+   "nome": "Cooperativa Agricola da Regiao de Planaltina - COO",
+   "tipo": "credor",
+   "pago": 1400470.87
+  },
+  {
+   "nome": "Grupo Via Sacra ao Vivo",
+   "tipo": "credor",
+   "pago": 1400000.0
+  },
+  {
+   "nome": "Forma Office Comercio de Móveis e Interiores LTDA",
+   "tipo": "credor",
+   "pago": 1399137.87
+  },
+  {
+   "nome": "Cidade Servicos e Mao de Obra Especializada LTDA",
+   "tipo": "credor",
+   "pago": 1397678.6
+  },
+  {
+   "nome": "Casa da Mae Preta do Brasil",
+   "tipo": "credor",
+   "pago": 1395203.46
+  },
+  {
+   "nome": "Lar Sao Jose - Casa do Candango",
+   "tipo": "credor",
+   "pago": 1391722.9
+  },
+  {
+   "nome": "Rr Guilherme Automóveis LTDA",
+   "tipo": "credor",
+   "pago": 1389726.95
+  },
+  {
+   "nome": "Casa da Crianca Pao de Santo Antonio",
+   "tipo": "credor",
+   "pago": 1388478.66
+  },
+  {
+   "nome": "America Administradora de Imoveis S/a",
+   "tipo": "credor",
+   "pago": 1384370.59
+  },
+  {
+   "nome": "Grafica e Editora Qualyta LTDA ME",
+   "tipo": "credor",
+   "pago": 1384325.49
+  },
+  {
+   "nome": "Multi Seguranca Eletronica e Patrimonial LTDA",
+   "tipo": "credor",
+   "pago": 1380543.74
+  },
+  {
+   "nome": "Bioplasma Produtos para Laboratorios e Correlatos",
+   "tipo": "credor",
+   "pago": 1365829.49
+  },
+  {
+   "nome": "L2w3 Digital LTDA",
+   "tipo": "credor",
+   "pago": 1364049.92
+  },
+  {
+   "nome": "Ciga Cozinha Industrial e Gestao Alimentar LTDA",
+   "tipo": "credor",
+   "pago": 1359261.6
+  },
+  {
+   "nome": "Protege S/a Proteção e Transporte de Valores",
+   "tipo": "credor",
+   "pago": 1354598.79
+  },
+  {
+   "nome": "Instituto Internacional Correr Bem",
+   "tipo": "credor",
+   "pago": 1353119.9
+  },
+  {
+   "nome": "Unidas Consultoria e Participações LTDA",
+   "tipo": "credor",
+   "pago": 1341006.26
+  },
+  {
+   "nome": "Rr Climatização LTDA ME",
+   "tipo": "credor",
+   "pago": 1335458.0
+  },
+  {
+   "nome": "Ambientagro Engenharia LTDA - EPP",
+   "tipo": "credor",
+   "pago": 1333936.53
+  },
+  {
+   "nome": "Brasoftware Informática LTDA",
+   "tipo": "credor",
+   "pago": 1333273.59
+  },
+  {
+   "nome": "Associacao dos Produtores Rurais Novo Horizonte Be",
+   "tipo": "credor",
+   "pago": 1319528.77
+  },
+  {
+   "nome": "Compaf - Cooperativa Mista dos Prod. da Agric.fam",
+   "tipo": "credor",
+   "pago": 1303563.54
+  },
+  {
+   "nome": "Siedos Sistemas e Resultados LTDA",
+   "tipo": "credor",
+   "pago": 1300975.01
+  },
+  {
+   "nome": "Lume Investimentos S/a",
+   "tipo": "credor",
+   "pago": 1299662.76
+  },
+  {
+   "nome": "Hospfar Ind. e Comércio de Produtos Hosp. S/a",
+   "tipo": "credor",
+   "pago": 1290448.57
+  },
+  {
+   "nome": "Instituto Blaise Pascal",
+   "tipo": "credor",
+   "pago": 1289937.8
+  },
+  {
+   "nome": "Dcco Soluções em Energia e Equipamentos LTDA",
+   "tipo": "credor",
+   "pago": 1287000.0
+  },
+  {
+   "nome": "Pro-Saude Distribuidora de Medicamentos EIRELI ME",
+   "tipo": "credor",
+   "pago": 1285928.76
+  },
+  {
+   "nome": "Associacao Semper Fidelis",
+   "tipo": "credor",
+   "pago": 1284352.73
+  },
+  {
+   "nome": "Gce S/a",
+   "tipo": "credor",
+   "pago": 1265205.83
+  },
+  {
+   "nome": "Ledu Materiais Elétricos LTDA",
+   "tipo": "credor",
+   "pago": 1260975.0
+  },
+  {
+   "nome": "Sinalvip Sinalização e Segurança Viária LTDA",
+   "tipo": "credor",
+   "pago": 1258000.0
+  },
+  {
+   "nome": "Vogue - Alimentacao e Nutricao LTDA",
+   "tipo": "credor",
+   "pago": 1257177.7
+  },
+  {
+   "nome": "Egis - Engenharia e Consultoria LTDA",
+   "tipo": "credor",
+   "pago": 1255481.34
+  },
+  {
+   "nome": "Facto Turismo EIRELI",
+   "tipo": "credor",
+   "pago": 1255014.61
+  },
+  {
+   "nome": "Boston Scientific do Brasil LTDA 2062",
+   "tipo": "credor",
+   "pago": 1252147.27
+  },
+  {
+   "nome": "Xavier Lima Comercial EIRELI",
+   "tipo": "credor",
+   "pago": 1248767.71
+  },
+  {
+   "nome": "C2h Solucoes em Servicos LTDA",
+   "tipo": "credor",
+   "pago": 1244466.0
+  },
+  {
+   "nome": "Mc Servicos EIRELI ME",
+   "tipo": "credor",
+   "pago": 1242997.42
+  },
+  {
+   "nome": "Panacopy Comercio de Equipamentos Reprograficos Lt",
+   "tipo": "credor",
+   "pago": 1240607.93
+  },
+  {
+   "nome": "Fg Comercio de Areia e Brita LTDA",
+   "tipo": "credor",
+   "pago": 1237148.0
+  },
+  {
+   "nome": "Polar Fix Industria e Comercio de Produtos Hospita",
+   "tipo": "credor",
+   "pago": 1223984.05
+  },
+  {
+   "nome": "Instrument All Medics LTDA - EPP",
+   "tipo": "credor",
+   "pago": 1221253.91
+  },
+  {
+   "nome": "Tiradentes Medico-Hospitalar LTDA",
+   "tipo": "credor",
+   "pago": 1218697.0
+  },
+  {
+   "nome": "Fokus Informatica e Microfilmagem EIRELI EPP",
+   "tipo": "credor",
+   "pago": 1213617.3
+  },
+  {
+   "nome": "Cial Comercio e Industria de Alimentos LTDA",
+   "tipo": "credor",
+   "pago": 1212508.2
+  },
+  {
+   "nome": "Associacao dos Produtores de Hortifrutigranjeiros",
+   "tipo": "credor",
+   "pago": 1209905.65
+  },
+  {
+   "nome": "Hospital Regional da Asa Norte",
+   "tipo": "credor",
+   "pago": 1208817.67
+  },
+  {
+   "nome": "Visual Sistemas Eletrônicos LTDA",
+   "tipo": "credor",
+   "pago": 1205828.92
+  },
+  {
+   "nome": "Liga Carnavalesca dos Trios, Bandas e Blocos Tradi",
+   "tipo": "credor",
+   "pago": 1205258.32
+  },
+  {
+   "nome": "Abbott Laboratorios do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 1200045.83
+  },
+  {
+   "nome": "Secretaria de Estado da Fazenda Rio Grande do Sul",
+   "tipo": "credor",
+   "pago": 1200000.0
+  },
+  {
+   "nome": "I T S Instituto Terceiro Setor",
+   "tipo": "credor",
+   "pago": 1199776.0
+  },
+  {
+   "nome": "Instituto Brasileiro de Integracao - Cultura, Turi",
+   "tipo": "credor",
+   "pago": 1199282.55
+  },
+  {
+   "nome": "Uniport Atacado e Distribuidora de Alimentos LTDA",
+   "tipo": "credor",
+   "pago": 1196524.8
+  },
+  {
+   "nome": "Knorr Bremse Sistemas Veiculos Ferroviarios LTDA",
+   "tipo": "credor",
+   "pago": 1192375.8
+  },
+  {
+   "nome": "Logit Engenharia Consultiva LTDA",
+   "tipo": "credor",
+   "pago": 1189743.46
+  },
+  {
+   "nome": "Central de Associacoes de Pequenos Produtores",
+   "tipo": "credor",
+   "pago": 1189083.78
+  },
+  {
+   "nome": "Locacoes e Construcoes Concord EIRELI ME",
+   "tipo": "credor",
+   "pago": 1184557.24
+  },
+  {
+   "nome": "Associação Maria de Nazaré",
+   "tipo": "credor",
+   "pago": 1181938.2
+  },
+  {
+   "nome": "Sinarcon Sinalizacao e Construcao EIRELI EPP",
+   "tipo": "credor",
+   "pago": 1180864.76
+  },
+  {
+   "nome": "Hominus Informatica S/s",
+   "tipo": "credor",
+   "pago": 1177498.92
+  },
+  {
+   "nome": "Comercial Cirúrgica Rioclarense LTDA",
+   "tipo": "credor",
+   "pago": 1176605.65
+  },
+  {
+   "nome": "Vogue - Alimentação e Nutrição LTDA",
+   "tipo": "credor",
+   "pago": 1174909.72
+  },
+  {
+   "nome": "Petrolcontrol Administracao de Imoveis EIRELI",
+   "tipo": "credor",
+   "pago": 1172696.57
+  },
+  {
+   "nome": "Forma Style Seating Ergonomic LTDA",
+   "tipo": "credor",
+   "pago": 1166303.46
+  },
+  {
+   "nome": "Elevadores Otis LTDA",
+   "tipo": "credor",
+   "pago": 1166196.16
+  },
+  {
+   "nome": "Micromedical Material Medico Hospitalar EIRELI",
+   "tipo": "credor",
+   "pago": 1161847.6
+  },
+  {
+   "nome": "Astem Comercio, Representacoes e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 1159659.95
+  },
+  {
+   "nome": "Associacao Apost. das Irmas Mensa. da Eucaristia D",
+   "tipo": "credor",
+   "pago": 1154018.4
+  },
+  {
+   "nome": "Medcom Comércio de Medicamentos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 1149621.6
+  },
+  {
+   "nome": "Opiniao Consultoria LTDA EPP",
+   "tipo": "credor",
+   "pago": 1148585.2
+  },
+  {
+   "nome": "Jraio Seguranca LTDA ME",
+   "tipo": "credor",
+   "pago": 1146991.64
+  },
+  {
+   "nome": "Novartis Biociências S.a",
+   "tipo": "credor",
+   "pago": 1146204.38
+  },
+  {
+   "nome": "Rocha Propaganda & Marketing LTDA",
+   "tipo": "credor",
+   "pago": 1132017.29
+  },
+  {
+   "nome": "Locadora de Veiculos Caxangá LTDA",
+   "tipo": "credor",
+   "pago": 1124214.09
+  },
+  {
+   "nome": "Viver-Associacao Voluntarios Pro-Vida Estruturada",
+   "tipo": "credor",
+   "pago": 1119381.0
+  },
+  {
+   "nome": "Siemens Healthcare Diagnosticos LTDA",
+   "tipo": "credor",
+   "pago": 1119167.03
+  },
+  {
+   "nome": "Instituto de Assist. à Saúde dos Serv. do DF-INAS",
+   "tipo": "orgao",
+   "pago": 1117204.26
+  },
+  {
+   "nome": "Pedragon Autos LTDA",
+   "tipo": "credor",
+   "pago": 1116000.0
+  },
+  {
+   "nome": "Cei Comercio Exportacao e Imp de Mat Medicos LTDA",
+   "tipo": "credor",
+   "pago": 1114320.0
+  },
+  {
+   "nome": "R & C Produtos para Saúde Lt",
+   "tipo": "credor",
+   "pago": 1104183.7
+  },
+  {
+   "nome": "Arqbr Arquitetura e Urbanismo LTDA",
+   "tipo": "credor",
+   "pago": 1099101.14
+  },
+  {
+   "nome": "Gamacorp Hospitalar- Comercio de Medicamentos LTDA",
+   "tipo": "credor",
+   "pago": 1089117.46
+  },
+  {
+   "nome": "Lanlink Informática LTDA",
+   "tipo": "credor",
+   "pago": 1088541.59
+  },
+  {
+   "nome": "Instituto Latinoamerica para o Des. da Educ. Arte",
+   "tipo": "credor",
+   "pago": 1086314.94
+  },
+  {
+   "nome": "Clinica Brasilia de Radiologia LTDA",
+   "tipo": "credor",
+   "pago": 1081923.05
+  },
+  {
+   "nome": "Triunfo Refeições Coletivas LTDA",
+   "tipo": "credor",
+   "pago": 1074637.62
+  },
+  {
+   "nome": "Obra Social Santa Isabel",
+   "tipo": "credor",
+   "pago": 1069953.6
+  },
+  {
+   "nome": "Unitech - Rio Comércio e Serviço LTDA",
+   "tipo": "credor",
+   "pago": 1066593.0
+  },
+  {
+   "nome": "Injex Industrias Cirurgicas LTDA 2062",
+   "tipo": "credor",
+   "pago": 1065293.63
+  },
+  {
+   "nome": "Ass. Pre-Coop. dos Catad.e Recicl. de Residuos Sol",
+   "tipo": "credor",
+   "pago": 1060883.13
+  },
+  {
+   "nome": "Faco Recuperacao e Locacao LTDA-EPP",
+   "tipo": "credor",
+   "pago": 1060137.86
+  },
+  {
+   "nome": "Bakof Industria e Comercio de Fiberglass LTDA",
+   "tipo": "credor",
+   "pago": 1054786.5
+  },
+  {
+   "nome": "Star Locação de Serviços Gerais LTDA EPP",
+   "tipo": "credor",
+   "pago": 1050959.87
+  },
+  {
+   "nome": "Câmara de Dirigentes Lojistas do Distrito Federal",
+   "tipo": "credor",
+   "pago": 1049185.76
+  },
+  {
+   "nome": "Cooperativa de Reciclagem Ambiental - COOPERDIFE",
+   "tipo": "credor",
+   "pago": 1036607.3
+  },
+  {
+   "nome": "Caixa Escolar da Escola Parque Professor Anisio Te",
+   "tipo": "credor",
+   "pago": 1036189.0
+  },
+  {
+   "nome": "Irmaos Rodopoulos LTDA",
+   "tipo": "credor",
+   "pago": 1036128.76
+  },
+  {
+   "nome": "Penta Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 1034446.78
+  },
+  {
+   "nome": "DF-Gestão de Ativos S.a",
+   "tipo": "credor",
+   "pago": 1033364.0
+  },
+  {
+   "nome": "Associacao Artistica Mapati",
+   "tipo": "credor",
+   "pago": 1032391.48
+  },
+  {
+   "nome": "Cooperativa Mista da Agricultura Familiar do Meio",
+   "tipo": "credor",
+   "pago": 1029970.55
+  },
+  {
+   "nome": "Melo & Pinheiro LTDA - EPP",
+   "tipo": "credor",
+   "pago": 1028000.0
+  },
+  {
+   "nome": "Tecno2000 Industria e Comercio LTDA",
+   "tipo": "credor",
+   "pago": 1025510.0
+  },
+  {
+   "nome": "Osm Consultoria e Sistemas LTDA",
+   "tipo": "credor",
+   "pago": 1025263.49
+  },
+  {
+   "nome": "Oi Movel S.a - em Recuperacao Judicial",
+   "tipo": "credor",
+   "pago": 1025192.41
+  },
+  {
+   "nome": "Coletivo da Cidade",
+   "tipo": "credor",
+   "pago": 1013891.8
+  },
+  {
+   "nome": "Startec Científica LTDA",
+   "tipo": "credor",
+   "pago": 1010494.43
+  },
+  {
+   "nome": "Rh Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 1007568.13
+  },
+  {
+   "nome": "Dell Computadores do Brasil",
+   "tipo": "credor",
+   "pago": 1007400.0
+  },
+  {
+   "nome": "Fundo Único de Meio Ambiente do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 1006564.0
+  },
+  {
+   "nome": "Instituto de Des S e Apoio a Ag Familiar",
+   "tipo": "credor",
+   "pago": 1004500.0
+  },
+  {
+   "nome": "Tiradentes Médico Hospitalar LTDA",
+   "tipo": "credor",
+   "pago": 1004317.42
+  },
+  {
+   "nome": "Piscina Fácil LTDA EPP",
+   "tipo": "credor",
+   "pago": 1002419.57
+  },
+  {
+   "nome": "Mv Construcoes EIRELI ME",
+   "tipo": "credor",
+   "pago": 1001063.35
+  },
+  {
+   "nome": "Solotest Aparelhos para Mecânica do Solo LTDA",
+   "tipo": "credor",
+   "pago": 998055.0
+  },
+  {
+   "nome": "Dejamaro Distribuição e Logística EIRELI",
+   "tipo": "credor",
+   "pago": 995770.17
+  },
+  {
+   "nome": "Emipa Empresa de Investimentos e Participacoes Ltd",
+   "tipo": "credor",
+   "pago": 994502.59
+  },
+  {
+   "nome": "Carvasc Terceirizacoes e Construções EIRELI",
+   "tipo": "credor",
+   "pago": 993889.13
+  },
+  {
+   "nome": "C.i.d. Produtos Médicos Hospitalares EIRELI",
+   "tipo": "credor",
+   "pago": 992462.72
+  },
+  {
+   "nome": "Espaço & Forma Móveis e Divisórias LTDA",
+   "tipo": "credor",
+   "pago": 983488.0
+  },
+  {
+   "nome": "Biotic S/a",
+   "tipo": "credor",
+   "pago": 982773.25
+  },
+  {
+   "nome": "Top Quality Alimentação EIRELI",
+   "tipo": "credor",
+   "pago": 979494.06
+  },
+  {
+   "nome": "Secretaria de Políticas Públicas de Emprego-Sppe",
+   "tipo": "credor",
+   "pago": 977179.18
+  },
+  {
+   "nome": "Control Tec Gerenciamento de Obras LTDA",
+   "tipo": "credor",
+   "pago": 975000.2
+  },
+  {
+   "nome": "Modulo Engenharia Consultoria e Gerencia Predial L",
+   "tipo": "credor",
+   "pago": 974922.77
+  },
+  {
+   "nome": "Amplos Protecao Contra Incendio LTDA ME",
+   "tipo": "credor",
+   "pago": 974857.83
+  },
+  {
+   "nome": "Alere S/a 2054",
+   "tipo": "credor",
+   "pago": 967455.0
+  },
+  {
+   "nome": "Techlav - Tecnologia Lavagem e Esterilização S/a",
+   "tipo": "credor",
+   "pago": 966808.2
+  },
+  {
+   "nome": "Coop dos P R de Planaltina Go - PRORURAL",
+   "tipo": "credor",
+   "pago": 964928.24
+  },
+  {
+   "nome": "3corp Technology S/a Infraestrutura de Telecom",
+   "tipo": "credor",
+   "pago": 964411.86
+  },
+  {
+   "nome": "Visan Serviços Técnicos Administrativos Terceiriza",
+   "tipo": "credor",
+   "pago": 962460.66
+  },
+  {
+   "nome": "Ewave do Brasil Informática LTDA",
+   "tipo": "credor",
+   "pago": 961005.14
+  },
+  {
+   "nome": "Instituto Cultural e Social do Distrito Federal",
+   "tipo": "credor",
+   "pago": 957656.26
+  },
+  {
+   "nome": "Olimpio Construcoes EIRELI",
+   "tipo": "credor",
+   "pago": 951248.52
+  },
+  {
+   "nome": "Euro Segurança Privada EIRELI",
+   "tipo": "credor",
+   "pago": 948165.57
+  },
+  {
+   "nome": "Imprensa Nacional",
+   "tipo": "credor",
+   "pago": 946334.17
+  },
+  {
+   "nome": "Hospital Lago Sul S/a",
+   "tipo": "credor",
+   "pago": 945597.82
+  },
+  {
+   "nome": "Laboratorio Teuto Brasileiro S/a",
+   "tipo": "credor",
+   "pago": 944295.42
+  },
+  {
+   "nome": "Anglos Construcoes LTDA",
+   "tipo": "credor",
+   "pago": 938893.24
+  },
+  {
+   "nome": "Construtora Manicoba EIRELI",
+   "tipo": "credor",
+   "pago": 937755.34
+  },
+  {
+   "nome": "Abrasil Comercio de Premoldados EIRELI - EPP",
+   "tipo": "credor",
+   "pago": 935540.41
+  },
+  {
+   "nome": "Ue Brasil Tecnologia LTDA",
+   "tipo": "credor",
+   "pago": 934536.94
+  },
+  {
+   "nome": "Emarki Engenharia S/a",
+   "tipo": "credor",
+   "pago": 933763.87
+  },
+  {
+   "nome": "Engeplus Engenharia e Consultoria LTDA",
+   "tipo": "credor",
+   "pago": 933573.52
+  },
+  {
+   "nome": "Companhia de Pesquisa de Recursos Minerais",
+   "tipo": "credor",
+   "pago": 933003.0
+  },
+  {
+   "nome": "Associação dos Prod. Rurais Orgânicos e Convenc. D",
+   "tipo": "credor",
+   "pago": 932722.65
+  },
+  {
+   "nome": "Techcapital Diagn. & Equip. Medico-Hospital. LTDA",
+   "tipo": "credor",
+   "pago": 928010.96
+  },
+  {
+   "nome": "Kadu Comércio e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 926731.62
+  },
+  {
+   "nome": "Tecardf Veículos e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 922700.0
+  },
+  {
+   "nome": "Ghs Artex Construções Serviços e Reformas EIRELI",
+   "tipo": "credor",
+   "pago": 912275.39
+  },
+  {
+   "nome": "Dlf Engenharia Comercio e Representacao LTDA",
+   "tipo": "credor",
+   "pago": 907392.48
+  },
+  {
+   "nome": "Sociedade Crista Maria e Jesus",
+   "tipo": "credor",
+   "pago": 907255.42
+  },
+  {
+   "nome": "BRB - Banco de Brasilia S/a",
+   "tipo": "credor",
+   "pago": 900815.2
+  },
+  {
+   "nome": "Associação Bateria Nota Show - ABNS",
+   "tipo": "credor",
+   "pago": 899481.43
+  },
+  {
+   "nome": "Cooperativa de Agricultura Familiar Mista do Distr",
+   "tipo": "credor",
+   "pago": 898991.35
+  },
+  {
+   "nome": "Rg Beta Transportes e Distribuicao de Cargas LTDA",
+   "tipo": "credor",
+   "pago": 898174.67
+  },
+  {
+   "nome": "Fundo de Envolvimento da Industria Comercio e Turi",
+   "tipo": "credor",
+   "pago": 897193.96
+  },
+  {
+   "nome": "Congregacao de Sao Joao Batista",
+   "tipo": "credor",
+   "pago": 895504.8
+  },
+  {
+   "nome": "Santa Luzia Assistencia Medica S/a",
+   "tipo": "credor",
+   "pago": 892622.4
+  },
+  {
+   "nome": "Servicos Hospitalares Yuge S.a",
+   "tipo": "credor",
+   "pago": 890696.63
+  },
+  {
+   "nome": "Infrasolo Engenharia de Solos e Infra Estruturas L",
+   "tipo": "credor",
+   "pago": 887663.66
+  },
+  {
+   "nome": "Vitral Vidros Planos LTDA",
+   "tipo": "credor",
+   "pago": 886339.85
+  },
+  {
+   "nome": "Unimed Norte/nordeste",
+   "tipo": "credor",
+   "pago": 882713.73
+  },
+  {
+   "nome": "Hospital Prontonorte S/a",
+   "tipo": "credor",
+   "pago": 879935.17
+  },
+  {
+   "nome": "A. Telecom Teleinformatica LTDA",
+   "tipo": "credor",
+   "pago": 875289.44
+  },
+  {
+   "nome": "G L S Engenharia e Consultoria LTDA",
+   "tipo": "credor",
+   "pago": 871322.48
+  },
+  {
+   "nome": "Samtronic Industria e Comercio LTDA",
+   "tipo": "credor",
+   "pago": 867864.02
+  },
+  {
+   "nome": "Fundo Nacional de Desenvolvimento da Educacao",
+   "tipo": "credor",
+   "pago": 864961.96
+  },
+  {
+   "nome": "Schneider Electric It Brasil Industria e Comercio",
+   "tipo": "credor",
+   "pago": 862621.14
+  },
+  {
+   "nome": "Global Serviços & Comércio LTDA",
+   "tipo": "credor",
+   "pago": 861231.82
+  },
+  {
+   "nome": "Associação dos Catadores Ambientalistas da Estrutu",
+   "tipo": "credor",
+   "pago": 858242.72
+  },
+  {
+   "nome": "Associacao dos Defensores das Culturas Regionais D",
+   "tipo": "credor",
+   "pago": 858080.54
+  },
+  {
+   "nome": "Ism Gomes de Mattos EIRELI",
+   "tipo": "credor",
+   "pago": 857585.8
+  },
+  {
+   "nome": "Inframerica Concessionaria do Aeroporto de Brasili",
+   "tipo": "credor",
+   "pago": 851654.0
+  },
+  {
+   "nome": "Secretaria de Saude( Hospital Regional de Sobradin",
+   "tipo": "credor",
+   "pago": 843700.47
+  },
+  {
+   "nome": "Ge Healthcare do Brasil Comercio e Servicos para e",
+   "tipo": "credor",
+   "pago": 843643.92
+  },
+  {
+   "nome": "Associação Sao Vicente de Paulo de Belo Horizonte",
+   "tipo": "credor",
+   "pago": 839661.8
+  },
+  {
+   "nome": "Ascom - Associação Comunitaria de São Sebastiao/df",
+   "tipo": "credor",
+   "pago": 838560.0
+  },
+  {
+   "nome": "Associacao Cultural de Estudos Sociais e Sustentab",
+   "tipo": "credor",
+   "pago": 838216.78
+  },
+  {
+   "nome": "Creche Comunitaria da Qe 38 do Guara Ii",
+   "tipo": "credor",
+   "pago": 837594.0
+  },
+  {
+   "nome": "Banco do Brasil S/a",
+   "tipo": "credor",
+   "pago": 836373.66
+  },
+  {
+   "nome": "Arca Logistica Tecnologia e Servicos LTDA EPP",
+   "tipo": "credor",
+   "pago": 833423.05
+  },
+  {
+   "nome": "Fundo de Apoio ao Esporte",
+   "tipo": "orgao",
+   "pago": 829756.38
+  },
+  {
+   "nome": "Lanco LTDA 2062",
+   "tipo": "credor",
+   "pago": 828173.4
+  },
+  {
+   "nome": "Ministerio da Justica e Segurança Publica",
+   "tipo": "credor",
+   "pago": 822279.63
+  },
+  {
+   "nome": "Kasi Comércio e Serviços em Equipamentos Eletrônic",
+   "tipo": "credor",
+   "pago": 821012.5
+  },
+  {
+   "nome": "Tecnoset Informatica Produtos e Servicos LTDA 2062",
+   "tipo": "credor",
+   "pago": 820759.19
+  },
+  {
+   "nome": "Jr Comercios e Vidros LTDA",
+   "tipo": "credor",
+   "pago": 817758.15
+  },
+  {
+   "nome": "Cooperativa de Servicos Ambientais, Agricultura Fa",
+   "tipo": "credor",
+   "pago": 817394.33
+  },
+  {
+   "nome": "Agile Corp Serviços Especializados LTDA",
+   "tipo": "credor",
+   "pago": 816887.0
+  },
+  {
+   "nome": "Comercial Minas Brasilia EIRELI",
+   "tipo": "credor",
+   "pago": 816780.17
+  },
+  {
+   "nome": "Marcopolo SA 2046",
+   "tipo": "credor",
+   "pago": 814500.0
+  },
+  {
+   "nome": "Ass. de Educacao, Cultura e Economia Criativa",
+   "tipo": "credor",
+   "pago": 812087.51
+  },
+  {
+   "nome": "Qualificar-Gestao Terceirizada de Serv Corporate",
+   "tipo": "credor",
+   "pago": 811631.01
+  },
+  {
+   "nome": "Secretaria de Direitos Humanos",
+   "tipo": "credor",
+   "pago": 807097.46
+  },
+  {
+   "nome": "Cti- Comercio, Representacoes e Assistencia Tecnic",
+   "tipo": "credor",
+   "pago": 801041.6
+  },
+  {
+   "nome": "Safra Remix Comercial de Alimentos e Equipamentos",
+   "tipo": "credor",
+   "pago": 799444.8
+  },
+  {
+   "nome": "Instituto Cultural Caminhos",
+   "tipo": "credor",
+   "pago": 798735.32
+  },
+  {
+   "nome": "Dnm-Distribuidora Nacional de Maquinas EIRELI",
+   "tipo": "credor",
+   "pago": 795162.0
+  },
+  {
+   "nome": "Associacao Artise de Arte Cultura e Acessibilidade",
+   "tipo": "credor",
+   "pago": 794880.23
+  },
+  {
+   "nome": "Instituto Social de Educação e Cultura",
+   "tipo": "credor",
+   "pago": 790819.12
+  },
+  {
+   "nome": "Meta Empreendimentos e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 790776.45
+  },
+  {
+   "nome": "Senado Federal",
+   "tipo": "credor",
+   "pago": 786887.29
+  },
+  {
+   "nome": "Ottobock do Brasil Tecnica Ortopedica LTDA 2062",
+   "tipo": "credor",
+   "pago": 785097.0
+  },
+  {
+   "nome": "J R G Distribuidora de Medicamentos Hospitalares L",
+   "tipo": "credor",
+   "pago": 784197.8
+  },
+  {
+   "nome": "Cooperativa de Trabalho de Catadores de Materiais",
+   "tipo": "credor",
+   "pago": 780819.63
+  },
+  {
+   "nome": "Associação Cultural Jornada Literária do Distrito",
+   "tipo": "credor",
+   "pago": 775000.0
+  },
+  {
+   "nome": "Associacao dos Produtores Rurais de Alexandre de G",
+   "tipo": "credor",
+   "pago": 774002.62
+  },
+  {
+   "nome": "W & e Serviços Técnicos LTDA",
+   "tipo": "credor",
+   "pago": 771538.61
+  },
+  {
+   "nome": "Centro Veterinario do Gama LTDA",
+   "tipo": "credor",
+   "pago": 763310.0
+  },
+  {
+   "nome": "Start Serviços e Transportes LTDA",
+   "tipo": "credor",
+   "pago": 762297.75
+  },
+  {
+   "nome": "Smart Promocoes e Eventos LTDA",
+   "tipo": "credor",
+   "pago": 760338.24
+  },
+  {
+   "nome": "Posto Sobradinho LTDA",
+   "tipo": "credor",
+   "pago": 759033.31
+  },
+  {
+   "nome": "Aconchego Grupo de Apoio a Convivência Familiar e",
+   "tipo": "credor",
+   "pago": 756988.8
+  },
+  {
+   "nome": "Jca Comercio de Alimentos EIRELI",
+   "tipo": "credor",
+   "pago": 755986.97
+  },
+  {
+   "nome": "Associacao de Catadores de Materiais Reciclaveis D",
+   "tipo": "credor",
+   "pago": 755314.45
+  },
+  {
+   "nome": "Simpress Comércio, Locação e Serviços S/a",
+   "tipo": "credor",
+   "pago": 750000.0
+  },
+  {
+   "nome": "Instituto Cultural Black Spin Breakers",
+   "tipo": "credor",
+   "pago": 749583.82
+  },
+  {
+   "nome": "Vsg - Vision Solutions Group LTDA 2062",
+   "tipo": "credor",
+   "pago": 748194.0
+  },
+  {
+   "nome": "Instituto de Pesquisa Economica Aplicada",
+   "tipo": "credor",
+   "pago": 745850.21
+  },
+  {
+   "nome": "Tantri Arte e Cultura",
+   "tipo": "credor",
+   "pago": 745224.63
+  },
+  {
+   "nome": "Cordeiro Patrimonial e Consultoria LTDA",
+   "tipo": "credor",
+   "pago": 737165.02
+  },
+  {
+   "nome": "Support Produtos Nutricionais LTDA",
+   "tipo": "credor",
+   "pago": 733325.42
+  },
+  {
+   "nome": "Cooperativa dos Medicos Anestesiologistas do Distr",
+   "tipo": "credor",
+   "pago": 731797.4
+  },
+  {
+   "nome": "Hidrobrasileira Engenharia e Projetos LTDA",
+   "tipo": "credor",
+   "pago": 731250.15
+  },
+  {
+   "nome": "Ios Informatica Organizacao e Sistemas LTDA",
+   "tipo": "credor",
+   "pago": 728374.64
+  },
+  {
+   "nome": "Comercio de Produtos Alimenticios Di Primeira LTDA",
+   "tipo": "credor",
+   "pago": 727984.25
+  },
+  {
+   "nome": "Cto - Centro de Tecnologia Ortopédica LTDA",
+   "tipo": "credor",
+   "pago": 727961.0
+  },
+  {
+   "nome": "Sarkis e Sarkis LTDA",
+   "tipo": "credor",
+   "pago": 724927.93
+  },
+  {
+   "nome": "Honix - Elevadores, Manutencao e Comercio LTDA-EPP",
+   "tipo": "credor",
+   "pago": 724586.87
+  },
+  {
+   "nome": "Rl Comercio de Utilidades do Lar EIRELI ME",
+   "tipo": "credor",
+   "pago": 717031.07
+  },
+  {
+   "nome": "Global Web Outsourcing do Brasil S.a",
+   "tipo": "credor",
+   "pago": 711258.12
+  },
+  {
+   "nome": "Greenleaf Projetos e Serviços S/a",
+   "tipo": "credor",
+   "pago": 710716.87
+  },
+  {
+   "nome": "Fagundez Distribuicao LTDA",
+   "tipo": "credor",
+   "pago": 710325.0
+  },
+  {
+   "nome": "Cooperativa de Reciclagem Ambiental - CONSTRUIR",
+   "tipo": "credor",
+   "pago": 710295.66
+  },
+  {
+   "nome": "Instituto Bem Cultural",
+   "tipo": "credor",
+   "pago": 709954.65
+  },
+  {
+   "nome": "Abc Transportes e Terc. de Mão de Obra LTDA ME",
+   "tipo": "credor",
+   "pago": 707692.91
+  },
+  {
+   "nome": "Reis & Reis Com. de Móv. P/ Escritório LTDA",
+   "tipo": "credor",
+   "pago": 707609.0
+  },
+  {
+   "nome": "Ambiental do Brasil Estudos e Proj. Ambientais Ltd",
+   "tipo": "credor",
+   "pago": 707102.9
+  },
+  {
+   "nome": "Casa Civil do Distrito Federal",
+   "tipo": "credor",
+   "pago": 706800.0
+  },
+  {
+   "nome": "Condomínio do Bloco K da Quadra 02 Lote 09 do Sbn",
+   "tipo": "credor",
+   "pago": 704660.23
+  },
+  {
+   "nome": "Alg Rio - Comercio de Produtos LTDA",
+   "tipo": "credor",
+   "pago": 702779.94
+  },
+  {
+   "nome": "Dimaci/mg Material Cirurgico LTDA",
+   "tipo": "credor",
+   "pago": 701435.0
+  },
+  {
+   "nome": "Almix Comercio de Suprimentos LTDA",
+   "tipo": "credor",
+   "pago": 700894.23
+  },
+  {
+   "nome": "Agiel Agencia de Integraçao Empresa Escola ME",
+   "tipo": "credor",
+   "pago": 700825.66
+  },
+  {
+   "nome": "Cbmaq - Companhia Brasileira de Máquinas",
+   "tipo": "credor",
+   "pago": 699000.0
+  },
+  {
+   "nome": "Inova Transportes EIRELI",
+   "tipo": "credor",
+   "pago": 698972.08
+  },
+  {
+   "nome": "Alessandra Milani EPP",
+   "tipo": "credor",
+   "pago": 697725.0
+  },
+  {
+   "nome": "Companhia de Seguros Previdência do Sul",
+   "tipo": "credor",
+   "pago": 693693.84
+  },
+  {
+   "nome": "Freedom Veiculos Eletricos LTDA",
+   "tipo": "credor",
+   "pago": 691350.0
+  },
+  {
+   "nome": "Pupo Cozinha Industrial EIRELI",
+   "tipo": "credor",
+   "pago": 690176.85
+  },
+  {
+   "nome": "Cdv Comercial de Alimentos LTDA",
+   "tipo": "credor",
+   "pago": 689251.68
+  },
+  {
+   "nome": "Instituto Meninos por do Sol-Imp",
+   "tipo": "credor",
+   "pago": 687349.69
+  },
+  {
+   "nome": "Hospinova Distribuidora de Produtos Hospitalares L",
+   "tipo": "credor",
+   "pago": 686952.72
+  },
+  {
+   "nome": "Natulab Laboratorio S.a 2054",
+   "tipo": "credor",
+   "pago": 686395.09
+  },
+  {
+   "nome": "Hydros Soluções Ambientais LTDA",
+   "tipo": "credor",
+   "pago": 686318.76
+  },
+  {
+   "nome": "Transvepar Transportes e V Pr LTDA",
+   "tipo": "credor",
+   "pago": 680649.17
+  },
+  {
+   "nome": "Associacao dos Moradores do Projeto Lucio Costa",
+   "tipo": "credor",
+   "pago": 679718.04
+  },
+  {
+   "nome": "Emplacom Negocios Comercio e Servicos EIRELI",
+   "tipo": "credor",
+   "pago": 678811.94
+  },
+  {
+   "nome": "Cooperativa de Trabalho Renove de Residuos Solido",
+   "tipo": "credor",
+   "pago": 675133.36
+  },
+  {
+   "nome": "Projeto Nova Vida",
+   "tipo": "credor",
+   "pago": 670775.01
+  },
+  {
+   "nome": "Polo Clima Instalacao e Manutencao de Ar Condicion",
+   "tipo": "credor",
+   "pago": 670250.6
+  },
+  {
+   "nome": "Hospital Regional de Planaltina",
+   "tipo": "credor",
+   "pago": 668807.45
+  },
+  {
+   "nome": "Federação do Esporte Universitário do Distrito Fed",
+   "tipo": "credor",
+   "pago": 665378.13
+  },
+  {
+   "nome": "Uniao Quimica Farmaceutica Nacional S a 2054",
+   "tipo": "credor",
+   "pago": 662466.32
+  },
+  {
+   "nome": "Capital DF Administração de Centro de Convenções S",
+   "tipo": "credor",
+   "pago": 661551.45
+  },
+  {
+   "nome": "Associação Esportiva e Recreativa Cerrado",
+   "tipo": "credor",
+   "pago": 652873.05
+  },
+  {
+   "nome": "Pointer Servicos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 652788.0
+  },
+  {
+   "nome": "Associação dos Produtores Rurais da Pedra Fundamen",
+   "tipo": "credor",
+   "pago": 649988.92
+  },
+  {
+   "nome": "Cooperlimpo de Catadores Brasil",
+   "tipo": "credor",
+   "pago": 648713.04
+  },
+  {
+   "nome": "Lider Taxi Aereo S/a - Air Brasil",
+   "tipo": "credor",
+   "pago": 645478.14
+  },
+  {
+   "nome": "Caixa Escolar do Cep Saúde de Planaltina-DF",
+   "tipo": "credor",
+   "pago": 642881.25
+  },
+  {
+   "nome": "Ministerio do Planejamento e Gestao",
+   "tipo": "credor",
+   "pago": 642074.99
+  },
+  {
+   "nome": "G.s.i. Gestao de Seguranca Integrada Vigilancia e",
+   "tipo": "credor",
+   "pago": 641625.97
+  },
+  {
+   "nome": "Vgr Serviços e Construções EIRELI",
+   "tipo": "credor",
+   "pago": 639663.86
+  },
+  {
+   "nome": "Sete Servicos Tecnicos Especializados LTDA",
+   "tipo": "credor",
+   "pago": 636333.42
+  },
+  {
+   "nome": "Empresa Brasileira de Pesquisa Agropecuaria - EMBR",
+   "tipo": "credor",
+   "pago": 634363.12
+  },
+  {
+   "nome": "Diamed Latino America S.a 2054",
+   "tipo": "credor",
+   "pago": 633618.74
+  },
+  {
+   "nome": "Recamonde Artefatos de Couro LTDA",
+   "tipo": "credor",
+   "pago": 630795.9
+  },
+  {
+   "nome": "Cooperativa de Catadores de Materiais Reciclaveis",
+   "tipo": "credor",
+   "pago": 628334.21
+  },
+  {
+   "nome": "Bernardo de SA Const Incorporad e Empreend Imobili",
+   "tipo": "credor",
+   "pago": 625393.81
+  },
+  {
+   "nome": "Solo Network Brasil LTDA",
+   "tipo": "credor",
+   "pago": 622292.92
+  },
+  {
+   "nome": "Davita Serviços de Nefrologia Distrito Federal Ltd",
+   "tipo": "credor",
+   "pago": 619820.27
+  },
+  {
+   "nome": "Centro Oeste Produtos Laboratoriais LTDA",
+   "tipo": "credor",
+   "pago": 614137.0
+  },
+  {
+   "nome": "Saude Comercio de Produtos Hospitalares LTDA EPP",
+   "tipo": "credor",
+   "pago": 610117.41
+  },
+  {
+   "nome": "Mr Peças e Serviços Automotores LTDA",
+   "tipo": "credor",
+   "pago": 609306.7
+  },
+  {
+   "nome": "Biomig Materiais Medico-Hospitalares LTDA 2062",
+   "tipo": "credor",
+   "pago": 608760.0
+  },
+  {
+   "nome": "Clinica Villas Boas S/a",
+   "tipo": "credor",
+   "pago": 603883.0
+  },
+  {
+   "nome": "Obras Sociais do Centro Espírita Irmão Áureo",
+   "tipo": "credor",
+   "pago": 602865.0
+  },
+  {
+   "nome": "Caixa Escolar da Escola Tecnica de Braslia",
+   "tipo": "credor",
+   "pago": 601012.5
+  },
+  {
+   "nome": "Associaçao Beneficente Caverna de Adulao",
+   "tipo": "credor",
+   "pago": 600000.0
+  },
+  {
+   "nome": "Instituto de Educação e Assistência Social Crescer",
+   "tipo": "credor",
+   "pago": 600000.0
+  },
+  {
+   "nome": "Ong - Salve a Si",
+   "tipo": "credor",
+   "pago": 600000.0
+  },
+  {
+   "nome": "Transfederal Transporte de Valores LTDA",
+   "tipo": "credor",
+   "pago": 599484.14
+  },
+  {
+   "nome": "Amazonia Industria e Comercio LTDA 2062",
+   "tipo": "credor",
+   "pago": 599250.0
+  },
+  {
+   "nome": "Tafa Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 598038.67
+  },
+  {
+   "nome": "Associação de Catadores Recicla Mais Brasil",
+   "tipo": "credor",
+   "pago": 598032.04
+  },
+  {
+   "nome": "DF Sec de Saude Hosp Reg do Paranoa",
+   "tipo": "credor",
+   "pago": 597876.88
+  },
+  {
+   "nome": "Gama Consultoria Financeira e Participacoes S/a",
+   "tipo": "credor",
+   "pago": 597802.15
+  },
+  {
+   "nome": "Quartz Construções e Serviços de Reformas LTDA",
+   "tipo": "credor",
+   "pago": 597751.94
+  },
+  {
+   "nome": "Sintrex Engenharia Eletro Eletronica LTDA",
+   "tipo": "credor",
+   "pago": 596120.26
+  },
+  {
+   "nome": "Biotec Prod.plasticos e Metálicos LTDA",
+   "tipo": "credor",
+   "pago": 596098.8
+  },
+  {
+   "nome": "Multh Tec Assistencia e Comercio de Maquinas LTDA",
+   "tipo": "credor",
+   "pago": 595723.52
+  },
+  {
+   "nome": "Fundacao Oswaldo Cruz",
+   "tipo": "credor",
+   "pago": 595202.29
+  },
+  {
+   "nome": "Neve Industria e Comercio de Produtos Cirurgicos L",
+   "tipo": "credor",
+   "pago": 594820.88
+  },
+  {
+   "nome": "Idheias - Instituto de Desenv Humano, Empreend, In",
+   "tipo": "credor",
+   "pago": 594448.27
+  },
+  {
+   "nome": "Instituto Bombeiros de Responsabilidade Social - I",
+   "tipo": "credor",
+   "pago": 591230.74
+  },
+  {
+   "nome": "Rede D'or Sao Luiz S.a",
+   "tipo": "credor",
+   "pago": 588773.58
+  },
+  {
+   "nome": "Dw Service Eirelli EPP",
+   "tipo": "credor",
+   "pago": 587013.01
+  },
+  {
+   "nome": "Sandu Comercio e Distribuicao de Produtos LTDA",
+   "tipo": "credor",
+   "pago": 586415.08
+  },
+  {
+   "nome": "Four Med Importação de Produtos Médicos Hospitalar",
+   "tipo": "credor",
+   "pago": 584169.19
+  },
+  {
+   "nome": "Ceilândia Esporte Clube",
+   "tipo": "credor",
+   "pago": 583530.82
+  },
+  {
+   "nome": "Cide - Capacitação, Inserção e Desenvolvimento",
+   "tipo": "credor",
+   "pago": 580028.44
+  },
+  {
+   "nome": "Instituto Brasil Adentro - IBA",
+   "tipo": "credor",
+   "pago": 580000.0
+  },
+  {
+   "nome": "Mazimu's Serviços Especializados EIRELI",
+   "tipo": "credor",
+   "pago": 576001.21
+  },
+  {
+   "nome": "Associação Lar Infantil Chico Xavier",
+   "tipo": "credor",
+   "pago": 575040.24
+  },
+  {
+   "nome": "Hospital Santa Marta LTDA",
+   "tipo": "credor",
+   "pago": 574871.25
+  },
+  {
+   "nome": "Caixa Escolar do Cief",
+   "tipo": "credor",
+   "pago": 571650.0
+  },
+  {
+   "nome": "Assoc. dos Catadores de Papel Papelao e Materiais",
+   "tipo": "credor",
+   "pago": 569559.63
+  },
+  {
+   "nome": "Rb Administradora de Imóveis LTDA",
+   "tipo": "credor",
+   "pago": 569452.86
+  },
+  {
+   "nome": "Global Hosp. Comércio de Equipamentos Médicos Ltd",
+   "tipo": "credor",
+   "pago": 568844.25
+  },
+  {
+   "nome": "Stag Central de Estágios LTDA",
+   "tipo": "credor",
+   "pago": 567523.04
+  },
+  {
+   "nome": "Centrais Eletricas do Norte do Brasil SA",
+   "tipo": "credor",
+   "pago": 567092.3
+  },
+  {
+   "nome": "Companhia Imobiliaria de Brasilia TERRACAP",
+   "tipo": "credor",
+   "pago": 565390.57
+  },
+  {
+   "nome": "Orion Engenharia e Tecnologia S/a",
+   "tipo": "credor",
+   "pago": 565363.96
+  },
+  {
+   "nome": "Principal Construcoes LTDA",
+   "tipo": "credor",
+   "pago": 564159.96
+  },
+  {
+   "nome": "Greiner Bio-One Brasil Produtos Medicos Hospitalar",
+   "tipo": "credor",
+   "pago": 563857.7
+  },
+  {
+   "nome": "Instituto Pro Brasil",
+   "tipo": "credor",
+   "pago": 563673.23
+  },
+  {
+   "nome": "Rubi Construtora e Consultoria LTDA",
+   "tipo": "credor",
+   "pago": 559990.9
+  },
+  {
+   "nome": "Obras Sociais Sao Sebastiao de Brazlandia",
+   "tipo": "credor",
+   "pago": 559690.5
+  },
+  {
+   "nome": "Ghirotti Produções Cinematográficas EIRELI",
+   "tipo": "credor",
+   "pago": 558642.35
+  },
+  {
+   "nome": "Multipla Construcoes e Servicos EIRELI",
+   "tipo": "credor",
+   "pago": 556833.8
+  },
+  {
+   "nome": "Médica Produtos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 555828.54
+  },
+  {
+   "nome": "Mv Eventos Artisticos e Esportivos - EIRELI",
+   "tipo": "credor",
+   "pago": 553067.09
+  },
+  {
+   "nome": "Associação Ludocriarte",
+   "tipo": "credor",
+   "pago": 551837.92
+  },
+  {
+   "nome": "Ledluz Industria e Comercio EIRELI",
+   "tipo": "credor",
+   "pago": 551022.73
+  },
+  {
+   "nome": "Banco Itau Unibanco S.a",
+   "tipo": "credor",
+   "pago": 550406.63
+  },
+  {
+   "nome": "O Recanto das Emas Crew - Rec - DF",
+   "tipo": "credor",
+   "pago": 549916.86
+  },
+  {
+   "nome": "Hospital Regional de Samambaia",
+   "tipo": "credor",
+   "pago": 549292.52
+  },
+  {
+   "nome": "Traffic Solutions Equip. Serv. Sinalização LTDA",
+   "tipo": "credor",
+   "pago": 548650.0
+  },
+  {
+   "nome": "Canon Medical Systems do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 547995.12
+  },
+  {
+   "nome": "Associação Cresce DF",
+   "tipo": "credor",
+   "pago": 545788.28
+  },
+  {
+   "nome": "Federaçao de Volei do Distrito Federal",
+   "tipo": "credor",
+   "pago": 545457.26
+  },
+  {
+   "nome": "Import Service Material Médico Hospitalar LTDA",
+   "tipo": "credor",
+   "pago": 544904.2
+  },
+  {
+   "nome": "Amcor Flexibles Brasil LTDA",
+   "tipo": "credor",
+   "pago": 544691.34
+  },
+  {
+   "nome": "Dental Cremer Produtos Odontologicos S.a",
+   "tipo": "credor",
+   "pago": 542362.76
+  },
+  {
+   "nome": "Sortech - Consultoria e Desenvolvimento de Soluçõe",
+   "tipo": "credor",
+   "pago": 540978.82
+  },
+  {
+   "nome": "Sabor Essencial Indust. e Comercio de Alimentos",
+   "tipo": "credor",
+   "pago": 540215.76
+  },
+  {
+   "nome": "Acf Servicos de Limpeza Transporte e Produtos Eire",
+   "tipo": "credor",
+   "pago": 535369.53
+  },
+  {
+   "nome": "Imoveis Estrelas Administracao e Investimentos Ltd",
+   "tipo": "credor",
+   "pago": 530400.0
+  },
+  {
+   "nome": "Klimt- Agencia de Publicidade LTDA",
+   "tipo": "credor",
+   "pago": 529789.16
+  },
+  {
+   "nome": "Vale do Ribeira Internet LTDA-ME",
+   "tipo": "credor",
+   "pago": 527798.5
+  },
+  {
+   "nome": "F.f. Controle e Certificação LTDA - SECCOL",
+   "tipo": "credor",
+   "pago": 526735.32
+  },
+  {
+   "nome": "Prime Loc. de Mão de Obra e Terc. de Serviços LTDA",
+   "tipo": "credor",
+   "pago": 524183.23
+  },
+  {
+   "nome": "Casa Limpa Dedetizadora LTDA",
+   "tipo": "credor",
+   "pago": 520774.37
+  },
+  {
+   "nome": "Voetur Turismo e Representações LTDA",
+   "tipo": "credor",
+   "pago": 518246.63
+  },
+  {
+   "nome": "Centro Oeste Comércio e Serviços EIRELI",
+   "tipo": "credor",
+   "pago": 517236.62
+  },
+  {
+   "nome": "Kanafelx Indústria e Comércio de Plásticos LTDA",
+   "tipo": "credor",
+   "pago": 517037.0
+  },
+  {
+   "nome": "Instituto de Medicina Nuclear e Endocrinologia de",
+   "tipo": "credor",
+   "pago": 516903.04
+  },
+  {
+   "nome": "Extimplaca Comercio de Placas Veiculares LTDA",
+   "tipo": "credor",
+   "pago": 516566.18
+  },
+  {
+   "nome": "Partner Farma Distribuidora de Medicamentos EIRELI",
+   "tipo": "credor",
+   "pago": 515918.38
+  },
+  {
+   "nome": "Hospfar Industria e Comercio de Produtos Hospitala",
+   "tipo": "credor",
+   "pago": 513377.12
+  },
+  {
+   "nome": "Cimed Indústria de Medicamentos LTDA",
+   "tipo": "credor",
+   "pago": 512711.38
+  },
+  {
+   "nome": "Sameh Solucoes Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 512439.4
+  },
+  {
+   "nome": "Tci Bpo - Tecnologia , Conhecimenyo e Informação",
+   "tipo": "credor",
+   "pago": 511000.0
+  },
+  {
+   "nome": "Centro Cultural Ferrok",
+   "tipo": "credor",
+   "pago": 510912.33
+  },
+  {
+   "nome": "Ibeti - Inst. Bras. de Empreend. Tec. e Inovação",
+   "tipo": "credor",
+   "pago": 509812.8
+  },
+  {
+   "nome": "Raiz Consultoria Hídrica e Ambiental LTDA",
+   "tipo": "credor",
+   "pago": 508841.64
+  },
+  {
+   "nome": "Eloneth Habitacao Consultoria e Assessoria Empresa",
+   "tipo": "credor",
+   "pago": 507251.04
+  },
+  {
+   "nome": "Associacao dos Catadores e Recic. de Residuos Soli",
+   "tipo": "credor",
+   "pago": 506601.26
+  },
+  {
+   "nome": "Associação dos Trab Rurais da Agric Familiar Assen",
+   "tipo": "credor",
+   "pago": 506537.53
+  },
+  {
+   "nome": "Kpmg Auditores Independentes",
+   "tipo": "credor",
+   "pago": 506143.64
+  },
+  {
+   "nome": "West Parts Pecas e Lubrificantes EIRELI",
+   "tipo": "credor",
+   "pago": 505303.09
+  },
+  {
+   "nome": "Balanças Vargas LTDA",
+   "tipo": "credor",
+   "pago": 505000.0
+  },
+  {
+   "nome": "Rimtec Manutencao de Equipamentos Hospitalares Ltd",
+   "tipo": "credor",
+   "pago": 503348.12
+  },
+  {
+   "nome": "Ls Music Produções Artísticas LTDA",
+   "tipo": "credor",
+   "pago": 501075.0
+  },
+  {
+   "nome": "Ministerio da Justica",
+   "tipo": "credor",
+   "pago": 500971.68
+  },
+  {
+   "nome": "Marco Aurélio Amaro da Silva EPP",
+   "tipo": "credor",
+   "pago": 500000.0
+  },
+  {
+   "nome": "Grêmio Recreativo Arraia Formiga da Roça-Grafr",
+   "tipo": "credor",
+   "pago": 499559.3
+  },
+  {
+   "nome": "Brasmedica Hospitalar e Ortopedica LTDA",
+   "tipo": "credor",
+   "pago": 498592.75
+  },
+  {
+   "nome": "Gartner do Brasil Servicos de Pesquisas LTDA",
+   "tipo": "credor",
+   "pago": 491179.22
+  },
+  {
+   "nome": "Ministerio da Fazenda",
+   "tipo": "credor",
+   "pago": 489845.22
+  },
+  {
+   "nome": "Instituto Eva - Empoderamento, Valorização e Autoe",
+   "tipo": "credor",
+   "pago": 489732.2
+  },
+  {
+   "nome": "Notoriun Tecnologia em Software LTDA",
+   "tipo": "credor",
+   "pago": 488951.09
+  },
+  {
+   "nome": "Ts1 Comercio de Informatica EIRELI",
+   "tipo": "credor",
+   "pago": 488000.0
+  },
+  {
+   "nome": "Engeltech Equipamentos Medico Hospitalar LTDA",
+   "tipo": "credor",
+   "pago": 487549.48
+  },
+  {
+   "nome": "Tci Bpo - Tecnologia, Conhecimento e Informacao S/",
+   "tipo": "credor",
+   "pago": 484895.0
+  },
+  {
+   "nome": "Terumo Bct Tecnologia Médica LTDA",
+   "tipo": "credor",
+   "pago": 484557.5
+  },
+  {
+   "nome": "Benenutri Comercial LTDA",
+   "tipo": "credor",
+   "pago": 484452.65
+  },
+  {
+   "nome": "Condominio Gama Shopping",
+   "tipo": "credor",
+   "pago": 483798.08
+  },
+  {
+   "nome": "Della Medicamentos EIRELI",
+   "tipo": "credor",
+   "pago": 482623.12
+  },
+  {
+   "nome": "Rede D'or Sao Luiz S.a",
+   "tipo": "credor",
+   "pago": 482551.2
+  },
+  {
+   "nome": "Caixa Escolar da Escola Parque da Natureza de Braz",
+   "tipo": "credor",
+   "pago": 481617.5
+  },
+  {
+   "nome": "D. dos Santos Pereira EIRELI",
+   "tipo": "credor",
+   "pago": 480998.43
+  },
+  {
+   "nome": "Premium Hospitalar EIRELI",
+   "tipo": "credor",
+   "pago": 480753.6
+  },
+  {
+   "nome": "Es Comércio de Eletrodomésticos LTDA EPP",
+   "tipo": "credor",
+   "pago": 480605.43
+  },
+  {
+   "nome": "5 Instituto Tecnologico - Sociedade Civil de Prof",
+   "tipo": "credor",
+   "pago": 477508.23
+  },
+  {
+   "nome": "Equipe Channel Producoes e Eventos Nacionais e Int",
+   "tipo": "credor",
+   "pago": 476816.0
+  },
+  {
+   "nome": "Banco do Brasil S/a",
+   "tipo": "credor",
+   "pago": 476520.93
+  },
+  {
+   "nome": "Cult Rodas Unidade Movel LTDA - EPP",
+   "tipo": "credor",
+   "pago": 476000.0
+  },
+  {
+   "nome": "Centro Cultural Dancar É Arte",
+   "tipo": "credor",
+   "pago": 475594.4
+  },
+  {
+   "nome": "Central de Reciclagem do Varjao - CRV",
+   "tipo": "credor",
+   "pago": 474946.52
+  },
+  {
+   "nome": "Peigon Producoes Culturais EIRELI",
+   "tipo": "credor",
+   "pago": 474220.0
+  },
+  {
+   "nome": "Comércio de Materiais de Construções Cavalheiros L",
+   "tipo": "credor",
+   "pago": 473663.95
+  },
+  {
+   "nome": "Arquipix Ind e com de Moveis Corporativos EIRELI",
+   "tipo": "credor",
+   "pago": 473370.0
+  },
+  {
+   "nome": "Teltronic Brasil LTDA",
+   "tipo": "credor",
+   "pago": 472608.77
+  },
+  {
+   "nome": "Caixa Escolar da Escola Técnica de Ceilândia",
+   "tipo": "credor",
+   "pago": 470750.0
+  },
+  {
+   "nome": "Ricardo Alves Ramos de Brito Extintores ME",
+   "tipo": "credor",
+   "pago": 468617.26
+  },
+  {
+   "nome": "Solumed Distribuidora de Medicamentos e Produtos P",
+   "tipo": "credor",
+   "pago": 467921.4
+  },
+  {
+   "nome": "Associação Magna de Desportes",
+   "tipo": "credor",
+   "pago": 466782.05
+  },
+  {
+   "nome": "Nipro Medical Corporation Produtos Médicos LTDA",
+   "tipo": "credor",
+   "pago": 465563.28
+  },
+  {
+   "nome": "Hospital Regional de Brazlandia",
+   "tipo": "credor",
+   "pago": 464901.39
+  },
+  {
+   "nome": "Fast Fleet Gestao de Frotas EIRELI",
+   "tipo": "credor",
+   "pago": 463579.31
+  },
+  {
+   "nome": "Tribunal de Contas da Uniao",
+   "tipo": "credor",
+   "pago": 461246.58
+  },
+  {
+   "nome": "Lettel Distribuidora de Telefonia LTDA",
+   "tipo": "credor",
+   "pago": 460785.95
+  },
+  {
+   "nome": "Wr Empreendimentos Imobiliarios LTDA",
+   "tipo": "credor",
+   "pago": 458840.0
+  },
+  {
+   "nome": "Associacao Maria da Conceicao",
+   "tipo": "credor",
+   "pago": 458244.0
+  },
+  {
+   "nome": "Associacao dos Idosos da Ceilandia DF",
+   "tipo": "credor",
+   "pago": 458244.0
+  },
+  {
+   "nome": "Progr. Atend. às Demandas Judiciais em Saúde",
+   "tipo": "credor",
+   "pago": 458141.13
+  },
+  {
+   "nome": "S & S Medical LTDA",
+   "tipo": "credor",
+   "pago": 457500.0
+  },
+  {
+   "nome": "Policia Militar do Estado de Mato Grosso",
+   "tipo": "credor",
+   "pago": 457078.59
+  },
+  {
+   "nome": "Avenida Shopping Empreendimentos Imobiliarios LTDA",
+   "tipo": "credor",
+   "pago": 456251.71
+  },
+  {
+   "nome": "City Service Seguranca LTDA",
+   "tipo": "credor",
+   "pago": 455462.25
+  },
+  {
+   "nome": "Elto Industrial Confecção LTDA - ME",
+   "tipo": "credor",
+   "pago": 455078.76
+  },
+  {
+   "nome": "Networld Telecomunicacoes do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 454435.6
+  },
+  {
+   "nome": "Edge Technology LTDA",
+   "tipo": "credor",
+   "pago": 451754.24
+  },
+  {
+   "nome": "Facilita Serviços Vendas e Assistencia Tec. Ind.lt",
+   "tipo": "credor",
+   "pago": 451360.0
+  },
+  {
+   "nome": "Caixa Escolar do Centro Educacional 104 do Recanto",
+   "tipo": "credor",
+   "pago": 450104.75
+  },
+  {
+   "nome": "Científica Médica Hospitalar LTDA",
+   "tipo": "credor",
+   "pago": 448768.79
+  },
+  {
+   "nome": "Kadu Comercio e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 448488.0
+  },
+  {
+   "nome": "Centro Social Formar",
+   "tipo": "credor",
+   "pago": 447752.4
+  },
+  {
+   "nome": "Obras Benedita Cambiagio - OBC",
+   "tipo": "credor",
+   "pago": 447752.4
+  },
+  {
+   "nome": "Confederação Brasileira de Kickboxing",
+   "tipo": "credor",
+   "pago": 446243.91
+  },
+  {
+   "nome": "Associacao dos Idosos de Taguatinga DF",
+   "tipo": "credor",
+   "pago": 445814.0
+  },
+  {
+   "nome": "Centro Norte Sinalização Viária Comercial LTDA",
+   "tipo": "credor",
+   "pago": 444900.0
+  },
+  {
+   "nome": "Serviset Tecnologia e Facilities LTDA",
+   "tipo": "credor",
+   "pago": 442981.32
+  },
+  {
+   "nome": "Defender Conservacao e Limpeza LTDA",
+   "tipo": "credor",
+   "pago": 442830.72
+  },
+  {
+   "nome": "Associacao dos Produtores Rurais da Fazenda Larga",
+   "tipo": "credor",
+   "pago": 439980.35
+  },
+  {
+   "nome": "Extreme Digital Consultoria e Representações LTDA",
+   "tipo": "credor",
+   "pago": 438900.0
+  },
+  {
+   "nome": "G. B. da Silva Equipamentos de Sinalizacao",
+   "tipo": "credor",
+   "pago": 438894.32
+  },
+  {
+   "nome": "Rofemax Importadora de Embalagens LTDA",
+   "tipo": "credor",
+   "pago": 438856.51
+  },
+  {
+   "nome": "Distribuidora Brasileira de Asfalto LTDA 2062",
+   "tipo": "credor",
+   "pago": 435913.79
+  },
+  {
+   "nome": "Ms2 Participações e Empreendimentos LTDA",
+   "tipo": "credor",
+   "pago": 435680.0
+  },
+  {
+   "nome": "Diretoria Geral de Saúde de Santa Maria",
+   "tipo": "credor",
+   "pago": 435172.07
+  },
+  {
+   "nome": "E Pinto Confecções ME",
+   "tipo": "credor",
+   "pago": 434000.0
+  },
+  {
+   "nome": "Cig - Centro de Imagens Gama LTDA",
+   "tipo": "credor",
+   "pago": 433784.38
+  },
+  {
+   "nome": "Sétima Produções Culturais EIRELI",
+   "tipo": "credor",
+   "pago": 433737.75
+  },
+  {
+   "nome": "Associacao de Catadores de Mat Recicl Vencendo Os",
+   "tipo": "credor",
+   "pago": 431792.08
+  },
+  {
+   "nome": "Comunicação, Design Set LTDA",
+   "tipo": "credor",
+   "pago": 431000.0
+  },
+  {
+   "nome": "R7 Facilities - Serviços de Engenharia EIRELI",
+   "tipo": "credor",
+   "pago": 429787.85
+  },
+  {
+   "nome": "Organike Gestao e Cursos em Saude EIRELI ME",
+   "tipo": "credor",
+   "pago": 428516.56
+  },
+  {
+   "nome": "Servico Federal de Processamento de Dados - SERPRO",
+   "tipo": "credor",
+   "pago": 428345.14
+  },
+  {
+   "nome": "Clube do Violeiro Caipira de Brasília",
+   "tipo": "credor",
+   "pago": 425619.09
+  },
+  {
+   "nome": "Confederacao Brasileira de Canoagem",
+   "tipo": "credor",
+   "pago": 424768.8
+  },
+  {
+   "nome": "Cooperativa de Trabalho de Catadores Ecolimpo LTDA",
+   "tipo": "credor",
+   "pago": 424244.92
+  },
+  {
+   "nome": "Ministerio da Fazenda",
+   "tipo": "credor",
+   "pago": 424173.24
+  },
+  {
+   "nome": "Bentley Systems Cone Sul",
+   "tipo": "credor",
+   "pago": 423550.26
+  },
+  {
+   "nome": "Instituto Casa da Vila",
+   "tipo": "credor",
+   "pago": 421765.81
+  },
+  {
+   "nome": "Centro de Ensino e Reabilitacao - CER",
+   "tipo": "credor",
+   "pago": 416520.0
+  },
+  {
+   "nome": "Convatec Brasil LTDA",
+   "tipo": "credor",
+   "pago": 416472.8
+  },
+  {
+   "nome": "T.c.g. Fonseca Confecções EIRELI",
+   "tipo": "credor",
+   "pago": 416177.5
+  },
+  {
+   "nome": "Agencia Aerotur LTDA - EPP",
+   "tipo": "credor",
+   "pago": 413796.17
+  },
+  {
+   "nome": "Mbm Seguradora S/a",
+   "tipo": "credor",
+   "pago": 412783.48
+  },
+  {
+   "nome": "J.r. de Almeida Aredes ME",
+   "tipo": "credor",
+   "pago": 412765.0
+  },
+  {
+   "nome": "Rd7 Produções de Eventos Inteligentes LTDA",
+   "tipo": "credor",
+   "pago": 411087.0
+  },
+  {
+   "nome": "Nucleo de Diagnose e Microcirurgia Ocular de Brasi",
+   "tipo": "credor",
+   "pago": 410945.47
+  },
+  {
+   "nome": "Antar Investimentos e Participações EIRELI",
+   "tipo": "credor",
+   "pago": 410673.07
+  },
+  {
+   "nome": "Geo Logica - Consultoria Ambiental LTDA",
+   "tipo": "credor",
+   "pago": 407221.8
+  },
+  {
+   "nome": "Construtora Fernandes e Araujo LTDA-ME",
+   "tipo": "credor",
+   "pago": 405670.21
+  },
+  {
+   "nome": "Hypofarma Instituto de Hypodermia e Farmacia LTDA",
+   "tipo": "credor",
+   "pago": 402742.5
+  },
+  {
+   "nome": "Alltech - Solucoes em Tecnologia LTDA",
+   "tipo": "credor",
+   "pago": 401951.96
+  },
+  {
+   "nome": "Apam do Centro Interescolar de Linguas de Brasili",
+   "tipo": "credor",
+   "pago": 401816.25
+  },
+  {
+   "nome": "Diamante Engenharia e Comercio LTDA",
+   "tipo": "credor",
+   "pago": 401340.08
+  },
+  {
+   "nome": "Pentag Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 401104.6
+  },
+  {
+   "nome": "Banco Central do Brasil",
+   "tipo": "credor",
+   "pago": 400789.81
+  },
+  {
+   "nome": "Azevedo Imoveis EIRELI EPP",
+   "tipo": "credor",
+   "pago": 400278.38
+  },
+  {
+   "nome": "Karibu Cinema LTDA ME",
+   "tipo": "credor",
+   "pago": 400000.0
+  },
+  {
+   "nome": "Distribuidora Fxo EIRELI",
+   "tipo": "credor",
+   "pago": 399280.05
+  },
+  {
+   "nome": "Departamento Intersindical de Estatistica e Estudo",
+   "tipo": "credor",
+   "pago": 398835.81
+  },
+  {
+   "nome": "Expresso Brasil- Producoes de Audio Visuais EIRELI",
+   "tipo": "credor",
+   "pago": 398770.0
+  },
+  {
+   "nome": "Ntca Produções Artisticas LTDA ME",
+   "tipo": "credor",
+   "pago": 396950.0
+  },
+  {
+   "nome": "Accumed Produtos Medico Hospitalares LTDA 2062",
+   "tipo": "credor",
+   "pago": 396672.49
+  },
+  {
+   "nome": "Associação Cultural Musica e Cidadania",
+   "tipo": "credor",
+   "pago": 395098.92
+  },
+  {
+   "nome": "Etica Consultoria Empresarial e Gerenciamento de I",
+   "tipo": "credor",
+   "pago": 393576.24
+  },
+  {
+   "nome": "Impermear Serviços de Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 392995.27
+  },
+  {
+   "nome": "Connec Telecomunicacoes e Informatica LTDA",
+   "tipo": "credor",
+   "pago": 392868.87
+  },
+  {
+   "nome": "Caixa Escolar do Centro de Ensino Medio Ave Branca",
+   "tipo": "credor",
+   "pago": 392177.5
+  },
+  {
+   "nome": "Viva Produtos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 392150.0
+  },
+  {
+   "nome": "Inesc Instituto de Estudos Socioeconomicos",
+   "tipo": "credor",
+   "pago": 391554.43
+  },
+  {
+   "nome": "Construcen Administracao e Incorporacao LTDA",
+   "tipo": "credor",
+   "pago": 391508.12
+  },
+  {
+   "nome": "Cooperativa de Reciclagem Ambiental - PLASFERRO",
+   "tipo": "credor",
+   "pago": 391110.59
+  },
+  {
+   "nome": "Luiz Caio Avila Diniz",
+   "tipo": "credor",
+   "pago": 390113.74
+  },
+  {
+   "nome": "Associacao dos Artesaos de Brazlandia",
+   "tipo": "credor",
+   "pago": 388727.56
+  },
+  {
+   "nome": "Associacao Mista dos Agric.famil., Org.e Prod.rura",
+   "tipo": "credor",
+   "pago": 388108.39
+  },
+  {
+   "nome": "Construtora Ldn LTDA",
+   "tipo": "credor",
+   "pago": 386409.6
+  },
+  {
+   "nome": "Shempo Industria e Comercio LTDA",
+   "tipo": "credor",
+   "pago": 385686.07
+  },
+  {
+   "nome": "Dedetizadora Folha EIRELI ME",
+   "tipo": "credor",
+   "pago": 385027.29
+  },
+  {
+   "nome": "Tribunal de Contas do Estado de Goias",
+   "tipo": "credor",
+   "pago": 383788.32
+  },
+  {
+   "nome": "Astrazeneca do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 382723.8
+  },
+  {
+   "nome": "R3 Cooperativa de Catadores de Santa Maria",
+   "tipo": "credor",
+   "pago": 380512.42
+  },
+  {
+   "nome": "Apam do Centro Interescolar de Linguas de Ceilandi",
+   "tipo": "credor",
+   "pago": 380283.75
+  },
+  {
+   "nome": "Terra Azul Alimentação Coletiva e Serviços LTDA",
+   "tipo": "credor",
+   "pago": 378263.63
+  },
+  {
+   "nome": "N B Distribuidora e Importadora de Produtos e Equi",
+   "tipo": "credor",
+   "pago": 378051.74
+  },
+  {
+   "nome": "Conrado & Conrado LTDA",
+   "tipo": "credor",
+   "pago": 377508.22
+  },
+  {
+   "nome": "Vc Eventos e Produções LTDA",
+   "tipo": "credor",
+   "pago": 376743.6
+  },
+  {
+   "nome": "Rhox - Comunicação de Dados LTDA",
+   "tipo": "credor",
+   "pago": 376625.4
+  },
+  {
+   "nome": "Medgran Ind. e Com. de Prod. Hosp. LTDA - ME",
+   "tipo": "credor",
+   "pago": 376458.11
+  },
+  {
+   "nome": "Home - Hospital Ortopedico e Medicina Especializad",
+   "tipo": "credor",
+   "pago": 376210.82
+  },
+  {
+   "nome": "Companhia Nacional de Abastecimento Conab",
+   "tipo": "credor",
+   "pago": 375894.87
+  },
+  {
+   "nome": "W. de Oliveira Junior Equipamentos Rodoviários",
+   "tipo": "credor",
+   "pago": 374500.0
+  },
+  {
+   "nome": "Centro Assistencial Maria Carmen Colera-Cac",
+   "tipo": "credor",
+   "pago": 373127.0
+  },
+  {
+   "nome": "Bioline Fios Cirurgicos LTDA 2062",
+   "tipo": "credor",
+   "pago": 372137.1
+  },
+  {
+   "nome": "Telefonica Brasil S/a",
+   "tipo": "credor",
+   "pago": 371850.77
+  },
+  {
+   "nome": "Broto Construtora e Empreendimentos Imobiliários L",
+   "tipo": "credor",
+   "pago": 371521.02
+  },
+  {
+   "nome": "Nuctech do Brasil LTDA",
+   "tipo": "credor",
+   "pago": 371506.03
+  },
+  {
+   "nome": "Fullgraph Gráfica e Editora LTDA",
+   "tipo": "credor",
+   "pago": 371368.27
+  },
+  {
+   "nome": "Cooperativa de Trabalho de Reciclagem Ambiental da",
+   "tipo": "credor",
+   "pago": 370281.66
+  },
+  {
+   "nome": "Fazer Valer - FV",
+   "tipo": "credor",
+   "pago": 369642.2
+  },
+  {
+   "nome": "Caixa Escolar do Centro de Ensino Fundamental Nº 2",
+   "tipo": "credor",
+   "pago": 368916.63
+  },
+  {
+   "nome": "Edera Distribuidora de Med. EIRELI-ME",
+   "tipo": "credor",
+   "pago": 365955.64
+  },
+  {
+   "nome": "Bi Comercial de Peças e Serviços EIRELI",
+   "tipo": "credor",
+   "pago": 365610.13
+  },
+  {
+   "nome": "Pick-Up Center Tecnologia em Pick-Up's e Caminhoes",
+   "tipo": "credor",
+   "pago": 365534.15
+  },
+  {
+   "nome": "Rbr Comércio de Produtos Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 365190.0
+  },
+  {
+   "nome": "Campos Representacao, Assessoria, Consultoria e Se",
+   "tipo": "credor",
+   "pago": 364043.36
+  },
+  {
+   "nome": "Caixa Escolar do Centro Educacional Sao Bartolomeu",
+   "tipo": "credor",
+   "pago": 364034.63
+  },
+  {
+   "nome": "A Mais Investimentos Imobiliarios EIRELI",
+   "tipo": "credor",
+   "pago": 364000.0
+  },
+  {
+   "nome": "Beker Produtos Fármaco Hospitalares LTDA",
+   "tipo": "credor",
+   "pago": 364000.0
+  },
+  {
+   "nome": "Conágua Ambiental LTDA",
+   "tipo": "credor",
+   "pago": 363297.85
+  },
+  {
+   "nome": "Alsar Tecnologia em Redes LTDA",
+   "tipo": "credor",
+   "pago": 362712.95
+  },
+  {
+   "nome": "Maya Consultoria Ambiental LTDA",
+   "tipo": "credor",
+   "pago": 361350.0
+  },
+  {
+   "nome": "Caixa Escolar do Centro Interescolar de Linguas de",
+   "tipo": "credor",
+   "pago": 361185.0
+  },
+  {
+   "nome": "Lucia Bittar e Filhos Hotelaria LTDA",
+   "tipo": "credor",
+   "pago": 360740.84
+  },
+  {
+   "nome": "Despertai-Comunidade Terapeutica",
+   "tipo": "credor",
+   "pago": 360000.0
+  },
+  {
+   "nome": "R & R Servicos de Limpeza e Conservação LTDA",
+   "tipo": "credor",
+   "pago": 359191.46
+  },
+  {
+   "nome": "Rota Oeste Máquinas LTDA",
+   "tipo": "credor",
+   "pago": 359000.0
+  },
+  {
+   "nome": "Apam do Cef 213 de Santa Maria",
+   "tipo": "credor",
+   "pago": 357487.5
+  },
+  {
+   "nome": "Instituto Sociocultural Amigos do Bem (isabem)",
+   "tipo": "credor",
+   "pago": 357401.27
+  },
+  {
+   "nome": "Central Comércio de Produtos Hospitalares",
+   "tipo": "credor",
+   "pago": 356700.0
+  },
+  {
+   "nome": "Caixa Escolar do Centro de Ensino Medio de Taguati",
+   "tipo": "credor",
+   "pago": 355641.0
+  },
+  {
+   "nome": "Contcorte Servicos Graficos e Comun. Visual LTDA",
+   "tipo": "credor",
+   "pago": 355200.46
+  },
+  {
+   "nome": "Prefeitura Valparaíso-Go",
+   "tipo": "credor",
+   "pago": 353300.81
+  },
+  {
+   "nome": "Meganet Comercio e Servicos EIRELI",
+   "tipo": "credor",
+   "pago": 353207.8
+  },
+  {
+   "nome": "Apam do Cil do Gama",
+   "tipo": "credor",
+   "pago": 352563.75
+  },
+  {
+   "nome": "Associacao de Ensino Social Profissionalizante",
+   "tipo": "credor",
+   "pago": 350644.75
+  },
+  {
+   "nome": "J.a. Silva Constuções e Montagens - ME",
+   "tipo": "credor",
+   "pago": 349040.54
+  },
+  {
+   "nome": "Expf Brasil Estruturas Metalicas EIRELI",
+   "tipo": "credor",
+   "pago": 347973.4
+  },
+  {
+   "nome": "Transreal Transportes e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 343889.9
+  },
+  {
+   "nome": "Sao Geraldo Materiais D Construcao LTDA",
+   "tipo": "credor",
+   "pago": 342441.51
+  },
+  {
+   "nome": "Cooperativa Agrícola Buriti Vermelho",
+   "tipo": "credor",
+   "pago": 340882.27
+  },
+  {
+   "nome": "Abc Datasaude Servicos Farmaceuticos LTDA",
+   "tipo": "credor",
+   "pago": 340771.9
+  },
+  {
+   "nome": "Ministerio da Agricultura, Pecuaria e Abasteciment",
+   "tipo": "credor",
+   "pago": 339261.54
+  },
+  {
+   "nome": "Ribco do Brasil Imp. e Exp. LTDA - EPP",
+   "tipo": "credor",
+   "pago": 338000.0
+  },
+  {
+   "nome": "Projeto Criação de Deus",
+   "tipo": "credor",
+   "pago": 336000.0
+  },
+  {
+   "nome": "Associacao de Pais e Mestres da Escola Classe 01 D",
+   "tipo": "credor",
+   "pago": 335881.75
+  },
+  {
+   "nome": "Gama Comércio de Veículos LTDA",
+   "tipo": "credor",
+   "pago": 335000.0
+  },
+  {
+   "nome": "Instituto Bras do Meio Ambien e dos Rec Nat Renova",
+   "tipo": "credor",
+   "pago": 334241.44
+  },
+  {
+   "nome": "Manc Manutencao e Construcao LTDA",
+   "tipo": "credor",
+   "pago": 333848.8
+  },
+  {
+   "nome": "Rs Med LTDA",
+   "tipo": "credor",
+   "pago": 333660.0
+  },
+  {
+   "nome": "Leg Assessoria Producao e Eventos EIRELI",
+   "tipo": "credor",
+   "pago": 333649.5
+  },
+  {
+   "nome": "Licitavet Comercial LTDA",
+   "tipo": "credor",
+   "pago": 333078.02
+  },
+  {
+   "nome": "Camara dos Deputados",
+   "tipo": "credor",
+   "pago": 332779.76
+  },
+  {
+   "nome": "Diagnostic S/s",
+   "tipo": "credor",
+   "pago": 332170.89
+  },
+  {
+   "nome": "Construbras Construção e Reforma LTDA",
+   "tipo": "credor",
+   "pago": 332085.9
+  },
+  {
+   "nome": "Construtora Brasil Integral EIRELI",
+   "tipo": "credor",
+   "pago": 332085.9
+  },
+  {
+   "nome": "Consult Service Construções e Assessoria LTDA",
+   "tipo": "credor",
+   "pago": 332085.9
+  },
+  {
+   "nome": "Engerede Engenharia e Representacao EIRELI",
+   "tipo": "credor",
+   "pago": 332085.9
+  },
+  {
+   "nome": "Galaxy Engenharia EIRELI",
+   "tipo": "credor",
+   "pago": 332085.9
+  },
+  {
+   "nome": "Plugar Manutenção e Reforma LTDA - EPP",
+   "tipo": "credor",
+   "pago": 332085.9
+  },
+  {
+   "nome": "Poliserv Construção Empresa Individual de Responsa",
+   "tipo": "credor",
+   "pago": 332085.9
+  },
+  {
+   "nome": "Prospec Engenharia EIRELI",
+   "tipo": "credor",
+   "pago": 332085.9
+  },
+  {
+   "nome": "Eletrorede Engenharia EIRELI",
+   "tipo": "credor",
+   "pago": 332085.8
+  },
+  {
+   "nome": "Parque Granja do Torto - PGT",
+   "tipo": "credor",
+   "pago": 331800.0
+  },
+  {
+   "nome": "Instituto Cultural e Social Lumiart",
+   "tipo": "credor",
+   "pago": 330000.0
+  },
+  {
+   "nome": "Dental Comercio de Produtos Odonto-Medicos LTDA Ep",
+   "tipo": "credor",
+   "pago": 328560.0
+  },
+  {
+   "nome": "Orbitel Telecomunicacoes e Informatica EIRELI",
+   "tipo": "credor",
+   "pago": 328525.05
+  },
+  {
+   "nome": "Lima e Silva Servicos e Transportes LTDA - ME",
+   "tipo": "credor",
+   "pago": 327703.25
+  },
+  {
+   "nome": "Genetica Comercio Importacao e Exportacao LTDA",
+   "tipo": "credor",
+   "pago": 326493.19
+  },
+  {
+   "nome": "Omnis Lux Astronomia & Projetos Culturias",
+   "tipo": "credor",
+   "pago": 324708.0
+  },
+  {
+   "nome": "Associcao Comunitaria Dimensao Juventude - ASCODIJ",
+   "tipo": "credor",
+   "pago": 321893.84
+  },
+  {
+   "nome": "Sempre Promocoes e Eventos LTDA EPP",
+   "tipo": "credor",
+   "pago": 321000.0
+  },
+  {
+   "nome": "BRB - Banco de Brasilia S/a",
+   "tipo": "credor",
+   "pago": 320000.0
+  },
+  {
+   "nome": "Instituto Chico Mendes de Conservacao da Biodivers",
+   "tipo": "credor",
+   "pago": 319111.56
+  },
+  {
+   "nome": "Multserviços Construção e Conservação EIRELI",
+   "tipo": "credor",
+   "pago": 318776.76
+  },
+  {
+   "nome": "Instituto do Carinho",
+   "tipo": "credor",
+   "pago": 317862.88
+  },
+  {
+   "nome": "Onyx Solution Comercio e Representacao LTDA EPP",
+   "tipo": "credor",
+   "pago": 317737.41
+  },
+  {
+   "nome": "Cooperativa de Trab e Matererial Reciclado e e Edu",
+   "tipo": "credor",
+   "pago": 316810.8
+  },
+  {
+   "nome": "C. Ens. Médio Stella dos Cherubins G. Troes",
+   "tipo": "credor",
+   "pago": 315774.83
+  },
+  {
+   "nome": "Millennium Eventos EIRELI",
+   "tipo": "credor",
+   "pago": 315043.09
+  },
+  {
+   "nome": "Control Teleinformática LTDA",
+   "tipo": "credor",
+   "pago": 314877.9
+  },
+  {
+   "nome": "Myriad - Tecnologia e Informação S/a",
+   "tipo": "credor",
+   "pago": 314736.74
+  },
+  {
+   "nome": "Aurobindo Pharma Industria Farmaceutica Limitada",
+   "tipo": "credor",
+   "pago": 314140.4
+  },
+  {
+   "nome": "A.s.r Comércio e Prestadora de Serviços de Engenha",
+   "tipo": "credor",
+   "pago": 313851.35
+  },
+  {
+   "nome": "Pnb - Construcoes e Empreendimentos Imobiliarios L",
+   "tipo": "credor",
+   "pago": 312726.75
+  },
+  {
+   "nome": "Miranda e Georgini LTDA",
+   "tipo": "credor",
+   "pago": 312703.34
+  },
+  {
+   "nome": "Caixa Escolar do Ced 01 de Brasilia",
+   "tipo": "credor",
+   "pago": 312425.0
+  },
+  {
+   "nome": "Município de Rio de Janeiro",
+   "tipo": "credor",
+   "pago": 312397.42
+  },
+  {
+   "nome": "Avs Importação e Exportação LTDA",
+   "tipo": "credor",
+   "pago": 310056.07
+  },
+  {
+   "nome": "Np Tecnologia e Gestão de Dados LTDA",
+   "tipo": "credor",
+   "pago": 309202.56
+  },
+  {
+   "nome": "Imagex Material Hospitalar e Diagnósticos EIRELI",
+   "tipo": "credor",
+   "pago": 308467.49
+  },
+  {
+   "nome": "Metdata Tecnologia da Informação EIRELI",
+   "tipo": "credor",
+   "pago": 308286.0
+  },
+  {
+   "nome": "Lpf Comercio de Sementes EIRELI",
+   "tipo": "credor",
+   "pago": 308235.0
+  },
+  {
+   "nome": "Cecin Sarkis Simão & Cia LTDA",
+   "tipo": "credor",
+   "pago": 308000.0
+  },
+  {
+   "nome": "World Synthetic Grass Com. e Instalacao de Gramado",
+   "tipo": "credor",
+   "pago": 306875.12
+  },
+  {
+   "nome": "Leistung Industria Comercio e Servicos de Sistemas",
+   "tipo": "credor",
+   "pago": 306249.99
+  },
+  {
+   "nome": "Caixa Escolar do C. Int. de Línguas do Guará",
+   "tipo": "credor",
+   "pago": 305235.0
+  },
+  {
+   "nome": "Vidare Comércio de Móveis LTDA ME",
+   "tipo": "credor",
+   "pago": 304107.0
+  },
+  {
+   "nome": "Desafio Jovem de Brasilia",
+   "tipo": "credor",
+   "pago": 303500.47
+  },
+  {
+   "nome": "Comercial Gois EIRELI EPP",
+   "tipo": "credor",
+   "pago": 303349.0
+  },
+  {
+   "nome": "Inforshop Suprimentos LTDA",
+   "tipo": "credor",
+   "pago": 302232.54
+  },
+  {
+   "nome": "Softline International Brasil Com. Licen Software",
+   "tipo": "credor",
+   "pago": 300200.0
+  },
+  {
+   "nome": "Centro Cultural e Social Grito de Liberdade - MEST",
+   "tipo": "credor",
+   "pago": 300000.0
+  },
+  {
+   "nome": "Coop Central Base de Apoio do Sistema - ECOSOL",
+   "tipo": "credor",
+   "pago": 300000.0
+  },
+  {
+   "nome": "Instituto Abba Pai",
+   "tipo": "credor",
+   "pago": 300000.0
+  },
+  {
+   "nome": "Centro de Estudos Especiais e Desenvolvimento de P",
+   "tipo": "credor",
+   "pago": 299969.25
+  },
+  {
+   "nome": "Condomínio do Bloco a da Sqs 203",
+   "tipo": "credor",
+   "pago": 298300.0
+  },
+  {
+   "nome": "G S I Servicos Especializados EIRELI",
+   "tipo": "credor",
+   "pago": 297170.3
+  },
+  {
+   "nome": "Prover Saúde e Meio Ambiente LTDA",
+   "tipo": "credor",
+   "pago": 296865.83
+  },
+  {
+   "nome": "Medi-Globe Brasil LTDA 2062",
+   "tipo": "credor",
+   "pago": 295875.0
+  },
+  {
+   "nome": "Rac - Radiologia Aguas Claras LTDA",
+   "tipo": "credor",
+   "pago": 295083.84
+  },
+  {
+   "nome": "Caixa Escolar do Centro de Ensino Fundamental Dout",
+   "tipo": "credor",
+   "pago": 294423.25
+  },
+  {
+   "nome": "A. L. Force Comercial LTDA - EPP",
+   "tipo": "credor",
+   "pago": 294140.0
+  },
+  {
+   "nome": "Imaster Serviços LTDA",
+   "tipo": "credor",
+   "pago": 293799.34
+  },
+  {
+   "nome": "Tribunal Regional do Trabalho da 22ª Região",
+   "tipo": "credor",
+   "pago": 292267.83
+  },
+  {
+   "nome": "Power Safety Servicos e Comercio de Eletroeletroni",
+   "tipo": "credor",
+   "pago": 291735.58
+  },
+  {
+   "nome": "Atgf- Ass. dos Triat. da Grande Florianopolis",
+   "tipo": "credor",
+   "pago": 291694.26
+  },
+  {
+   "nome": "Uni Repro Serviços Tecnológicos LTDA",
+   "tipo": "credor",
+   "pago": 291604.3
+  },
+  {
+   "nome": "Assoc de Pais Alunos Mestres do Cil Sobradinho",
+   "tipo": "credor",
+   "pago": 291266.25
+  },
+  {
+   "nome": "Proibras LTDA",
+   "tipo": "credor",
+   "pago": 291000.0
+  },
+  {
+   "nome": "Associacao dos Moradores de Ceilandia Centro DF",
+   "tipo": "credor",
+   "pago": 290936.97
+  },
+  {
+   "nome": "Fundação Dom Cabral - FDC",
+   "tipo": "credor",
+   "pago": 290000.0
+  },
+  {
+   "nome": "Mcfx Sociedade Participação e Administração LTDA",
+   "tipo": "credor",
+   "pago": 289333.0
+  },
+  {
+   "nome": "Ortec Indústria e Comércio de Produtos Ortopédicos",
+   "tipo": "credor",
+   "pago": 289108.0
+  },
+  {
+   "nome": "Construtora Engemega LTDA",
+   "tipo": "credor",
+   "pago": 288324.96
+  },
+  {
+   "nome": "Atons do Brasil Distribuidora de Produtos Hospital",
+   "tipo": "credor",
+   "pago": 285901.36
+  },
+  {
+   "nome": "Caixa Escolar do Centro de Ensino Medio Eit de Tag",
+   "tipo": "credor",
+   "pago": 285862.5
+  },
+  {
+   "nome": "Fundo de Defesa dos Direitos do Consumidor",
+   "tipo": "orgao",
+   "pago": 285371.4
+  },
+  {
+   "nome": "Engebio Serviços Técnicos de Engenharia LTDA",
+   "tipo": "credor",
+   "pago": 284965.6
+  },
+  {
+   "nome": "Biosys LTDA 2062",
+   "tipo": "credor",
+   "pago": 284869.16
+  },
+  {
+   "nome": "Ortom Industria Textil LTDA",
+   "tipo": "credor",
+   "pago": 284754.08
+  },
+  {
+   "nome": "Cooperativa de Trabalho de Reciclagem e Producao -",
+   "tipo": "credor",
+   "pago": 284338.31
+  },
+  {
+   "nome": "Newcare Comercio de Mat. Cirurgicos e Hosp. Ltda.m",
+   "tipo": "credor",
+   "pago": 283500.0
+  },
+  {
+   "nome": "Instituto Voar Cultural",
+   "tipo": "credor",
+   "pago": 281863.61
+  },
+  {
+   "nome": "Agencia Nacional de Telecomunicacoes",
+   "tipo": "credor",
+   "pago": 281329.13
+  },
+  {
+   "nome": "Caixa Escolar do Centro Educacional de 06 de Tagua",
+   "tipo": "credor",
+   "pago": 280461.5
+  },
+  {
+   "nome": "Tribunal de Contas do Estado do Rio de Janeiro",
+   "tipo": "credor",
+   "pago": 280160.73
+  },
+  {
+   "nome": "Over Elevadores EIRELI",
+   "tipo": "credor",
+   "pago": 279827.61
+  },
+  {
+   "nome": "Maqcampo Soluções Agrícolas S/a",
+   "tipo": "credor",
+   "pago": 279527.0
+  },
+  {
+   "nome": "Instituto Sobradinhense de Desenvolvimento Social",
+   "tipo": "credor",
+   "pago": 278711.07
+  },
+  {
+   "nome": "Brazmadeiras Construcoes e Reformas EIRELI",
+   "tipo": "credor",
+   "pago": 278587.25
+  },
+  {
+   "nome": "Fundo de Desenv. Urbano do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 278074.96
+  },
+  {
+   "nome": "Agrosuess Comercio e Representacao de Maquinas Agr",
+   "tipo": "credor",
+   "pago": 277828.9
+  },
+  {
+   "nome": "Agro - Verde Comercio de Produtos Agropecuarios Lt",
+   "tipo": "credor",
+   "pago": 277667.45
+  },
+  {
+   "nome": "Planalto Transportadora Turistica LTDA ME",
+   "tipo": "credor",
+   "pago": 276397.42
+  },
+  {
+   "nome": "Molnlycke Health Care Venda de Produtos Medicos Lt",
+   "tipo": "credor",
+   "pago": 276210.0
+  },
+  {
+   "nome": "Conter Tecnologia e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 275619.99
+  },
+  {
+   "nome": "Rafael Notório de Sousa Gomes - ME",
+   "tipo": "credor",
+   "pago": 275172.95
+  },
+  {
+   "nome": "3d Projetos e Assessoria em Informática LTDA-EPP",
+   "tipo": "credor",
+   "pago": 274487.68
+  },
+  {
+   "nome": "Cx. Esc. C. Estudos Supletivos Asa Sul",
+   "tipo": "credor",
+   "pago": 274467.5
+  },
+  {
+   "nome": "Polimaq Equipamentos Agroindustriais LTDA",
+   "tipo": "credor",
+   "pago": 273954.1
+  },
+  {
+   "nome": "Caixa Escolar do Centro de Ensino Fundamental 405",
+   "tipo": "credor",
+   "pago": 273744.25
+  },
+  {
+   "nome": "Onco Vida Instituto Especializado de Oncologia S.a",
+   "tipo": "credor",
+   "pago": 272316.57
+  },
+  {
+   "nome": "Secretaria Nacional de Juventude",
+   "tipo": "credor",
+   "pago": 271973.46
+  },
+  {
+   "nome": "Tubos Tigre-Ads do Brasil Limitada 2062",
+   "tipo": "credor",
+   "pago": 271365.52
+  },
+  {
+   "nome": "Associação dos Folioes de Reis do Distrito Federal",
+   "tipo": "credor",
+   "pago": 269304.38
+  },
+  {
+   "nome": "Astec Engenharia S/c LTDA",
+   "tipo": "credor",
+   "pago": 268720.17
+  },
+  {
+   "nome": "Caixa Escolar do Centro Interescolar de Linguas do",
+   "tipo": "credor",
+   "pago": 267930.0
+  },
+  {
+   "nome": "Apaam do Cil 02 de Brasilia",
+   "tipo": "credor",
+   "pago": 267052.5
+  },
+  {
+   "nome": "Lider Comercio de Medicamentos LTDA",
+   "tipo": "credor",
+   "pago": 266528.13
+  },
+  {
+   "nome": "Salt Engenharia e Meio Ambiente LTDA",
+   "tipo": "credor",
+   "pago": 266305.0
+  },
+  {
+   "nome": "Diazul de Cinema Producoes Artisticas e Audiovisua",
+   "tipo": "credor",
+   "pago": 265999.0
+  },
+  {
+   "nome": "Associacao de Pais, Alunos e Mestres do Centro de",
+   "tipo": "credor",
+   "pago": 265445.0
+  },
+  {
+   "nome": "Joao Lucas de Oliveira do Vale Shows e Eventos ME",
+   "tipo": "credor",
+   "pago": 264820.75
+  },
+  {
+   "nome": "Equipo Tecnica Assist Tecn em Aparelhos Medicos Od",
+   "tipo": "credor",
+   "pago": 264609.36
+  },
+  {
+   "nome": "Machado Filmes e Produções LTDA ME",
+   "tipo": "credor",
+   "pago": 264500.0
+  },
+  {
+   "nome": "Geap Autogestao em Saude",
+   "tipo": "credor",
+   "pago": 264132.84
+  },
+  {
+   "nome": "Gov T F Rondonia",
+   "tipo": "credor",
+   "pago": 263316.12
+  },
+  {
+   "nome": "Controladoria-Geral da União - CGU",
+   "tipo": "credor",
+   "pago": 263263.55
+  },
+  {
+   "nome": "Centro de Ensino de 1 Grau de 01 de Samambaia",
+   "tipo": "credor",
+   "pago": 262687.5
+  },
+  {
+   "nome": "Vita Medical Material Hospitalar LTDA-EPP",
+   "tipo": "credor",
+   "pago": 262368.01
+  },
+  {
+   "nome": "Claudia Gomes de Souza Distribuidora",
+   "tipo": "credor",
+   "pago": 262351.4
+  },
+  {
+   "nome": "Fundidos de Ferro Brasil LTDA",
+   "tipo": "credor",
+   "pago": 262200.0
+  },
+  {
+   "nome": "Pilares Serviços Administrativos LTDA",
+   "tipo": "credor",
+   "pago": 261382.61
+  },
+  {
+   "nome": "Marcenaria Sular LTDA 2062",
+   "tipo": "credor",
+   "pago": 261042.49
+  },
+  {
+   "nome": "Vilar Administraçao de Bens LTDA",
+   "tipo": "credor",
+   "pago": 260493.15
+  },
+  {
+   "nome": "Associacao Amigos do Cinema e da Cultura - AACIC",
+   "tipo": "credor",
+   "pago": 260000.0
+  },
+  {
+   "nome": "Mc2 Tecnologia da Informação LTDA EPP",
+   "tipo": "credor",
+   "pago": 259000.0
+  },
+  {
+   "nome": "Apam do Cem Integrado do Gama",
+   "tipo": "credor",
+   "pago": 257205.0
+  },
+  {
+   "nome": "Copy Line Comercio e Servicos LTDA",
+   "tipo": "credor",
+   "pago": 257086.92
+  },
+  {
+   "nome": "Paramettro Solucoes Gerenciais LTDA EPP",
+   "tipo": "credor",
+   "pago": 255291.39
+  },
+  {
+   "nome": "Rezek Ferreira Informática LTDA",
+   "tipo": "credor",
+   "pago": 255144.53
+  },
+  {
+   "nome": "Associação de Pais Alunoes e Mestres do Centro de",
+   "tipo": "credor",
+   "pago": 254998.25
+  },
+  {
+   "nome": "Mapfre Seguros Gerais S/a",
+   "tipo": "credor",
+   "pago": 254907.17
+  },
+  {
+   "nome": "Ra Radiologia LTDA",
+   "tipo": "credor",
+   "pago": 254845.91
+  },
+  {
+   "nome": "Associacao dos Moradores de Planaltina DF-Amoplan",
+   "tipo": "credor",
+   "pago": 254739.11
+  },
+  {
+   "nome": "Apam do Cef 308 de Santa Maria",
+   "tipo": "credor",
+   "pago": 254572.5
+  },
+  {
+   "nome": "Instituto dos Direitos da Crianca e do Adolescente",
+   "tipo": "credor",
+   "pago": 254564.53
+  },
+  {
+   "nome": "Calix Serviços de Publicidade e Propaganda EIRELI",
+   "tipo": "credor",
+   "pago": 254507.06
+  },
+  {
+   "nome": "Artecei - Producoes Artisticas e Culturais",
+   "tipo": "credor",
+   "pago": 253357.95
+  },
+  {
+   "nome": "Nutri & Quali Comercial LTDA",
+   "tipo": "credor",
+   "pago": 253057.5
+  },
+  {
+   "nome": "Ambiental Tecnol Consultoria EIRELI",
+   "tipo": "credor",
+   "pago": 252480.0
+  },
+  {
+   "nome": "Apm do Cef 11 do Gama",
+   "tipo": "credor",
+   "pago": 252215.0
+  },
+  {
+   "nome": "El Elyon Pneus EIRELI-ME",
+   "tipo": "credor",
+   "pago": 251073.9
+  },
+  {
+   "nome": "Apm da Escola Parque 307/8 Sul",
+   "tipo": "credor",
+   "pago": 251063.5
+  },
+  {
+   "nome": "Caixa Escolar do Cee 02 de Ceilandia",
+   "tipo": "credor",
+   "pago": 250920.0
+  },
+  {
+   "nome": "Vitta Hospitalar Ind. e Com. de Prod. Hosp. EIRELI",
+   "tipo": "credor",
+   "pago": 250245.36
+  },
+  {
+   "nome": "Rede Feminina de Combate ao Câncer de Brasília",
+   "tipo": "credor",
+   "pago": 250000.0
+  },
+  {
+   "nome": "Fundo de Saúde da Polícia Militar",
+   "tipo": "orgao",
+   "pago": 193940.79
+  },
+  {
+   "nome": "Fundo da Receita Tributária do DF - Pró-Receita",
+   "tipo": "orgao",
+   "pago": 147000.0
+  },
+  {
+   "nome": "Fundo de Aval do Distrito Federal",
+   "tipo": "orgao",
+   "pago": 23245.02
+  },
+  {
+   "nome": "Fundo Distrital de Sanidade Animal",
+   "tipo": "orgao",
+   "pago": 170.05
+  }
+ ]
+}

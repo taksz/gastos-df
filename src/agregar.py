@@ -1,20 +1,29 @@
 """Agregação das linhas de um ano por área, órgão e credor."""
 
+import re
 from collections import defaultdict
 from collections.abc import Iterable
 from decimal import Decimal
 
-from nomes import chave_busca, limpar
+from nomes import limpar
 from numeros import reais, valor_br
 
 PESSOAS_FISICAS = "Pessoas físicas (total)"
-CORTE_BUSCA = Decimal("10000")
+CORTE_BUSCA = Decimal("250000")
+# 5+ dígitos seguidos (com "." ou "-" no meio): CPF, inclusive truncado pelos 50 caracteres da fonte
+_DIGITOS_NO_NOME = re.compile(r"(?:\d[.\-]?){4}\d")
 TOP_CREDORES = 100
 ORGAOS_POR_AREA = 5
 
 
-def _eh_pj(documento: str) -> bool:
-    return len(documento) == 14 and documento.isdigit()
+def _eh_pj(documento: str, nome: str = "") -> bool:
+    """Empresa: 14 dígitos no documento e nenhuma sequência de 5+ dígitos no nome (MEI com CPF)."""
+    return (
+        len(documento) == 14
+        and documento.isascii()
+        and documento.isdigit()
+        and not _DIGITOS_NO_NOME.search(nome)
+    )
 
 
 def _ordenar(itens: dict[str, list]) -> list[tuple[str, Decimal]]:
@@ -52,7 +61,7 @@ def agregar_ano(linhas: Iterable[dict[str, str]], ano: int) -> dict:
         dentro[1] += p
 
         doc = l["CNPJ CPF DO CREDOR"]
-        if _eh_pj(doc):
+        if _eh_pj(doc, l["CREDOR"]):
             credores.setdefault(doc, [limpar(l["CREDOR"]), zero])
             credores[doc][1] += p
         else:
@@ -85,7 +94,7 @@ def agregar_ano(linhas: Iterable[dict[str, str]], ano: int) -> dict:
         "credores_top": _lista(credores_ord[:TOP_CREDORES]),
         "pessoas_fisicas": {"pago": reais(pf)},
         "busca": [
-            {"nome": n, "tipo": t, "pago": reais(p), "chave": chave_busca(n)}
+            {"nome": n, "tipo": t, "pago": reais(p)}
             for n, t, p in busca
         ],
     }
