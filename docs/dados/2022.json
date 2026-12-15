@@ -1447,9 +1447,23 @@
    "pago": 18618731.98
   }
  ],
- "pessoas_fisicas": {
-  "pago": 19667677094.26
- },
+ "agrupados": [
+  {
+   "grupo": "folha",
+   "nome": "Folha de pagamento e programas",
+   "pago": 16370078249.37
+  },
+  {
+   "grupo": "repasses",
+   "nome": "Repasses entre órgãos do GDF",
+   "pago": 2862231237.24
+  },
+  {
+   "grupo": "pessoas",
+   "nome": "Pessoas físicas",
+   "pago": 435367607.65
+  }
+ ],
  "busca": [
   {
    "nome": "Secretaria de Estado de Saúde do Distrito Federal",

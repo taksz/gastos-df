@@ -8,7 +8,13 @@ from decimal import Decimal
 from nomes import limpar
 from numeros import reais, valor_br
 
-PESSOAS_FISICAS = "Pessoas físicas (total)"
+GRUPOS: tuple[tuple[str, str], ...] = (
+    ("folha", "Folha de pagamento e programas"),
+    ("repasses", "Repasses entre órgãos do GDF"),
+    ("pessoas", "Pessoas físicas"),
+)
+_FOLHA = re.compile(r"\d{2}[A-Z]{2}\d{7}")
+_REPASSES = re.compile(r"\d{6}-\d{5}")
 CORTE_BUSCA = Decimal("250000")
 # 5+ dígitos seguidos (com "." ou "-" no meio): CPF, inclusive truncado pelos 50 caracteres da fonte
 _DIGITOS_NO_NOME = re.compile(r"(?:\d[.\-]?){4}\d")
@@ -26,6 +32,17 @@ def _eh_pj(documento: str, nome: str = "") -> bool:
     )
 
 
+def _grupo(documento: str, nome: str) -> str | None:
+    """None se for empresa; senão o grupo ("folha", "repasses" ou "pessoas")."""
+    if _eh_pj(documento, nome):
+        return None
+    if _FOLHA.fullmatch(documento):
+        return "folha"
+    if _REPASSES.fullmatch(documento):
+        return "repasses"
+    return "pessoas"
+
+
 def _ordenar(itens: dict[str, list]) -> list[tuple[str, Decimal]]:
     """Recebe {codigo: [nome, pago]} e ordena por pago desc, depois nome."""
     return sorted(((n, p) for n, p in itens.values()), key=lambda x: (-x[1], x[0]))
@@ -37,7 +54,8 @@ def _lista(pares: Iterable[tuple[str, Decimal]]) -> list[dict]:
 
 def agregar_ano(linhas: Iterable[dict[str, str]], ano: int) -> dict:
     zero = Decimal(0)
-    emp = liq = pago_total = pf = zero
+    emp = liq = pago_total = zero
+    agrupado = {codigo: zero for codigo, _ in GRUPOS}
     areas: dict[str, list] = {}
     orgaos: dict[str, list] = {}
     credores: dict[str, list] = {}
@@ -61,11 +79,12 @@ def agregar_ano(linhas: Iterable[dict[str, str]], ano: int) -> dict:
         dentro[1] += p
 
         doc = l["CNPJ CPF DO CREDOR"]
-        if _eh_pj(doc, l["CREDOR"]):
+        grupo = _grupo(doc, l["CREDOR"])
+        if grupo is None:
             credores.setdefault(doc, [limpar(l["CREDOR"]), zero])
             credores[doc][1] += p
         else:
-            pf += p
+            agrupado[grupo] += p
 
     lista_areas = []
     for cod, (nome, pago) in areas.items():
@@ -92,7 +111,10 @@ def agregar_ano(linhas: Iterable[dict[str, str]], ano: int) -> dict:
         "areas": [{"nome": n, "pago": reais(p), "orgaos": o} for n, p, o in lista_areas],
         "orgaos": _lista(orgaos_ord),
         "credores_top": _lista(credores_ord[:TOP_CREDORES]),
-        "pessoas_fisicas": {"pago": reais(pf)},
+        "agrupados": [
+            {"grupo": codigo, "nome": nome, "pago": reais(agrupado[codigo])}
+            for codigo, nome in GRUPOS
+        ],
         "busca": [
             {"nome": n, "tipo": t, "pago": reais(p)}
             for n, t, p in busca

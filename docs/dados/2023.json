@@ -1443,9 +1443,23 @@
    "pago": 21451977.99
   }
  ],
- "pessoas_fisicas": {
-  "pago": 18751520317.51
- },
+ "agrupados": [
+  {
+   "grupo": "folha",
+   "nome": "Folha de pagamento e programas",
+   "pago": 15017096913.64
+  },
+  {
+   "grupo": "repasses",
+   "nome": "Repasses entre órgãos do GDF",
+   "pago": 3186640099.54
+  },
+  {
+   "grupo": "pessoas",
+   "nome": "Pessoas físicas",
+   "pago": 547783304.33
+  }
+ ],
  "busca": [
   {
    "nome": "Fundo Financeiro de Previdência do DF",

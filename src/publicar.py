@@ -7,6 +7,7 @@ from datetime import datetime
 from pathlib import Path
 
 TOLERANCIA = 1.00
+GRUPOS_ESPERADOS = ("folha", "repasses", "pessoas")
 
 
 class ErroDeValidacao(Exception):
@@ -24,7 +25,8 @@ def _valores_pago(d: dict):
         yield "credores", credor["pago"]
     for item in d["busca"]:
         yield "busca", item["pago"]
-    yield "pessoas físicas", d["pessoas_fisicas"]["pago"]
+    for grupo in d["agrupados"]:
+        yield "agrupados", grupo["pago"]
 
 
 def validar(ano_dict: dict) -> None:
@@ -32,6 +34,10 @@ def validar(ano_dict: dict) -> None:
     totais = ano_dict["totais"]
     pago = totais["pago"]
 
+    if [g.get("grupo") for g in ano_dict["agrupados"]] != list(GRUPOS_ESPERADOS):
+        raise ErroDeValidacao(
+            f"Ano {ano}: os agrupados devem ser exatamente {', '.join(GRUPOS_ESPERADOS)}."
+        )
     for onde, valor in _valores_pago(ano_dict):
         if valor < 0:
             raise ErroDeValidacao(f"Ano {ano}: valor negativo em {onde}.")

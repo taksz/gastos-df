@@ -17,7 +17,11 @@ def ano_valido(ano=2025):
         ],
         "orgaos": [{"nome": "SES", "pago": 600.0}, {"nome": "SEE", "pago": 400.0}],
         "credores_top": [{"nome": "Empresa X", "pago": 300.0}],
-        "pessoas_fisicas": {"pago": 50.0},
+        "agrupados": [
+            {"grupo": "folha", "nome": "Folha de pagamento e programas", "pago": 10.0},
+            {"grupo": "repasses", "nome": "Repasses entre órgãos do GDF", "pago": 20.0},
+            {"grupo": "pessoas", "nome": "Pessoas físicas", "pago": 30.0},
+        ],
         "busca": [{"nome": "SES", "tipo": "orgao", "pago": 600.0}],
     }
 
@@ -66,7 +70,7 @@ def test_pago_maior_que_empenhado():
         lambda d: d["areas"][0]["orgaos"][0].update(pago=-1.0),
         lambda d: d["credores_top"][0].update(pago=-1.0),
         lambda d: d["busca"][0].update(pago=-1.0),
-        lambda d: d["pessoas_fisicas"].update(pago=-1.0),
+        lambda d: d["agrupados"][1].update(pago=-1.0),
     ],
 )
 def test_negativos_em_listas(mexer):
@@ -123,3 +127,19 @@ def test_montar_indice():
     assert idx["anos"][2]["fonte_atualizada_em"] == "2026-11-27"
     assert idx["anos"][0]["totais"] == anos[2024]["totais"]
     assert anos == antes
+
+
+@pytest.mark.parametrize(
+    "mexer",
+    [
+        lambda d: d["agrupados"].pop(),
+        lambda d: d["agrupados"].reverse(),
+        lambda d: d["agrupados"][0].update(grupo="outro"),
+        lambda d: d.update(agrupados=[]),
+    ],
+)
+def test_agrupados_exatos_e_na_ordem(mexer):
+    d = ano_valido()
+    mexer(d)
+    with pytest.raises(ErroDeValidacao, match="agrupados"):
+        validar(d)

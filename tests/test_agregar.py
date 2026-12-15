@@ -1,6 +1,6 @@
 import json
 
-from agregar import CORTE_BUSCA, PESSOAS_FISICAS, TOP_CREDORES, agregar_ano
+from agregar import CORTE_BUSCA, GRUPOS, TOP_CREDORES, agregar_ano
 
 
 def linha(ug="1", nome_ug="SECRETARIA DE SAUDE", cnpj="12345678000190",
@@ -31,9 +31,17 @@ def base():
 
 
 def test_constantes():
-    assert PESSOAS_FISICAS == "Pessoas físicas (total)"
+    assert GRUPOS == (
+        ("folha", "Folha de pagamento e programas"),
+        ("repasses", "Repasses entre órgãos do GDF"),
+        ("pessoas", "Pessoas físicas"),
+    )
     assert TOP_CREDORES == 100
     assert CORTE_BUSCA == 250000
+
+
+def _agrupados(r):
+    return {g["grupo"]: g["pago"] for g in r["agrupados"]}
 
 
 def test_totais_e_consistencia():
@@ -43,12 +51,12 @@ def test_totais_e_consistencia():
     assert abs(sum(a["pago"] for a in r["areas"]) - r["totais"]["pago"]) < 0.01
     assert abs(sum(o["pago"] for o in r["orgaos"]) - r["totais"]["pago"]) < 0.01
     assert set(r) == {"ano", "totais", "areas", "orgaos", "credores_top",
-                      "pessoas_fisicas", "busca"}
+                      "agrupados", "busca"}
 
 
-def test_pessoas_fisicas_somadas_e_sem_nome():
+def test_pessoas_somadas_e_sem_nome():
     r = agregar_ano(base(), 2026)
-    assert r["pessoas_fisicas"] == {"pago": 500.0}
+    assert _agrupados(r) == {"folha": 0.0, "repasses": 0.0, "pessoas": 500.0}
     texto = json.dumps(r, ensure_ascii=False)
     assert "FULANA" not in texto and "Fulana" not in texto
     assert "BELTRANO" not in texto and "Beltrano" not in texto
@@ -148,7 +156,7 @@ def test_mei_com_cpf_no_nome_vai_para_pessoas_fisicas():
         saida = json.dumps(r, ensure_ascii=False)
         assert "FULANO" not in saida.upper() and "12345678901" not in saida
         assert "123.456" not in saida
-        assert r["pessoas_fisicas"]["pago"] == 700.0
+        assert _agrupados(r)["pessoas"] == 700.0
         assert [c["nome"] for c in r["credores_top"]] == ["Empresa Um LTDA"]
 
 
@@ -158,17 +166,39 @@ def test_cpf_truncado_em_50_caracteres_nao_vaza():
     r = _com_pj_cpf(nome)
     saida = json.dumps(r, ensure_ascii=False)
     assert "FULANO" not in saida.upper() and "123456789" not in saida
-    assert r["pessoas_fisicas"]["pago"] == 700.0
+    assert _agrupados(r)["pessoas"] == 700.0
 
 
 def test_empresa_com_numero_no_nome_continua_pj():
     r = _com_pj_cpf("EMPRESA 2024 LTDA")
     assert "Empresa 2024 LTDA" in [c["nome"] for c in r["credores_top"]]
-    assert r["pessoas_fisicas"]["pago"] == 0.0
+    assert _agrupados(r)["pessoas"] == 0.0
 
 
 def test_documento_de_14_caracteres_nao_numerico_nao_e_pj():
     linhas = [linha(cnpj="1234567800019X", credor="QUASE EMPRESA", emp="5,00", pago="5,00")]
     r = agregar_ano(linhas, 2026)
     assert r["credores_top"] == []
-    assert r["pessoas_fisicas"]["pago"] == 5.0
+    assert _agrupados(r)["pessoas"] == 5.0
+
+
+def test_cada_formato_de_documento_cai_no_grupo_certo():
+    linhas = [
+        linha(cnpj="12AB3456789", credor="FOLHA DE PAGAMENTO TESTE", emp="10,00", pago="10,00"),
+        linha(cnpj="100101-00001", credor="REPASSE INVENTADO", emp="20,00", pago="20,00"),
+        linha(cnpj="***000001**", credor="CICRANA INVENTADA", emp="30,00", pago="30,00"),
+        linha(cnpj="", credor="SEM DOCUMENTO", emp="40,00", pago="40,00"),
+        linha(cnpj="12345678000190", credor="EMPRESA REAL LTDA", emp="50,00", pago="50,00"),
+    ]
+    r = agregar_ano(linhas, 2026)
+    assert [g["grupo"] for g in r["agrupados"]] == ["folha", "repasses", "pessoas"]
+    assert _agrupados(r) == {"folha": 10.0, "repasses": 20.0, "pessoas": 70.0}
+    assert [c["nome"] for c in r["credores_top"]] == ["Empresa Real LTDA"]
+    texto = json.dumps(r, ensure_ascii=False).upper()
+    for nome in ("FOLHA DE PAGAMENTO TESTE", "REPASSE INVENTADO", "CICRANA", "SEM DOCUMENTO"):
+        assert nome not in texto
+
+
+def test_agrupados_sempre_presentes_mesmo_zerados():
+    r = agregar_ano([linha(emp="5,00", pago="5,00")], 2026)
+    assert _agrupados(r) == {"folha": 0.0, "repasses": 0.0, "pessoas": 0.0}
