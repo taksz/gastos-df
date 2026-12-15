@@ -11,6 +11,11 @@ test("formatarReais", () => {
   assert.equal(formatarReais(999), "R$ 999");
   assert.equal(formatarReais(-1_200_000), "R$ -1,20 mi");
   assert.equal(formatarReais(0), "R$ 0");
+  assert.equal(formatarReais(999_999_999), "R$ 1,00 bi");
+  assert.equal(formatarReais(-999_999_999), "R$ -1,00 bi");
+  assert.equal(formatarReais(999_950), "R$ 1,00 mi");
+  assert.equal(formatarReais(999_994), "R$ 1,00 mi");
+  assert.equal(formatarReais(999.6), "R$ 1,0 mil");
 });
 
 test("formatarPercentual", () => {
