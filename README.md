@@ -22,7 +22,7 @@ Site que mostra **para onde vai o dinheiro do Distrito Federal**: quanto o gover
 
 ## O que o site mostra
 
-- O total pago em cada ano (2026 aparece como parcial, com a data até onde a fonte vai). Para comparação: 2019 somou R$ 24,61 bi, 2025 somou R$ 43,34 bi e 2026 (até 27/11) soma R$ 33,06 bi.
+- O total pago em cada ano (2026 aparece como parcial, com a data até onde a fonte vai). Para comparação: 2019 somou R$ 24,61 bi, 2025 somou R$ 43,34 bi e 2026 (fonte até 27/11) somava R$ 33,06 bi na coleta de 15/12/2026.
 - A divisão por área (Educação, Saúde, Previdência Social e outras), com o detalhe de cada uma.
 - A evolução ano a ano, de 2019 até hoje.
 - Quem mais recebeu: as empresas e entidades com os maiores pagamentos.
@@ -39,7 +39,7 @@ dados.df.gov.br (ZIP anual) ─► ler o CSV ─► agregar o ano
 ```
 
 - **Robô:** `python src/cli.py atualizar` consulta a fonte, baixa os anos e gera um JSON por ano, mais um `indice.json`.
-- **Página:** HTML, CSS e JavaScript puros, sem build e sem biblioteca de gráficos (os gráficos são SVG criados no JS). Ela só lê os JSON de `docs/dados/`. Textos dos dados entram na tela como texto, nunca como HTML.
+- **Página:** HTML, CSS e JavaScript puros, sem build (os gráficos são elementos HTML criados no JavaScript, sem biblioteca). Ela só lê os JSON de `docs/dados/`. Textos dos dados entram na tela como texto, nunca como HTML.
 - **Agendamento:** o workflow `atualizar.yml` roda no dia 5 de cada mês, às 9h23 de Brasília, e também pode ser disparado à mão. Antes de atualizar, ele roda os testes.
 - **Tudo ou nada:** os arquivos só são gravados depois de todos os anos baixados e validados. Se a fonte cair ou um ZIP vier corrompido, nada em `docs/dados` muda e o job fica vermelho.
 - **Mês sem mudança:** se a fonte não mudou, não há commit.
@@ -65,7 +65,7 @@ dados.df.gov.br (ZIP anual) ─► ler o CSV ─► agregar o ano
 
 ```bash
 python -m venv .venv
-.venv/Scripts/activate          # Linux/macOS: source .venv/bin/activate
+source .venv/Scripts/activate   # Git Bash no Windows; PowerShell: .venv\Scripts\activate; Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 python src/cli.py atualizar            # baixa e grava os JSON em docs/dados
 python src/cli.py atualizar --forcar   # baixa todos os anos de novo
