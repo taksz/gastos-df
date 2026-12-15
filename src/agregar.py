@@ -19,15 +19,33 @@ CORTE_BUSCA = Decimal("250000")
 # 5+ dígitos seguidos (com "." ou "-" no meio): CPF, inclusive truncado pelos 50 caracteres da fonte
 _DIGITOS_NO_NOME = re.compile(r"(?:\d[.\-]?){4}\d")
 TOP_CREDORES = 100
+_PESOS_CNPJ = (6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2)
 ORGAOS_POR_AREA = 5
 
 
+def _cnpj_valido(documento: str) -> bool:
+    """Confere os dois dígitos verificadores de um CNPJ de 14 dígitos."""
+
+    def digito(base: str) -> str:
+        pesos = _PESOS_CNPJ[-len(base):]
+        resto = sum(int(c) * p for c, p in zip(base, pesos)) % 11
+        return "0" if resto < 2 else str(11 - resto)
+
+    return digito(documento[:12]) == documento[12] and digito(documento[:13]) == documento[13]
+
+
 def _eh_pj(documento: str, nome: str = "") -> bool:
-    """Empresa: 14 dígitos no documento e nenhuma sequência de 5+ dígitos no nome (MEI com CPF)."""
+    """Empresa: 14 dígitos no documento e nenhuma sequência de 5+ dígitos no nome (MEI com CPF).
+
+    Um documento que começa com "000" pode ser um CPF completado com zeros à esquerda; ele só
+    conta como empresa se os dígitos verificadores forem de um CNPJ válido (como os do Banco do
+    Brasil e do BRB, que começam com "00000").
+    """
     return (
         len(documento) == 14
         and documento.isascii()
         and documento.isdigit()
+        and (not documento.startswith("000") or _cnpj_valido(documento))
         and not _DIGITOS_NO_NOME.search(nome)
     )
 

@@ -1,6 +1,6 @@
 import json
 
-from agregar import CORTE_BUSCA, GRUPOS, TOP_CREDORES, agregar_ano
+from agregar import CORTE_BUSCA, GRUPOS, TOP_CREDORES, _cnpj_valido, agregar_ano
 
 
 def linha(ug="1", nome_ug="SECRETARIA DE SAUDE", cnpj="12345678000190",
@@ -124,7 +124,7 @@ def test_negativos_em_areas_e_orgaos_mas_nao_em_credores():
 
 def test_top_5_orgaos_por_area_e_top_credores():
     linhas = [
-        linha(ug=str(i), nome_ug=f"ORGAO {i:02d}", cnpj=f"{i:014d}",
+        linha(ug=str(i), nome_ug=f"ORGAO {i:02d}", cnpj=f"1{i:013d}",
               credor=f"CREDOR {i:03d}", pago=f"{i},00")
         for i in range(1, 121)
     ]
@@ -173,6 +173,34 @@ def test_empresa_com_numero_no_nome_continua_pj():
     r = _com_pj_cpf("EMPRESA 2024 LTDA")
     assert "Empresa 2024 LTDA" in [c["nome"] for c in r["credores_top"]]
     assert _agrupados(r)["pessoas"] == 0.0
+
+
+def test_documento_de_14_digitos_comecando_com_000_vai_para_pessoas():
+    # "000" + 11 dígitos inventados, sem dígitos verificadores de CNPJ: parece CPF completado
+    linhas = [
+        linha(emp="900,00", pago="900,00"),
+        linha(cnpj="00012345678901", credor="CICRANO INVENTADO", emp="40,00", pago="40,00"),
+    ]
+    r = agregar_ano(linhas, 2026)
+    saida = json.dumps(r, ensure_ascii=False)
+    assert "CICRANO" not in saida.upper() and "12345678901" not in saida
+    assert _agrupados(r)["pessoas"] == 40.0
+    assert [c["nome"] for c in r["credores_top"]] == ["Empresa Um LTDA"]
+
+
+def test_cnpj_valido_comecando_com_000_continua_empresa():
+    # dígitos verificadores corretos (como os CNPJs de bancos públicos que começam com 00000)
+    linhas = [linha(cnpj="00098765000106", credor="BANCO INVENTADO LTDA", emp="40,00", pago="40,00")]
+    r = agregar_ano(linhas, 2026)
+    assert [c["nome"] for c in r["credores_top"]] == ["Banco Inventado LTDA"]
+    assert _agrupados(r)["pessoas"] == 0.0
+
+
+def test_digitos_verificadores_do_cnpj():
+    assert _cnpj_valido("00000000000191")  # CNPJ público do Banco do Brasil
+    assert _cnpj_valido("00098765000106")
+    assert not _cnpj_valido("00000000000192")
+    assert not _cnpj_valido("00012345678901")
 
 
 def test_documento_de_14_caracteres_nao_numerico_nao_e_pj():
