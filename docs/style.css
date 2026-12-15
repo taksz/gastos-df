@@ -1,11 +1,13 @@
 /* Direção visual: editorial cívico, "dado público bem contado".
    Serifa do sistema para títulos e números grandes; system-ui no texto;
    números tabulares. Paleta: papel, tinta, cerrado (verde), ipê (amarelo), barro (vermelho).
+   --ipe-texto é o ipê escurecido no tema claro para texto e foco (contraste WCAG).
    Tema claro por padrão, escuro por preferência do sistema ou por data-tema na raiz. */
 
 :root {
   --papel: #f5f3ee; --tinta: #1c2024; --tinta-2: #4a5159; --linha: #d9d5cc;
   --cerrado: #1f6b58; --cerrado-claro: #cfe3dc; --ipe: #c28a0e; --barro: #a84a34;
+  --ipe-texto: #8a6100;
   --serif: "Iowan Old Style", Charter, "Bitstream Charter", Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --s1: 4px; --s2: 8px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
@@ -13,17 +15,20 @@
 
 @media (prefers-color-scheme: dark) {
   :root { --papel: #131517; --tinta: #ebe8e1; --tinta-2: #a9adb3; --linha: #2c3035;
-    --cerrado: #5fb89c; --cerrado-claro: #1f3a33; --ipe: #e2b43f; --barro: #e07a61; }
+    --cerrado: #5fb89c; --cerrado-claro: #1f3a33; --ipe: #e2b43f; --barro: #e07a61;
+    --ipe-texto: #e2b43f; }
 }
 
 :root[data-tema="escuro"] {
   --papel: #131517; --tinta: #ebe8e1; --tinta-2: #a9adb3; --linha: #2c3035;
   --cerrado: #5fb89c; --cerrado-claro: #1f3a33; --ipe: #e2b43f; --barro: #e07a61;
+  --ipe-texto: #e2b43f;
 }
 
 :root[data-tema="claro"] {
   --papel: #f5f3ee; --tinta: #1c2024; --tinta-2: #4a5159; --linha: #d9d5cc;
   --cerrado: #1f6b58; --cerrado-claro: #cfe3dc; --ipe: #c28a0e; --barro: #a84a34;
+  --ipe-texto: #8a6100;
 }
 
 /* ---------- componentes ---------- */
@@ -33,7 +38,7 @@ body { margin: 0; background: var(--papel); color: var(--tinta); font: 16px/1.55
 main { max-width: 920px; margin: 0 auto; padding: var(--s5) var(--s4) var(--s6); }
 a { color: var(--cerrado); }
 a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible,
-[tabindex="0"]:focus-visible { outline: 3px solid var(--ipe); outline-offset: 2px; }
+[tabindex="0"]:focus-visible { outline: 3px solid var(--ipe-texto); outline-offset: 2px; }
 [hidden] { display: none !important; }
 
 .rotulo { font: 600 12px/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-2); }
@@ -60,7 +65,7 @@ h2 label { cursor: text; }
 .grande { font: 600 clamp(32px, 5vw, 48px)/1 var(--serif); font-variant-numeric: tabular-nums; margin: var(--s2) 0; white-space: nowrap; }
 .medio { font: 600 28px/1.1 var(--serif); font-variant-numeric: tabular-nums; margin: var(--s2) 0; overflow-wrap: anywhere; }
 .nota { font-size: 14px; color: var(--tinta-2); margin: 0; }
-.nota .ipe { color: var(--ipe); font-weight: 600; }
+.nota .ipe { color: var(--ipe-texto); font-weight: 600; }
 .selo { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .08em; background: var(--ipe); color: #1c2024; padding: 2px 6px; margin-left: var(--s2); vertical-align: middle; }
 
 section { margin-top: var(--s6); }
