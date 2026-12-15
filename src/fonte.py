@@ -4,6 +4,7 @@ import re
 import time
 from dataclasses import dataclass
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit
 
 import requests
 
@@ -12,6 +13,8 @@ URL_CONJUNTO = (
     "portal-da-transparencia-despesas-da-administracao-publica-do-distrito-federal"
 )
 URL_BASE = "https://dados.df.gov.br"
+HOST_PERMITIDO = "dados.df.gov.br"
+LIMITE_BYTES = 500 * 1024 * 1024
 USER_AGENT = "gastos-df/1.0 (+https://github.com/taksz/gastos-df)"
 ANO_INICIAL = 2019
 
@@ -32,7 +35,39 @@ class Recurso:
 
 
 def _absoluta(url: str) -> str:
-    return url if url.startswith("http") else URL_BASE + "/" + url.lstrip("/")
+    return urljoin(URL_BASE + "/", url)
+
+
+def _conferir_endereco(url: str) -> None:
+    """Só aceita download por https do próprio portal de dados abertos do DF."""
+    partes = urlsplit(url)
+    if partes.scheme != "https" or partes.hostname != HOST_PERMITIDO:
+        raise ErroDeFonte(
+            f"Endereço de download fora do portal ({partes.scheme}://{partes.hostname}); "
+            f"só é aceito https://{HOST_PERMITIDO}."
+        )
+
+
+def _tamanho(n: int) -> str:
+    mb = n // (1024 * 1024)
+    return f"{mb} MB" if mb else f"{n} bytes"
+
+
+def _gravar(resposta, destino: Path, limite_bytes: int) -> None:
+    """Grava o corpo em blocos; apaga o arquivo parcial se passar do limite ou der erro."""
+    total = 0
+    try:
+        with open(destino, "wb") as arquivo:
+            for bloco in resposta.iter_content(_BLOCO):
+                total += len(bloco)
+                if total > limite_bytes:
+                    raise ErroDeFonte(
+                        f"O arquivo passou de {_tamanho(limite_bytes)}; download interrompido."
+                    )
+                arquivo.write(bloco)
+    except BaseException:
+        destino.unlink(missing_ok=True)
+        raise
 
 
 def listar_recursos(sessao) -> dict[int, Recurso]:
@@ -61,23 +96,37 @@ def listar_recursos(sessao) -> dict[int, Recurso]:
     return recursos
 
 
-def baixar(sessao, url: str, destino: Path, dormir=time.sleep) -> Path:
-    """Baixa `url` para `destino` em blocos; uma nova tentativa após 10 s em erro de rede ou 5xx."""
+def baixar(
+    sessao, url: str, destino: Path, dormir=time.sleep, limite_bytes: int = LIMITE_BYTES
+) -> Path:
+    """Baixa `url` para `destino` em blocos; uma nova tentativa após 10 s em erro de rede ou 5xx.
+
+    Só baixa de https://dados.df.gov.br, não segue redirecionamentos e desiste se o arquivo
+    passar de `limite_bytes`.
+    """
     destino = Path(destino)
+    _conferir_endereco(url)
     ultimo_erro = None
     for tentativa in range(2):
         if tentativa:
             dormir(_ESPERA_NOVA_TENTATIVA)
         try:
             with sessao.get(
-                url, headers={"User-Agent": USER_AGENT}, timeout=(10, 120), stream=True
+                url,
+                headers={"User-Agent": USER_AGENT},
+                timeout=(10, 120),
+                stream=True,
+                allow_redirects=False,
             ) as resposta:
+                if 300 <= resposta.status_code < 400:
+                    raise ErroDeFonte(
+                        f"A fonte redirecionou o download (HTTP {resposta.status_code}); "
+                        "redirecionamentos não são seguidos."
+                    )
                 if 400 <= resposta.status_code < 500:
                     raise ErroDeFonte(f"A fonte recusou o download (HTTP {resposta.status_code}).")
                 resposta.raise_for_status()
-                with open(destino, "wb") as arquivo:
-                    for bloco in resposta.iter_content(_BLOCO):
-                        arquivo.write(bloco)
+                _gravar(resposta, destino, limite_bytes)
             return destino
         except requests.RequestException as erro:
             ultimo_erro = erro

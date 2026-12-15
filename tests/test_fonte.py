@@ -41,6 +41,9 @@ class Sessao:
         return r
 
 
+URL = "https://dados.df.gov.br/o/dados-abertos/y.zip"
+
+
 def _recurso(nome, data, url="/o/dados-abertos/x.zip"):
     return {"name": nome, "lastModified": data, "downloadUrl": url}
 
@@ -90,18 +93,19 @@ def test_resposta_sem_resource_details():
 def test_baixa_em_blocos(tmp_path):
     sessao = Sessao(Resposta(blocos=(b"ab", b"cd")))
     destino = tmp_path / "x.zip"
-    assert baixar(sessao, "https://x/y.zip", destino) == destino
+    assert baixar(sessao, URL, destino) == destino
     assert destino.read_bytes() == b"abcd"
     kw = sessao.chamadas[0][1]
     assert kw["stream"] is True
     assert kw["timeout"] == (10, 120)
     assert kw["headers"]["User-Agent"] == fonte.USER_AGENT
+    assert kw["allow_redirects"] is False
 
 
 def test_tenta_de_novo_apos_503(tmp_path):
     sessao = Sessao(Resposta(status=503), Resposta(blocos=(b"ok",)))
     esperas = []
-    baixar(sessao, "https://x/y.zip", tmp_path / "x.zip", dormir=esperas.append)
+    baixar(sessao, URL, tmp_path / "x.zip", dormir=esperas.append)
     assert len(sessao.chamadas) == 2
     assert esperas == [10]
     assert (tmp_path / "x.zip").read_bytes() == b"ok"
@@ -109,19 +113,85 @@ def test_tenta_de_novo_apos_503(tmp_path):
 
 def test_tenta_de_novo_apos_erro_de_rede(tmp_path):
     sessao = Sessao(requests.ConnectionError("caiu"), Resposta(blocos=(b"ok",)))
-    baixar(sessao, "https://x/y.zip", tmp_path / "x.zip", dormir=lambda s: None)
+    baixar(sessao, URL, tmp_path / "x.zip", dormir=lambda s: None)
     assert len(sessao.chamadas) == 2
 
 
 def test_desiste_apos_duas_falhas_de_rede(tmp_path):
     sessao = Sessao(Resposta(status=500), Resposta(status=502))
     with pytest.raises(ErroDeFonte):
-        baixar(sessao, "https://x/y.zip", tmp_path / "x.zip", dormir=lambda s: None)
+        baixar(sessao, URL, tmp_path / "x.zip", dormir=lambda s: None)
     assert len(sessao.chamadas) == 2
 
 
 def test_404_desiste_direto(tmp_path):
     sessao = Sessao(Resposta(status=404))
     with pytest.raises(ErroDeFonte):
-        baixar(sessao, "https://x/y.zip", tmp_path / "x.zip", dormir=lambda s: None)
+        baixar(sessao, URL, tmp_path / "x.zip", dormir=lambda s: None)
     assert len(sessao.chamadas) == 1
+
+
+def test_url_relativa_sem_barra_vira_absoluta_no_portal():
+    corpo = {"resourceDetails": [_recurso("Despesa 2024", "2024-01-02T00:00:00Z", "o/a/2024.zip")]}
+    url = listar_recursos(Sessao(Resposta(json_=corpo)))[2024].url
+    assert url == "https://dados.df.gov.br/o/a/2024.zip"
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "http://dados.df.gov.br/o/a.zip",
+        "https://x.org/a.zip",
+        "https://dados.df.gov.br.exemplo.org/a.zip",
+        "https://outro.dados.df.gov.br/a.zip",
+        "https://usuario@exemplo.org/dados.df.gov.br/a.zip",
+        "//exemplo.org/a.zip",
+    ],
+)
+def test_so_baixa_por_https_do_portal(tmp_path, url):
+    sessao = Sessao(Resposta(blocos=(b"x",)))
+    with pytest.raises(ErroDeFonte, match="dados.df.gov.br"):
+        baixar(sessao, fonte._absoluta(url), tmp_path / "x.zip", dormir=lambda s: None)
+    assert sessao.chamadas == []
+    assert not (tmp_path / "x.zip").exists()
+
+
+@pytest.mark.parametrize("status", [301, 302, 307])
+def test_redirecionamento_nao_e_seguido(tmp_path, status):
+    sessao = Sessao(Resposta(status=status, blocos=(b"x",)))
+    with pytest.raises(ErroDeFonte, match="redirecion"):
+        baixar(sessao, URL, tmp_path / "x.zip", dormir=lambda s: None)
+    assert len(sessao.chamadas) == 1
+    assert not (tmp_path / "x.zip").exists()
+
+
+def test_desiste_e_apaga_o_parcial_se_passar_do_limite(tmp_path):
+    sessao = Sessao(Resposta(blocos=(b"abcd", b"efgh", b"ijkl")))
+    destino = tmp_path / "x.zip"
+    with pytest.raises(ErroDeFonte, match="10 bytes"):
+        baixar(sessao, URL, destino, dormir=lambda s: None, limite_bytes=10)
+    assert len(sessao.chamadas) == 1
+    assert not destino.exists()
+
+
+def test_arquivo_exatamente_no_limite_passa(tmp_path):
+    destino = tmp_path / "x.zip"
+    baixar(Sessao(Resposta(blocos=(b"abcd", b"efgh"))), URL, destino, limite_bytes=8)
+    assert destino.read_bytes() == b"abcdefgh"
+
+
+def test_limite_padrao_de_500_mb():
+    assert fonte.LIMITE_BYTES == 500 * 1024 * 1024
+    assert fonte._tamanho(fonte.LIMITE_BYTES) == "500 MB"
+
+
+def test_erro_de_rede_no_meio_apaga_o_parcial_e_tenta_de_novo(tmp_path):
+    class Cai(Resposta):
+        def iter_content(self, chunk_size):
+            yield b"ab"
+            raise requests.ConnectionError("caiu no meio")
+
+    destino = tmp_path / "x.zip"
+    with pytest.raises(ErroDeFonte):
+        baixar(Sessao(Cai(), Cai()), URL, destino, dormir=lambda s: None)
+    assert not destino.exists()
