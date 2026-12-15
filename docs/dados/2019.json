@@ -459,7 +459,7 @@
      "pago": 17409496.55
     },
     {
-     "nome": "Fundo P/a Geração de Emp. e Renda do DF - FUNGER",
+     "nome": "Fundo P/A Geração de Emp. e Renda do DF - FUNGER",
      "pago": 10696081.65
     }
    ]
@@ -743,7 +743,7 @@
    "pago": 11167840.86
   },
   {
-   "nome": "Fundo P/a Geração de Emp. e Renda do DF - FUNGER",
+   "nome": "Fundo P/A Geração de Emp. e Renda do DF - FUNGER",
    "pago": 10696081.65
   },
   {
@@ -961,11 +961,11 @@
    "pago": 380289998.09
   },
   {
-   "nome": "Neoenergia Distribuição Brasília S/a",
+   "nome": "Neoenergia Distribuição Brasília S/A",
    "pago": 306707170.57
   },
   {
-   "nome": "Banco do Brasil S.a",
+   "nome": "Banco do Brasil S.A.",
    "pago": 258384248.55
   },
   {
@@ -993,11 +993,11 @@
    "pago": 181628333.79
   },
   {
-   "nome": "Real Jg Facilities S/a",
+   "nome": "Real Jg Facilities S/A",
    "pago": 166412762.31
   },
   {
-   "nome": "Sustentare Saneamento S/a",
+   "nome": "Sustentare Saneamento S/A",
    "pago": 145197467.88
   },
   {
@@ -1021,7 +1021,7 @@
    "pago": 111930723.88
   },
   {
-   "nome": "G&e Serviços Terceirizados LTDA",
+   "nome": "G&E Serviços Terceirizados LTDA",
    "pago": 109734500.54
   },
   {
@@ -1037,7 +1037,7 @@
    "pago": 102153484.12
   },
   {
-   "nome": "Viacao Piracicabana S.a",
+   "nome": "Viacao Piracicabana S.A.",
    "pago": 99536380.78
   },
   {
@@ -1081,7 +1081,7 @@
    "pago": 56292634.61
   },
   {
-   "nome": "Via Engenharia S.a",
+   "nome": "Via Engenharia S.A",
    "pago": 55000354.06
   },
   {
@@ -1089,7 +1089,7 @@
    "pago": 53711992.09
   },
   {
-   "nome": "Brasilia Seguranca S/a",
+   "nome": "Brasilia Seguranca S/A",
    "pago": 50365002.22
   },
   {
@@ -1109,7 +1109,7 @@
    "pago": 42215411.98
   },
   {
-   "nome": "Basevi Construcoes S/a",
+   "nome": "Basevi Construcoes S/A",
    "pago": 38627118.04
   },
   {
@@ -1117,7 +1117,7 @@
    "pago": 36836675.81
   },
   {
-   "nome": "Mpe Engenharia e Serviços S/a",
+   "nome": "Mpe Engenharia e Serviços S/A",
    "pago": 36734086.78
   },
   {
@@ -1129,7 +1129,7 @@
    "pago": 33114167.58
   },
   {
-   "nome": "Cm Hospitalar S.a",
+   "nome": "Cm Hospitalar S.A.",
    "pago": 31828468.45
   },
   {
@@ -1141,7 +1141,7 @@
    "pago": 29223019.41
   },
   {
-   "nome": "Pluxee Benefícios Brasil S.a",
+   "nome": "Pluxee Benefícios Brasil S.A",
    "pago": 29155854.18
   },
   {
@@ -1157,7 +1157,7 @@
    "pago": 28142853.6
   },
   {
-   "nome": "Cook Empreendimentos em Alimentação Coletiva LTDA",
+   "nome": "Cook Empreendimentos em Alimentação Coletiva LTDA.",
    "pago": 28039235.35
   },
   {
@@ -1169,7 +1169,7 @@
    "pago": 27134457.33
   },
   {
-   "nome": "Propeg Comunicacao S.a",
+   "nome": "Propeg Comunicacao S.A.",
    "pago": 26692394.92
   },
   {
@@ -1185,7 +1185,7 @@
    "pago": 24292925.93
   },
   {
-   "nome": "BRB - Banco de Brasilia S/a",
+   "nome": "BRB - Banco de Brasilia S/A",
    "pago": 24063019.13
   },
   {
@@ -1205,7 +1205,7 @@
    "pago": 22620775.13
   },
   {
-   "nome": "Suma Brasil - Serviços Urbanos e Meio Ambiente S.a",
+   "nome": "Suma Brasil - Serviços Urbanos e Meio Ambiente S.A",
    "pago": 22295181.81
   },
   {
@@ -1217,7 +1217,7 @@
    "pago": 21939834.28
   },
   {
-   "nome": "Brasal Refrigerantes S/a",
+   "nome": "Brasal Refrigerantes S/A",
    "pago": 21894554.71
   },
   {
@@ -1333,7 +1333,7 @@
    "pago": 12994907.04
   },
   {
-   "nome": "BRB - Banco de Brasilia S/a",
+   "nome": "BRB - Banco de Brasilia S/A",
    "pago": 12457577.22
   },
   {
@@ -1467,7 +1467,7 @@
    "pago": 361457722.14
   },
   {
-   "nome": "Neoenergia Distribuição Brasília S/a",
+   "nome": "Neoenergia Distribuição Brasília S/A",
    "tipo": "credor",
    "pago": 306707170.57
   },
@@ -1482,7 +1482,7 @@
    "pago": 267605262.98
   },
   {
-   "nome": "Banco do Brasil S.a",
+   "nome": "Banco do Brasil S.A.",
    "tipo": "credor",
    "pago": 258384248.55
   },
@@ -1522,7 +1522,7 @@
    "pago": 181628333.79
   },
   {
-   "nome": "Real Jg Facilities S/a",
+   "nome": "Real Jg Facilities S/A",
    "tipo": "credor",
    "pago": 166412762.31
   },
@@ -1532,7 +1532,7 @@
    "pago": 161595192.84
   },
   {
-   "nome": "Sustentare Saneamento S/a",
+   "nome": "Sustentare Saneamento S/A",
    "tipo": "credor",
    "pago": 145197467.88
   },
@@ -1577,7 +1577,7 @@
    "pago": 111930723.88
   },
   {
-   "nome": "G&e Serviços Terceirizados LTDA",
+   "nome": "G&E Serviços Terceirizados LTDA",
    "tipo": "credor",
    "pago": 109734500.54
   },
@@ -1602,7 +1602,7 @@
    "pago": 101510603.45
   },
   {
-   "nome": "Viacao Piracicabana S.a",
+   "nome": "Viacao Piracicabana S.A.",
    "tipo": "credor",
    "pago": 99536380.78
   },
@@ -1732,7 +1732,7 @@
    "pago": 56292634.61
   },
   {
-   "nome": "Via Engenharia S.a",
+   "nome": "Via Engenharia S.A",
    "tipo": "credor",
    "pago": 55000354.06
   },
@@ -1752,7 +1752,7 @@
    "pago": 52035958.44
   },
   {
-   "nome": "Brasilia Seguranca S/a",
+   "nome": "Brasilia Seguranca S/A",
    "tipo": "credor",
    "pago": 50365002.22
   },
@@ -1787,7 +1787,7 @@
    "pago": 39459569.63
   },
   {
-   "nome": "Basevi Construcoes S/a",
+   "nome": "Basevi Construcoes S/A",
    "tipo": "credor",
    "pago": 38627118.04
   },
@@ -1797,7 +1797,7 @@
    "pago": 36836675.81
   },
   {
-   "nome": "Mpe Engenharia e Serviços S/a",
+   "nome": "Mpe Engenharia e Serviços S/A",
    "tipo": "credor",
    "pago": 36734086.78
   },
@@ -1817,7 +1817,7 @@
    "pago": 32320810.23
   },
   {
-   "nome": "Cm Hospitalar S.a",
+   "nome": "Cm Hospitalar S.A.",
    "tipo": "credor",
    "pago": 31828468.45
   },
@@ -1842,7 +1842,7 @@
    "pago": 29223019.41
   },
   {
-   "nome": "Pluxee Benefícios Brasil S.a",
+   "nome": "Pluxee Benefícios Brasil S.A",
    "tipo": "credor",
    "pago": 29155854.18
   },
@@ -1862,7 +1862,7 @@
    "pago": 28142853.6
   },
   {
-   "nome": "Cook Empreendimentos em Alimentação Coletiva LTDA",
+   "nome": "Cook Empreendimentos em Alimentação Coletiva LTDA.",
    "tipo": "credor",
    "pago": 28039235.35
   },
@@ -1877,7 +1877,7 @@
    "pago": 27134457.33
   },
   {
-   "nome": "Propeg Comunicacao S.a",
+   "nome": "Propeg Comunicacao S.A.",
    "tipo": "credor",
    "pago": 26692394.92
   },
@@ -1897,7 +1897,7 @@
    "pago": 24292925.93
   },
   {
-   "nome": "BRB - Banco de Brasilia S/a",
+   "nome": "BRB - Banco de Brasilia S/A",
    "tipo": "credor",
    "pago": 24063019.13
   },
@@ -1927,7 +1927,7 @@
    "pago": 22620775.13
   },
   {
-   "nome": "Suma Brasil - Serviços Urbanos e Meio Ambiente S.a",
+   "nome": "Suma Brasil - Serviços Urbanos e Meio Ambiente S.A",
    "tipo": "credor",
    "pago": 22295181.81
   },
@@ -1947,7 +1947,7 @@
    "pago": 21928210.39
   },
   {
-   "nome": "Brasal Refrigerantes S/a",
+   "nome": "Brasal Refrigerantes S/A",
    "tipo": "credor",
    "pago": 21894554.71
   },
@@ -2122,7 +2122,7 @@
    "pago": 12877958.02
   },
   {
-   "nome": "BRB - Banco de Brasilia S/a",
+   "nome": "BRB - Banco de Brasilia S/A",
    "tipo": "credor",
    "pago": 12457577.22
   },
@@ -2187,7 +2187,7 @@
    "pago": 11675726.45
   },
   {
-   "nome": "Centro Oeste Asfaltos S.a",
+   "nome": "Centro Oeste Asfaltos S.A.",
    "tipo": "credor",
    "pago": 11645839.22
   },
@@ -2222,7 +2222,7 @@
    "pago": 11167840.86
   },
   {
-   "nome": "Hospital Santa Lucia S/a",
+   "nome": "Hospital Santa Lucia S/A",
    "tipo": "credor",
    "pago": 11163088.12
   },
@@ -2242,7 +2242,7 @@
    "pago": 11046428.28
   },
   {
-   "nome": "Fresenius Kabi Brasil LTDA",
+   "nome": "Fresenius Kabi Brasil LTDA.",
    "tipo": "credor",
    "pago": 10996902.57
   },
@@ -2272,12 +2272,12 @@
    "pago": 10718102.18
   },
   {
-   "nome": "Fundo P/a Geração de Emp. e Renda do DF - FUNGER",
+   "nome": "Fundo P/A Geração de Emp. e Renda do DF - FUNGER",
    "tipo": "orgao",
    "pago": 10696081.65
   },
   {
-   "nome": "Trier Engenharia S/a",
+   "nome": "Trier Engenharia S/A",
    "tipo": "credor",
    "pago": 10657504.25
   },
@@ -2292,7 +2292,7 @@
    "pago": 10397347.18
   },
   {
-   "nome": "Mardisa Veiculos S/a",
+   "nome": "Mardisa Veiculos S/A",
    "tipo": "credor",
    "pago": 10369670.0
   },
@@ -2302,7 +2302,7 @@
    "pago": 10139541.9
   },
   {
-   "nome": "Atp Tecnologia e Produtos S/a",
+   "nome": "Atp Tecnologia e Produtos S/A",
    "tipo": "credor",
    "pago": 10128534.2
   },
@@ -2387,7 +2387,7 @@
    "pago": 8796407.19
   },
   {
-   "nome": "Valid Solucoes S.a",
+   "nome": "Valid Solucoes S.A.",
    "tipo": "credor",
    "pago": 8602067.46
   },
@@ -2432,7 +2432,7 @@
    "pago": 8331181.67
   },
   {
-   "nome": "Construtora Artec S/a",
+   "nome": "Construtora Artec S/A",
    "tipo": "credor",
    "pago": 8286190.42
   },
@@ -2492,7 +2492,7 @@
    "pago": 7895572.02
   },
   {
-   "nome": "Lavebras Gestão Têxteis S/a",
+   "nome": "Lavebras Gestão Têxteis S/A",
    "tipo": "credor",
    "pago": 7878259.88
   },
@@ -2512,7 +2512,7 @@
    "pago": 7672709.22
   },
   {
-   "nome": "F.b.m. Industria Farmaceutica LTDA 2062",
+   "nome": "F.B.M. Industria Farmaceutica LTDA 2062",
    "tipo": "credor",
    "pago": 7653936.09
   },
@@ -2592,7 +2592,7 @@
    "pago": 6893740.0
   },
   {
-   "nome": "Epccon Construcoes S.a",
+   "nome": "Epccon Construcoes S.A.",
    "tipo": "credor",
    "pago": 6864386.63
   },
@@ -2617,7 +2617,7 @@
    "pago": 6685119.09
   },
   {
-   "nome": "Baumer S/a",
+   "nome": "Baumer S/A",
    "tipo": "credor",
    "pago": 6654569.84
   },
@@ -2647,7 +2647,7 @@
    "pago": 6435744.2
   },
   {
-   "nome": "Mi Montreal Informática LTDA",
+   "nome": "Mi Montreal Informática LTDA.",
    "tipo": "credor",
    "pago": 6425712.88
   },
@@ -2667,7 +2667,7 @@
    "pago": 6378252.2
   },
   {
-   "nome": "Fresenius Hemocare Brasil Ltda. 2062",
+   "nome": "Fresenius Hemocare Brasil LTDA. 2062",
    "tipo": "credor",
    "pago": 6338187.95
   },
@@ -2702,7 +2702,7 @@
    "pago": 6196640.62
   },
   {
-   "nome": "Oi S/a. - em Recuperacao Judicial",
+   "nome": "Oi S/A. - em Recuperacao Judicial",
    "tipo": "credor",
    "pago": 6195193.79
   },
@@ -2757,7 +2757,7 @@
    "pago": 5875145.12
   },
   {
-   "nome": "Claro S.a",
+   "nome": "Claro S.A.",
    "tipo": "credor",
    "pago": 5768309.53
   },
@@ -2767,7 +2767,7 @@
    "pago": 5767045.53
   },
   {
-   "nome": "Ste Serviços Tecnicos de Engenharia S/a",
+   "nome": "Ste Serviços Tecnicos de Engenharia S/A",
    "tipo": "credor",
    "pago": 5746975.19
   },
@@ -2787,7 +2787,7 @@
    "pago": 5669064.36
   },
   {
-   "nome": "Quality Aluguel de Veiculos S.a",
+   "nome": "Quality Aluguel de Veiculos S.A",
    "tipo": "credor",
    "pago": 5633667.25
   },
@@ -2812,7 +2812,7 @@
    "pago": 5489204.61
   },
   {
-   "nome": "Perkons S/a",
+   "nome": "Perkons S/A",
    "tipo": "credor",
    "pago": 5489204.59
   },
@@ -2852,12 +2852,12 @@
    "pago": 5339357.94
   },
   {
-   "nome": "Ticket Soluções Hdfgt S.a",
+   "nome": "Ticket Soluções Hdfgt S.A.",
    "tipo": "credor",
    "pago": 5330688.22
   },
   {
-   "nome": "Davita Serviços de Nefrologia Pacini LTDA",
+   "nome": "Davita Serviços de Nefrologia Pacini LTDA.",
    "tipo": "credor",
    "pago": 5313208.83
   },
@@ -2937,7 +2937,7 @@
    "pago": 4873495.0
   },
   {
-   "nome": "Amil Assistencia Medica Internacional S/a",
+   "nome": "Amil Assistencia Medica Internacional S/A",
    "tipo": "credor",
    "pago": 4870836.03
   },
@@ -2952,7 +2952,7 @@
    "pago": 4809503.36
   },
   {
-   "nome": "Ball Beverage Can South America S.a",
+   "nome": "Ball Beverage Can South America S.A",
    "tipo": "credor",
    "pago": 4788348.33
   },
@@ -3027,7 +3027,7 @@
    "pago": 4380342.63
   },
   {
-   "nome": "União Química Farmacêutica Nacional S/a",
+   "nome": "União Química Farmacêutica Nacional S/A",
    "tipo": "credor",
    "pago": 4344782.65
   },
@@ -3047,7 +3047,7 @@
    "pago": 4273288.35
   },
   {
-   "nome": "Jbs S/a",
+   "nome": "Jbs S/A",
    "tipo": "credor",
    "pago": 4239076.01
   },
@@ -3117,7 +3117,7 @@
    "pago": 3944497.33
   },
   {
-   "nome": "Infoshot Serviços Soluções em T.i. LTDA",
+   "nome": "Infoshot Serviços Soluções em T.I. LTDA",
    "tipo": "credor",
    "pago": 3929365.9
   },
@@ -3127,7 +3127,7 @@
    "pago": 3920640.47
   },
   {
-   "nome": "Antibioticos do Brasil Ltda. 2062",
+   "nome": "Antibioticos do Brasil LTDA. 2062",
    "tipo": "credor",
    "pago": 3899441.65
   },
@@ -3177,7 +3177,7 @@
    "pago": 3656187.76
   },
   {
-   "nome": "Coloplast do Brasil Ltda. 2062",
+   "nome": "Coloplast do Brasil LTDA. 2062",
    "tipo": "credor",
    "pago": 3654531.8
   },
@@ -3207,12 +3207,12 @@
    "pago": 3586414.53
   },
   {
-   "nome": "Hospital Maria Auxiliadora S/a",
+   "nome": "Hospital Maria Auxiliadora S/A",
    "tipo": "credor",
    "pago": 3566666.76
   },
   {
-   "nome": "Weg Equipamentos Elétricos S/a",
+   "nome": "Weg Equipamentos Elétricos S/A",
    "tipo": "credor",
    "pago": 3557368.8
   },
@@ -3242,7 +3242,7 @@
    "pago": 3520066.56
   },
   {
-   "nome": "União Química Farmaceutica Nacional S/a",
+   "nome": "União Química Farmaceutica Nacional S/A",
    "tipo": "credor",
    "pago": 3491323.45
   },
@@ -3312,7 +3312,7 @@
    "pago": 3405459.77
   },
   {
-   "nome": "Logo It S/a",
+   "nome": "Logo It S/A",
    "tipo": "credor",
    "pago": 3405094.32
   },
@@ -3417,7 +3417,7 @@
    "pago": 3135667.76
   },
   {
-   "nome": "Multpaper Distribuidora de Papeis LTDA",
+   "nome": "Multpaper Distribuidora de Papeis LTDA.",
    "tipo": "credor",
    "pago": 3123472.65
   },
@@ -3462,7 +3462,7 @@
    "pago": 2998885.29
   },
   {
-   "nome": "Eliseu Kopp & Cia LTDA",
+   "nome": "Eliseu Kopp & Cia LTDA.",
    "tipo": "credor",
    "pago": 2989748.49
   },
@@ -3532,7 +3532,7 @@
    "pago": 2854800.0
   },
   {
-   "nome": "Laboratório Sabin de Análises Clínicas S.a",
+   "nome": "Laboratório Sabin de Análises Clínicas S.A.",
    "tipo": "credor",
    "pago": 2852104.96
   },
@@ -3547,7 +3547,7 @@
    "pago": 2832055.8
   },
   {
-   "nome": "Avantia Tecnologia e Engenharia S/a",
+   "nome": "Avantia Tecnologia e Engenharia S/A",
    "tipo": "credor",
    "pago": 2796299.31
   },
@@ -3567,7 +3567,7 @@
    "pago": 2758660.25
   },
   {
-   "nome": "Laboratórios B Braun S/a",
+   "nome": "Laboratórios B Braun S/A",
    "tipo": "credor",
    "pago": 2752094.8
   },
@@ -3612,7 +3612,7 @@
    "pago": 2689638.66
   },
   {
-   "nome": "Cbv Centro Brasileiro da Visao S.a",
+   "nome": "Cbv Centro Brasileiro da Visao S.A",
    "tipo": "credor",
    "pago": 2659307.13
   },
@@ -3682,12 +3682,12 @@
    "pago": 2544419.07
   },
   {
-   "nome": "Torino Informática LTDA",
+   "nome": "Torino Informática LTDA.",
    "tipo": "credor",
    "pago": 2534310.0
   },
   {
-   "nome": "Hpe Automotores do Brasil LTDA",
+   "nome": "Hpe Automotores do Brasil LTDA.",
    "tipo": "credor",
    "pago": 2518200.0
   },
@@ -3712,7 +3712,7 @@
    "pago": 2499999.79
   },
   {
-   "nome": "Central It Tecnologia da Informação S.a",
+   "nome": "Central It Tecnologia da Informação S.A.",
    "tipo": "credor",
    "pago": 2480692.43
   },
@@ -3722,7 +3722,7 @@
    "pago": 2479879.73
   },
   {
-   "nome": "Hospital Santa Helena S/a",
+   "nome": "Hospital Santa Helena S/A",
    "tipo": "credor",
    "pago": 2467746.25
   },
@@ -3742,7 +3742,7 @@
    "pago": 2447845.94
   },
   {
-   "nome": "Olympus Optical do Brasil Ltda. 2062",
+   "nome": "Olympus Optical do Brasil LTDA. 2062",
    "tipo": "credor",
    "pago": 2422160.0
   },
@@ -3812,7 +3812,7 @@
    "pago": 2256607.98
   },
   {
-   "nome": "Nacional Comercial Hospitalar S.a",
+   "nome": "Nacional Comercial Hospitalar S.A.",
    "tipo": "credor",
    "pago": 2254901.8
   },
@@ -3857,7 +3857,7 @@
    "pago": 2199213.57
   },
   {
-   "nome": "Ems S/a",
+   "nome": "Ems S/A",
    "tipo": "credor",
    "pago": 2199041.0
   },
@@ -3872,12 +3872,12 @@
    "pago": 2193928.96
   },
   {
-   "nome": "Pastificio Selmi S/a",
+   "nome": "Pastificio Selmi S/A",
    "tipo": "credor",
    "pago": 2191543.81
   },
   {
-   "nome": "Stylos Engenharia S/a",
+   "nome": "Stylos Engenharia S/A",
    "tipo": "credor",
    "pago": 2182218.7
   },
@@ -3887,7 +3887,7 @@
    "pago": 2178239.25
   },
   {
-   "nome": "Geolab Industria Farmaceutica S/a 2054",
+   "nome": "Geolab Industria Farmaceutica S/A 2054",
    "tipo": "credor",
    "pago": 2166645.57
   },
@@ -3967,7 +3967,7 @@
    "pago": 2064694.63
   },
   {
-   "nome": "Condor S/a Industria Quimica 2054",
+   "nome": "Condor S/A Industria Quimica 2054",
    "tipo": "credor",
    "pago": 2055689.1
   },
@@ -4107,7 +4107,7 @@
    "pago": 1844265.21
   },
   {
-   "nome": "Novartis Biociencias S.a",
+   "nome": "Novartis Biociencias S.A.",
    "tipo": "credor",
    "pago": 1831934.24
   },
@@ -4127,7 +4127,7 @@
    "pago": 1806825.36
   },
   {
-   "nome": "Serasa S/a",
+   "nome": "Serasa S/A",
    "tipo": "credor",
    "pago": 1796869.83
   },
@@ -4137,7 +4137,7 @@
    "pago": 1790495.01
   },
   {
-   "nome": "Oracle do Brasil Sistemas LTDA",
+   "nome": "Oracle do Brasil Sistemas LTDA.",
    "tipo": "credor",
    "pago": 1788071.64
   },
@@ -4202,7 +4202,7 @@
    "pago": 1734746.57
   },
   {
-   "nome": "Ligmóbile Telecomunicações LTDA",
+   "nome": "Ligmóbile Telecomunicações LTDA.",
    "tipo": "credor",
    "pago": 1703483.8
   },
@@ -4242,7 +4242,7 @@
    "pago": 1635626.8
   },
   {
-   "nome": "Bayer S.a",
+   "nome": "Bayer S.A.",
    "tipo": "credor",
    "pago": 1633812.36
   },
@@ -4252,7 +4252,7 @@
    "pago": 1631806.91
   },
   {
-   "nome": "Roche Diagnostica Brasil Ltda. 2062",
+   "nome": "Roche Diagnostica Brasil LTDA. 2062",
    "tipo": "credor",
    "pago": 1631115.0
   },
@@ -4277,7 +4277,7 @@
    "pago": 1619993.38
   },
   {
-   "nome": "Impar Serviços Hospitalares S/a",
+   "nome": "Impar Serviços Hospitalares S/A",
    "tipo": "credor",
    "pago": 1619193.02
   },
@@ -4392,7 +4392,7 @@
    "pago": 1496031.89
   },
   {
-   "nome": "Armco Staco S.a. Industria Metalurgica 2054",
+   "nome": "Armco Staco S.A. Industria Metalurgica 2054",
    "tipo": "credor",
    "pago": 1494000.0
   },
@@ -4422,7 +4422,7 @@
    "pago": 1472753.06
   },
   {
-   "nome": "Positivo Tecnologia S/a",
+   "nome": "Positivo Tecnologia S/A",
    "tipo": "credor",
    "pago": 1466865.6
   },
@@ -4432,7 +4432,7 @@
    "pago": 1466631.39
   },
   {
-   "nome": "Software Ag Brasil Informática e Serviços LTDA",
+   "nome": "Software Ag Brasil Informática e Serviços LTDA.",
    "tipo": "credor",
    "pago": 1466491.28
   },
@@ -4447,7 +4447,7 @@
    "pago": 1455812.0
   },
   {
-   "nome": "Vision Net Ltda. EPP",
+   "nome": "Vision Net LTDA. EPP",
    "tipo": "credor",
    "pago": 1452775.31
   },
@@ -4462,7 +4462,7 @@
    "pago": 1445744.5
   },
   {
-   "nome": "Gct Gerenciamento e Controle de Trãnsito S/a",
+   "nome": "Gct Gerenciamento e Controle de Trãnsito S/A",
    "tipo": "credor",
    "pago": 1434214.16
   },
@@ -4482,7 +4482,7 @@
    "pago": 1431777.58
   },
   {
-   "nome": "Aria Engenharia S/s LTDA",
+   "nome": "Aria Engenharia S/S LTDA",
    "tipo": "credor",
    "pago": 1431612.92
   },
@@ -4517,7 +4517,7 @@
    "pago": 1415179.76
   },
   {
-   "nome": "Lider Signature S.a",
+   "nome": "Lider Signature S.A",
    "tipo": "credor",
    "pago": 1410210.49
   },
@@ -4537,7 +4537,7 @@
    "pago": 1400970.07
   },
   {
-   "nome": "Ciamed - Distribuidora de Medicamentos Ltda. 2062",
+   "nome": "Ciamed - Distribuidora de Medicamentos LTDA. 2062",
    "tipo": "credor",
    "pago": 1400915.09
   },
@@ -4582,7 +4582,7 @@
    "pago": 1388478.66
   },
   {
-   "nome": "America Administradora de Imoveis S/a",
+   "nome": "America Administradora de Imoveis S/A",
    "tipo": "credor",
    "pago": 1384370.59
   },
@@ -4612,7 +4612,7 @@
    "pago": 1359261.6
   },
   {
-   "nome": "Protege S/a Proteção e Transporte de Valores",
+   "nome": "Protege S/A Proteção e Transporte de Valores",
    "tipo": "credor",
    "pago": 1354598.79
   },
@@ -4652,17 +4652,17 @@
    "pago": 1303563.54
   },
   {
-   "nome": "Siedos Sistemas e Resultados LTDA",
+   "nome": "Siedos Sistemas e Resultados LTDA.",
    "tipo": "credor",
    "pago": 1300975.01
   },
   {
-   "nome": "Lume Investimentos S/a",
+   "nome": "Lume Investimentos S/A",
    "tipo": "credor",
    "pago": 1299662.76
   },
   {
-   "nome": "Hospfar Ind. e Comércio de Produtos Hosp. S/a",
+   "nome": "Hospfar Ind. e Comércio de Produtos Hosp. S/A",
    "tipo": "credor",
    "pago": 1290448.57
   },
@@ -4687,7 +4687,7 @@
    "pago": 1284352.73
   },
   {
-   "nome": "Gce S/a",
+   "nome": "Gce S/A",
    "tipo": "credor",
    "pago": 1265205.83
   },
@@ -4847,7 +4847,7 @@
    "pago": 1180864.76
   },
   {
-   "nome": "Hominus Informatica S/s",
+   "nome": "Hominus Informatica S/S",
    "tipo": "credor",
    "pago": 1177498.92
   },
@@ -4907,7 +4907,7 @@
    "pago": 1146991.64
   },
   {
-   "nome": "Novartis Biociências S.a",
+   "nome": "Novartis Biociências S.A.",
    "tipo": "credor",
    "pago": 1146204.38
   },
@@ -4987,7 +4987,7 @@
    "pago": 1069953.6
   },
   {
-   "nome": "Unitech - Rio Comércio e Serviço LTDA",
+   "nome": "Unitech - Rio Comércio e Serviço LTDA.",
    "tipo": "credor",
    "pago": 1066593.0
   },
@@ -5042,7 +5042,7 @@
    "pago": 1034446.78
   },
   {
-   "nome": "DF-Gestão de Ativos S.a",
+   "nome": "DF-Gestão de Ativos S.A.",
    "tipo": "credor",
    "pago": 1033364.0
   },
@@ -5072,7 +5072,7 @@
    "pago": 1025263.49
   },
   {
-   "nome": "Oi Movel S.a - em Recuperacao Judicial",
+   "nome": "Oi Movel S.A - em Recuperacao Judicial",
    "tipo": "credor",
    "pago": 1025192.41
   },
@@ -5142,7 +5142,7 @@
    "pago": 993889.13
   },
   {
-   "nome": "C.i.d. Produtos Médicos Hospitalares EIRELI",
+   "nome": "C.I.D. Produtos Médicos Hospitalares EIRELI",
    "tipo": "credor",
    "pago": 992462.72
   },
@@ -5152,7 +5152,7 @@
    "pago": 983488.0
   },
   {
-   "nome": "Biotic S/a",
+   "nome": "Biotic S/A",
    "tipo": "credor",
    "pago": 982773.25
   },
@@ -5182,12 +5182,12 @@
    "pago": 974857.83
   },
   {
-   "nome": "Alere S/a 2054",
+   "nome": "Alere S/A 2054",
    "tipo": "credor",
    "pago": 967455.0
   },
   {
-   "nome": "Techlav - Tecnologia Lavagem e Esterilização S/a",
+   "nome": "Techlav - Tecnologia Lavagem e Esterilização S/A",
    "tipo": "credor",
    "pago": 966808.2
   },
@@ -5197,7 +5197,7 @@
    "pago": 964928.24
   },
   {
-   "nome": "3corp Technology S/a Infraestrutura de Telecom",
+   "nome": "3corp Technology S/A Infraestrutura de Telecom",
    "tipo": "credor",
    "pago": 964411.86
   },
@@ -5232,12 +5232,12 @@
    "pago": 946334.17
   },
   {
-   "nome": "Hospital Lago Sul S/a",
+   "nome": "Hospital Lago Sul S/A",
    "tipo": "credor",
    "pago": 945597.82
   },
   {
-   "nome": "Laboratorio Teuto Brasileiro S/a",
+   "nome": "Laboratorio Teuto Brasileiro S/A",
    "tipo": "credor",
    "pago": 944295.42
   },
@@ -5262,7 +5262,7 @@
    "pago": 934536.94
   },
   {
-   "nome": "Emarki Engenharia S/a",
+   "nome": "Emarki Engenharia S/A",
    "tipo": "credor",
    "pago": 933763.87
   },
@@ -5312,7 +5312,7 @@
    "pago": 907255.42
   },
   {
-   "nome": "BRB - Banco de Brasilia S/a",
+   "nome": "BRB - Banco de Brasilia S/A",
    "tipo": "credor",
    "pago": 900815.2
   },
@@ -5342,12 +5342,12 @@
    "pago": 895504.8
   },
   {
-   "nome": "Santa Luzia Assistencia Medica S/a",
+   "nome": "Santa Luzia Assistencia Medica S/A",
    "tipo": "credor",
    "pago": 892622.4
   },
   {
-   "nome": "Servicos Hospitalares Yuge S.a",
+   "nome": "Servicos Hospitalares Yuge S.A.",
    "tipo": "credor",
    "pago": 890696.63
   },
@@ -5367,7 +5367,7 @@
    "pago": 882713.73
   },
   {
-   "nome": "Hospital Prontonorte S/a",
+   "nome": "Hospital Prontonorte S/A",
    "tipo": "credor",
    "pago": 879935.17
   },
@@ -5382,7 +5382,7 @@
    "pago": 871322.48
   },
   {
-   "nome": "Samtronic Industria e Comercio LTDA",
+   "nome": "Samtronic Industria e Comercio LTDA.",
    "tipo": "credor",
    "pago": 867864.02
   },
@@ -5452,7 +5452,7 @@
    "pago": 837594.0
   },
   {
-   "nome": "Banco do Brasil S/a",
+   "nome": "Banco do Brasil S/A",
    "tipo": "credor",
    "pago": 836373.66
   },
@@ -5632,7 +5632,7 @@
    "pago": 755314.45
   },
   {
-   "nome": "Simpress Comércio, Locação e Serviços S/a",
+   "nome": "Simpress Comércio, Locação e Serviços S/A",
    "tipo": "credor",
    "pago": 750000.0
   },
@@ -5707,12 +5707,12 @@
    "pago": 717031.07
   },
   {
-   "nome": "Global Web Outsourcing do Brasil S.a",
+   "nome": "Global Web Outsourcing do Brasil S.A",
    "tipo": "credor",
    "pago": 711258.12
   },
   {
-   "nome": "Greenleaf Projetos e Serviços S/a",
+   "nome": "Greenleaf Projetos e Serviços S/A",
    "tipo": "credor",
    "pago": 710716.87
   },
@@ -5822,7 +5822,7 @@
    "pago": 686952.72
   },
   {
-   "nome": "Natulab Laboratorio S.a 2054",
+   "nome": "Natulab Laboratorio S.A 2054",
    "tipo": "credor",
    "pago": 686395.09
   },
@@ -5902,7 +5902,7 @@
    "pago": 648713.04
   },
   {
-   "nome": "Lider Taxi Aereo S/a - Air Brasil",
+   "nome": "Lider Taxi Aereo S/A - Air Brasil",
    "tipo": "credor",
    "pago": 645478.14
   },
@@ -5917,7 +5917,7 @@
    "pago": 642074.99
   },
   {
-   "nome": "G.s.i. Gestao de Seguranca Integrada Vigilancia e",
+   "nome": "G.S.I. Gestao de Seguranca Integrada Vigilancia e",
    "tipo": "credor",
    "pago": 641625.97
   },
@@ -5937,7 +5937,7 @@
    "pago": 634363.12
   },
   {
-   "nome": "Diamed Latino America S.a 2054",
+   "nome": "Diamed Latino America S.A 2054",
    "tipo": "credor",
    "pago": 633618.74
   },
@@ -5987,7 +5987,7 @@
    "pago": 608760.0
   },
   {
-   "nome": "Clinica Villas Boas S/a",
+   "nome": "Clinica Villas Boas S/A",
    "tipo": "credor",
    "pago": 603883.0
   },
@@ -6042,7 +6042,7 @@
    "pago": 597876.88
   },
   {
-   "nome": "Gama Consultoria Financeira e Participacoes S/a",
+   "nome": "Gama Consultoria Financeira e Participacoes S/A",
    "tipo": "credor",
    "pago": 597802.15
   },
@@ -6087,7 +6087,7 @@
    "pago": 591230.74
   },
   {
-   "nome": "Rede D'or Sao Luiz S.a",
+   "nome": "Rede D'or Sao Luiz S.A.",
    "tipo": "credor",
    "pago": 588773.58
   },
@@ -6172,7 +6172,7 @@
    "pago": 565390.57
   },
   {
-   "nome": "Orion Engenharia e Tecnologia S/a",
+   "nome": "Orion Engenharia e Tecnologia S/A",
    "tipo": "credor",
    "pago": 565363.96
   },
@@ -6217,7 +6217,7 @@
    "pago": 555828.54
   },
   {
-   "nome": "Mv Eventos Artisticos e Esportivos - EIRELI",
+   "nome": "Mv Eventos Artisticos e Esportivos - EIRELI.",
    "tipo": "credor",
    "pago": 553067.09
   },
@@ -6232,7 +6232,7 @@
    "pago": 551022.73
   },
   {
-   "nome": "Banco Itau Unibanco S.a",
+   "nome": "Banco Itau Unibanco S.A",
    "tipo": "credor",
    "pago": 550406.63
   },
@@ -6277,7 +6277,7 @@
    "pago": 544691.34
   },
   {
-   "nome": "Dental Cremer Produtos Odontologicos S.a",
+   "nome": "Dental Cremer Produtos Odontologicos S.A.",
    "tipo": "credor",
    "pago": 542362.76
   },
@@ -6312,7 +6312,7 @@
    "pago": 527798.5
   },
   {
-   "nome": "F.f. Controle e Certificação LTDA - SECCOL",
+   "nome": "F.F. Controle e Certificação LTDA - SECCOL",
    "tipo": "credor",
    "pago": 526735.32
   },
@@ -6507,7 +6507,7 @@
    "pago": 482623.12
   },
   {
-   "nome": "Rede D'or Sao Luiz S.a",
+   "nome": "Rede D'or Sao Luiz S.A.",
    "tipo": "credor",
    "pago": 482551.2
   },
@@ -6542,7 +6542,7 @@
    "pago": 476816.0
   },
   {
-   "nome": "Banco do Brasil S/a",
+   "nome": "Banco do Brasil S/A",
    "tipo": "credor",
    "pago": 476520.93
   },
@@ -6727,7 +6727,7 @@
    "pago": 444900.0
   },
   {
-   "nome": "Serviset Tecnologia e Facilities LTDA",
+   "nome": "Serviset Tecnologia e Facilities LTDA.",
    "tipo": "credor",
    "pago": 442981.32
   },
@@ -6852,7 +6852,7 @@
    "pago": 416472.8
   },
   {
-   "nome": "T.c.g. Fonseca Confecções EIRELI",
+   "nome": "T.C.G. Fonseca Confecções EIRELI",
    "tipo": "credor",
    "pago": 416177.5
   },
@@ -6862,12 +6862,12 @@
    "pago": 413796.17
   },
   {
-   "nome": "Mbm Seguradora S/a",
+   "nome": "Mbm Seguradora S/A",
    "tipo": "credor",
    "pago": 412783.48
   },
   {
-   "nome": "J.r. de Almeida Aredes ME",
+   "nome": "J.R. de Almeida Aredes ME",
    "tipo": "credor",
    "pago": 412765.0
   },
@@ -7112,7 +7112,7 @@
    "pago": 372137.1
   },
   {
-   "nome": "Telefonica Brasil S/a",
+   "nome": "Telefonica Brasil S/A",
    "tipo": "credor",
    "pago": 371850.77
   },
@@ -7272,7 +7272,7 @@
    "pago": 350644.75
   },
   {
-   "nome": "J.a. Silva Constuções e Montagens - ME",
+   "nome": "J.A. Silva Constuções e Montagens - ME",
    "tipo": "credor",
    "pago": 349040.54
   },
@@ -7357,7 +7357,7 @@
    "pago": 332779.76
   },
   {
-   "nome": "Diagnostic S/s",
+   "nome": "Diagnostic S/S",
    "tipo": "credor",
    "pago": 332170.89
   },
@@ -7452,7 +7452,7 @@
    "pago": 321000.0
   },
   {
-   "nome": "BRB - Banco de Brasilia S/a",
+   "nome": "BRB - Banco de Brasilia S/A",
    "tipo": "credor",
    "pago": 320000.0
   },
@@ -7497,7 +7497,7 @@
    "pago": 314877.9
   },
   {
-   "nome": "Myriad - Tecnologia e Informação S/a",
+   "nome": "Myriad - Tecnologia e Informação S/A",
    "tipo": "credor",
    "pago": 314736.74
   },
@@ -7507,7 +7507,7 @@
    "pago": 314140.4
   },
   {
-   "nome": "A.s.r Comércio e Prestadora de Serviços de Engenha",
+   "nome": "A.S.R Comércio e Prestadora de Serviços de Engenha",
    "tipo": "credor",
    "pago": 313851.35
   },
@@ -7592,7 +7592,7 @@
    "pago": 303349.0
   },
   {
-   "nome": "Inforshop Suprimentos LTDA",
+   "nome": "Inforshop Suprimentos LTDA.",
    "tipo": "credor",
    "pago": 302232.54
   },
@@ -7782,7 +7782,7 @@
    "pago": 279827.61
   },
   {
-   "nome": "Maqcampo Soluções Agrícolas S/a",
+   "nome": "Maqcampo Soluções Agrícolas S/A",
    "tipo": "credor",
    "pago": 279527.0
   },
@@ -7852,7 +7852,7 @@
    "pago": 273744.25
   },
   {
-   "nome": "Onco Vida Instituto Especializado de Oncologia S.a",
+   "nome": "Onco Vida Instituto Especializado de Oncologia S.A",
    "tipo": "credor",
    "pago": 272316.57
   },
@@ -7872,7 +7872,7 @@
    "pago": 269304.38
   },
   {
-   "nome": "Astec Engenharia S/c LTDA",
+   "nome": "Astec Engenharia S/C LTDA",
    "tipo": "credor",
    "pago": 268720.17
   },
@@ -7892,7 +7892,7 @@
    "pago": 266528.13
   },
   {
-   "nome": "Salt Engenharia e Meio Ambiente LTDA",
+   "nome": "Salt Engenharia e Meio Ambiente LTDA.",
    "tipo": "credor",
    "pago": 266305.0
   },
@@ -7942,7 +7942,7 @@
    "pago": 262687.5
   },
   {
-   "nome": "Vita Medical Material Hospitalar LTDA-EPP",
+   "nome": "Vita Medical Material Hospitalar LTDA-EPP.",
    "tipo": "credor",
    "pago": 262368.01
   },
@@ -7952,7 +7952,7 @@
    "pago": 262351.4
   },
   {
-   "nome": "Fundidos de Ferro Brasil LTDA",
+   "nome": "Fundidos de Ferro Brasil LTDA.",
    "tipo": "credor",
    "pago": 262200.0
   },
@@ -8007,7 +8007,7 @@
    "pago": 254998.25
   },
   {
-   "nome": "Mapfre Seguros Gerais S/a",
+   "nome": "Mapfre Seguros Gerais S/A",
    "tipo": "credor",
    "pago": 254907.17
   },
