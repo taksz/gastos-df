@@ -12,7 +12,11 @@ _SIGLAS = {
     "DER", "DETRAN", "CEB", "CAESB", "BRB", "FAP", "TCDF", "CLDF", "SLU",
     "METRÔ", "INAS", "TERRACAP", "SA", "LTDA", "ME", "EPP", "EIRELI",
 }  # fmt: skip
+# formas societárias que costumam vir com ponto final, que é mantido (LTDA.)
+_FORMAS_SOCIETARIAS = {"SA", "LTDA", "ME", "EPP", "EIRELI"}
 _SEPARADOR = " - "
+# letras isoladas unidas por ".", "/" ou "&", com ponto final opcional: S.A., S/A, G&E, S.A
+_ABREVIACAO = re.compile(r"[^\W\d_](?:[./&][^\W\d_])+\.?")
 
 
 def _eh_sigla_final(trecho: str) -> bool:
@@ -28,14 +32,30 @@ def _palavra(palavra: str, primeira: bool) -> str:
     if not primeira and palavra.lower() in _CONECTORES:
         return palavra.lower()
     return "-".join(
-        parte.upper() if parte.upper() in _SIGLAS else parte.capitalize()
-        for parte in palavra.split("-")
+        parte.upper() if _eh_sigla(parte) else parte.capitalize() for parte in palavra.split("-")
     )
 
 
+def _eh_sigla(parte: str) -> bool:
+    return parte.rstrip(".").upper() in _SIGLAS or bool(_ABREVIACAO.fullmatch(parte))
+
+
+def _sem_ponto_final(texto: str) -> str:
+    """Tira o ponto final, menos depois de forma societária ou abreviação (LTDA., S.A.)."""
+    ultima = texto.rpartition(" ")[2].rpartition("-")[2]
+    if ultima.endswith(".") and (
+        ultima.rstrip(".").upper() in _FORMAS_SOCIETARIAS or _ABREVIACAO.fullmatch(ultima)
+    ):
+        return texto
+    return texto.rstrip(".")
+
+
 def limpar(texto: str) -> str:
-    """Tira espaços extras e o ponto final; põe em caixa de título em português."""
-    texto = " ".join(texto.split()).rstrip(".")
+    """Tira espaços extras e o ponto final; põe em caixa de título em português.
+
+    Siglas conhecidas e abreviações de letras (S.A., S/A, G&E) ficam em maiúsculas.
+    """
+    texto = _sem_ponto_final(" ".join(texto.split()))
     sigla_final = ""
     if _SEPARADOR in texto:
         texto, _, ultimo = texto.rpartition(_SEPARADOR)
