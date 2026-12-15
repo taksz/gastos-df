@@ -43,11 +43,11 @@ def validar(ano_dict: dict) -> None:
             raise ErroDeValidacao(f"Ano {ano}: valor negativo em {onde}.")
     if pago <= 0:
         raise ErroDeValidacao(f"Ano {ano}: o total pago deve ser maior que zero.")
-    for nome, lista in (("áreas", ano_dict["areas"]), ("órgãos", ano_dict["orgaos"])):
+    for nome, lista in (("das áreas", ano_dict["areas"]), ("dos órgãos", ano_dict["orgaos"])):
         soma = sum(i["pago"] for i in lista)
         if abs(soma - pago) > TOLERANCIA:
             raise ErroDeValidacao(
-                f"Ano {ano}: a soma dos {nome} ({soma:.2f}) não bate com o total pago ({pago:.2f})."
+                f"Ano {ano}: a soma {nome} ({soma:.2f}) não bate com o total pago ({pago:.2f})."
             )
     if pago > totais["empenhado"] + 1:
         raise ErroDeValidacao(f"Ano {ano}: o total pago excede o empenhado.")

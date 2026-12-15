@@ -39,14 +39,14 @@ def test_tolerancia_de_um_real():
 def test_areas_somando_errado():
     d = ano_valido()
     d["areas"][0]["pago"] = 700.0
-    with pytest.raises(ErroDeValidacao, match="2025"):
+    with pytest.raises(ErroDeValidacao, match="2025: a soma das áreas"):
         validar(d)
 
 
 def test_orgaos_somando_errado():
     d = ano_valido()
     d["orgaos"][0]["pago"] = 100.0
-    with pytest.raises(ErroDeValidacao, match="órgãos"):
+    with pytest.raises(ErroDeValidacao, match="a soma dos órgãos"):
         validar(d)
 
 
