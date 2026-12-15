@@ -61,17 +61,16 @@
     <h2 id="t-credores">Quem mais recebeu</h2>
     <p class="cem">Empresas e entidades com os maiores pagamentos no ano.</p>
     <div id="credores"></div>
-    <div class="pf" id="pf" hidden>
-      <span class="nome">Pessoas físicas (total)</span>
-      <span class="valor"><b id="pf-valor"></b><span id="pf-pct"></span></span>
+    <div class="somados" id="somados" hidden>
+      <h3 class="rotulo">Pagamentos somados</h3>
+      <ul id="somados-lista"></ul>
     </div>
-    <p class="nota" id="pf-nota" hidden>Pagamentos a pessoas físicas aparecem só somados: nenhuma pessoa é listada.</p>
     <details><summary>Ver tabela</summary><div id="credores-tabela" class="tabela"></div></details>
   </section>
 
   <section class="busca" aria-labelledby="t-busca">
     <h2 id="t-busca"><label for="busca">Busque um órgão ou fornecedor</label></h2>
-    <p class="nota">Fornecedores aparecem a partir de R$ 250 mil pagos no ano. Pessoas físicas nunca são listadas.</p>
+    <p class="nota">Fornecedores aparecem a partir de R$ 250 mil pagos no ano. Folha de pagamento, repasses entre órgãos e pessoas físicas não são listados por nome.</p>
     <input type="search" id="busca" autocomplete="off" spellcheck="false" placeholder="Ex.: Novacap, Saúde, Banco do Brasil">
     <p class="nota" id="busca-estado" aria-live="polite"></p>
     <ul class="resultados" id="resultados"></ul>

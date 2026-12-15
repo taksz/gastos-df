@@ -7,6 +7,11 @@ import { barrasHorizontais, colunas, tabela } from "./graficos.js";
 
 const FONTE = "https://dados.df.gov.br/datasets/detalhes#/portal-da-transparencia-despesas-da-administracao-publica-do-distrito-federal";
 const TOP_CREDORES = 15;
+const NOTAS_GRUPO = {
+  folha: "Salários, aposentadorias, bolsas e programas pagos em lista; não há nomes individuais.",
+  repasses: "Dinheiro que passa de um órgão do GDF para outro (fundos, previdência).",
+  pessoas: "Pagamentos a pessoas; por privacidade, os nomes não aparecem aqui.",
+};
 
 const $ = (id) => document.getElementById(id);
 const data = (iso) => (iso ? iso.split("-").reverse().join("/") : "—");
@@ -165,24 +170,28 @@ function desenharCredores(dados) {
   const total = dados.totais.pago;
   const top = dados.credores_top.slice(0, TOP_CREDORES);
   trocar($("credores"), barrasHorizontais(top, { total }));
-  const pf = dados.pessoas_fisicas ? dados.pessoas_fisicas.pago : null;
-  const temPf = pf !== null && pf !== undefined;
-  $("pf").hidden = !temPf;
-  $("pf-nota").hidden = !temPf;
-  if (temPf) {
-    $("pf-valor").textContent = curto(pf);
-    $("pf-pct").textContent = formatarPercentual(pf, total);
-  }
+  const grupos = Array.isArray(dados.agrupados) ? dados.agrupados : [];
+  $("somados").hidden = !grupos.length;
+  trocar($("somados-lista"), ...grupos.map((g) => {
+    const li = criar("li");
+    li.appendChild(criar("span", "nome", g.nome));
+    const valor = criar("span", "valor");
+    valor.appendChild(criar("b", "", curto(g.pago)));
+    valor.appendChild(criar("span", "", formatarPercentual(g.pago, total)));
+    li.appendChild(valor);
+    if (NOTAS_GRUPO[g.grupo]) li.appendChild(criar("p", "nota", NOTAS_GRUPO[g.grupo]));
+    return li;
+  }));
   const linhas = top.map((c, i) => [`${i + 1}`, c.nome, formatarReais(c.pago), formatarPercentual(c.pago, total)]);
-  const rodape = temPf ? [["", "Pessoas físicas (total)", formatarReais(pf), formatarPercentual(pf, total)]] : undefined;
-  trocar($("credores-tabela"), tabela(["#", "Nome", "Pago", "% do total"], linhas, { rodape }));
+  const rodape = grupos.map((g) => ["", `${g.nome} (somado)`, formatarReais(g.pago), formatarPercentual(g.pago, total)]);
+  trocar($("credores-tabela"), tabela(["#", "Nome", "Pago", "% do total"], linhas, { rodape: rodape.length ? rodape : undefined }));
 }
 
 function limparAno() {
   for (const id of ["areas", "areas-tabela", "credores", "credores-tabela", "resultados"]) trocar($(id));
   $("cem").textContent = "";
-  $("pf").hidden = true;
-  $("pf-nota").hidden = true;
+  trocar($("somados-lista"));
+  $("somados").hidden = true;
   $("busca-estado").textContent = "";
   itensBusca = [];
 }
