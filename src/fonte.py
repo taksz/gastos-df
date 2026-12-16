@@ -20,6 +20,7 @@ ANO_INICIAL = 2019
 
 _BLOCO = 1024 * 1024
 _ESPERA_NOVA_TENTATIVA = 10
+_ESPERAS_LISTAGEM = (10, 30)
 _ANO = re.compile(r"\b(20\d\d)\b")
 
 
@@ -70,12 +71,31 @@ def _gravar(resposta, destino: Path, limite_bytes: int) -> None:
         raise
 
 
-def listar_recursos(sessao) -> dict[int, Recurso]:
+def _pedir_listagem(sessao, dormir):
+    """GET da listagem com até três tentativas (esperas de 10 s e 30 s) em erro de rede ou 5xx."""
+    ultimo_erro = None
+    for tentativa, espera in enumerate((0, *_ESPERAS_LISTAGEM)):
+        if tentativa:
+            dormir(espera)
+        try:
+            resposta = sessao.get(
+                URL_CONJUNTO, headers={"User-Agent": USER_AGENT}, timeout=(30, 60)
+            )
+        except requests.RequestException as erro:
+            ultimo_erro = erro
+            continue
+        if 400 <= resposta.status_code < 500:
+            raise ErroDeFonte(f"A fonte recusou a listagem (HTTP {resposta.status_code}).")
+        if resposta.status_code >= 500:
+            ultimo_erro = f"HTTP {resposta.status_code}"
+            continue
+        return resposta
+    raise ErroDeFonte(f"A fonte não respondeu à listagem após três tentativas: {ultimo_erro}")
+
+
+def listar_recursos(sessao, dormir=None) -> dict[int, Recurso]:
     """Lista os arquivos anuais (ano -> Recurso), do mais recente em caso de repetição."""
-    resposta = sessao.get(
-        URL_CONJUNTO, headers={"User-Agent": USER_AGENT}, timeout=(10, 60)
-    )
-    resposta.raise_for_status()
+    resposta = _pedir_listagem(sessao, dormir or time.sleep)
     detalhes = resposta.json().get("resourceDetails")
     if not isinstance(detalhes, list):
         raise ErroDeFonte("A resposta da fonte não traz a lista de arquivos (resourceDetails).")
@@ -114,7 +134,7 @@ def baixar(
             with sessao.get(
                 url,
                 headers={"User-Agent": USER_AGENT},
-                timeout=(10, 120),
+                timeout=(30, 120),
                 stream=True,
                 allow_redirects=False,
             ) as resposta:

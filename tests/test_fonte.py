@@ -65,7 +65,46 @@ def test_lista_anos_e_ignora_dicionario_e_anos_antigos():
     url, kw = sessao.chamadas[0]
     assert url == fonte.URL_CONJUNTO
     assert kw["headers"]["User-Agent"] == fonte.USER_AGENT
-    assert kw["timeout"] == (10, 60)
+    assert kw["timeout"] == (30, 60)
+
+
+def _corpo_2024():
+    return {"resourceDetails": [_recurso("Despesa 2024", "2024-01-02T00:00:00Z", "/a.zip")]}
+
+
+def test_listagem_tenta_de_novo_apos_tempo_esgotado():
+    sessao = Sessao(requests.ReadTimeout("lento"), Resposta(json_=_corpo_2024()))
+    esperas = []
+    assert sorted(listar_recursos(sessao, dormir=esperas.append)) == [2024]
+    assert len(sessao.chamadas) == 2
+    assert esperas == [10]
+
+
+def test_listagem_tenta_de_novo_apos_5xx():
+    sessao = Sessao(Resposta(status=503), Resposta(status=502), Resposta(json_=_corpo_2024()))
+    esperas = []
+    assert sorted(listar_recursos(sessao, dormir=esperas.append)) == [2024]
+    assert esperas == [10, 30]
+
+
+def test_listagem_desiste_apos_tres_falhas():
+    sessao = Sessao(
+        requests.ConnectTimeout("a"), requests.ConnectionError("b"), requests.ReadTimeout("c")
+    )
+    esperas = []
+    with pytest.raises(ErroDeFonte, match="três tentativas"):
+        listar_recursos(sessao, dormir=esperas.append)
+    assert len(sessao.chamadas) == 3
+    assert esperas == [10, 30]
+
+
+def test_listagem_4xx_desiste_direto():
+    sessao = Sessao(Resposta(status=404))
+    esperas = []
+    with pytest.raises(ErroDeFonte):
+        listar_recursos(sessao, dormir=esperas.append)
+    assert len(sessao.chamadas) == 1
+    assert esperas == []
 
 
 def test_dois_recursos_do_mesmo_ano_fica_o_mais_recente():
@@ -97,7 +136,7 @@ def test_baixa_em_blocos(tmp_path):
     assert destino.read_bytes() == b"abcd"
     kw = sessao.chamadas[0][1]
     assert kw["stream"] is True
-    assert kw["timeout"] == (10, 120)
+    assert kw["timeout"] == (30, 120)
     assert kw["headers"]["User-Agent"] == fonte.USER_AGENT
     assert kw["allow_redirects"] is False
 

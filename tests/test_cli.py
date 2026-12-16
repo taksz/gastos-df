@@ -179,9 +179,14 @@ def test_zip_corrompido_na_primeira_execucao_nao_cria_nada(tmp_path):
     assert _estado(raiz) == {}
 
 
-def test_fonte_fora_do_ar(tmp_path, capsys):
+def test_fonte_fora_do_ar(tmp_path, capsys, monkeypatch):
+    esperas = []
+    monkeypatch.setattr(fonte.time, "sleep", esperas.append)
     raiz = tmp_path / "repo"
-    assert _rodar(raiz, Sessao(tmp_path, {2025: "2025-11-20"}, sem_lista=True)) == 1
+    sessao = Sessao(tmp_path, {2025: "2025-11-20"}, sem_lista=True)
+    assert _rodar(raiz, sessao) == 1
+    assert sessao.listagens == 3
+    assert esperas == [10, 30]
     assert _estado(raiz) == {}
     assert capsys.readouterr().err
 
