@@ -4,14 +4,14 @@
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3.11+" />
   <img src="https://img.shields.io/badge/requests-HTTP-2C5BB4?style=flat" alt="requests" />
   <img src="https://img.shields.io/badge/JavaScript-sem_depend%C3%AAncias-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript sem dependências" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-atualiza%C3%A7%C3%A3o_mensal-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-testes_e_publica%C3%A7%C3%A3o-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/GitHub_Pages-p%C3%A1gina-222222?style=flat&logo=github&logoColor=white" alt="GitHub Pages" />
   <img src="https://img.shields.io/badge/tests-pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" />
   <img src="https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=flat" alt="Licença MIT" />
-  <a href="https://github.com/taksz/gastos-df/actions/workflows/atualizar.yml"><img src="https://github.com/taksz/gastos-df/actions/workflows/atualizar.yml/badge.svg" alt="Status da atualização mensal" /></a>
+  <a href="https://github.com/taksz/gastos-df/actions/workflows/publicar.yml"><img src="https://github.com/taksz/gastos-df/actions/workflows/publicar.yml/badge.svg" alt="Status dos testes e da publicação" /></a>
 </p>
 
-Site que mostra **para onde vai o dinheiro do Distrito Federal**: quanto o governo pagou, em quê e para quem, de 2019 até hoje, com os dados abertos oficiais. Um robô em Python atualiza os números todo mês no GitHub Actions.
+Site que mostra **para onde vai o dinheiro do Distrito Federal**: quanto o governo pagou, em quê e para quem, de 2019 até hoje, com os dados abertos oficiais. Um robô em Python atualiza os números uma vez por mês, e o GitHub Actions testa e publica a página.
 
 **Demonstração ao vivo:** [taksz.github.io/gastos-df](https://taksz.github.io/gastos-df/)
 
@@ -35,13 +35,15 @@ Site que mostra **para onde vai o dinheiro do Distrito Federal**: quanto o gover
 ```text
 dados.df.gov.br (ZIP anual) ─► ler o CSV ─► agregar o ano
         ─► validar ─► gravar docs/dados/AAAA.json e indice.json
-        ─► o workflow faz o commit e publica a pasta docs/ no GitHub Pages
+        ─► commit e push ─► o workflow testa e publica a pasta docs/ no GitHub Pages
 ```
 
 - **Robô:** `python src/cli.py atualizar` consulta a fonte, baixa os anos e gera um JSON por ano, mais um `indice.json`.
 - **Página:** HTML, CSS e JavaScript puros, sem build (os gráficos são elementos HTML criados no JavaScript, sem biblioteca). Ela só lê os JSON de `docs/dados/`. Textos dos dados entram na tela como texto, nunca como HTML.
-- **Agendamento:** o workflow `atualizar.yml` roda no dia 5 de cada mês, às 9h23 de Brasília, e também pode ser disparado à mão. Antes de atualizar, ele roda os testes.
-- **Tudo ou nada:** os arquivos só são gravados depois de todos os anos baixados e validados. Se a fonte cair ou um ZIP vier corrompido, nada em `docs/dados` muda e o job fica vermelho.
+- **Atualização mensal:** roda no computador do dono com `.\atualizar.ps1`, que chama o robô, faz o commit só se os dados mudaram e dá push. O push dispara o workflow `publicar.yml`, que roda os testes e publica a página.
+- **Por que não roda no Actions:** o portal `dados.df.gov.br` não responde aos servidores do GitHub. Em dezembro de 2026, seis tentativas seguidas, em duas execuções, terminaram em tempo esgotado, enquanto do Brasil a mesma consulta responde em menos de um segundo. A listagem tenta três vezes, com esperas de 10 s e 30 s, antes de desistir.
+- **Tudo ou nada:** os arquivos só são gravados depois de todos os anos baixados e validados. Se a fonte cair ou um ZIP vier corrompido, nada em `docs/dados` muda e o comando sai com erro.
+- **Trava contra queda:** se o total pago de um ano cair mais de 1% (ou um ano fechado mudar mais de 5%) em relação ao que já está publicado, nada é gravado. Um ano novo ainda sem pagamentos é pulado com um aviso.
 - **Mês sem mudança:** se a fonte não mudou, não há commit.
 
 ## De onde vêm os dados
@@ -72,6 +74,12 @@ python src/cli.py atualizar --forcar   # baixa todos os anos de novo
 python -m http.server 8000 --directory docs   # página em http://localhost:8000
 ```
 
+Atualização do mês, com commit e push (PowerShell, depois de criar o `.venv`):
+
+```powershell
+.\atualizar.ps1
+```
+
 ## Testes
 
 ```bash
@@ -81,13 +89,14 @@ python -m pytest -m rede                         # consulta a fonte de verdade
 node --test tests/js/                            # lógica e gráficos da página
 ```
 
-Os testes de Python rodam sem rede e cobrem leitura, agregação, validação, privacidade (procurando nomes inventados em todo o JSON gerado) e falhas da fonte. Os de JavaScript cobrem a lógica, a busca com acento e caixa diferentes e os gráficos com texto hostil. O mesmo conjunto roda no Actions antes de cada atualização.
+Os testes de Python rodam sem rede e cobrem leitura, agregação, validação, privacidade (procurando nomes inventados em todo o JSON gerado) e falhas da fonte. Os de JavaScript cobrem a lógica, a busca com acento e caixa diferentes e os gráficos com texto hostil. O mesmo conjunto roda no Actions a cada push, antes de publicar.
 
 ## Estrutura
 
 ```text
 gastos-df/
-├── .github/workflows/atualizar.yml   # testes, atualização mensal e publicação
+├── .github/workflows/publicar.yml    # testes e publicação a cada push
+├── atualizar.ps1     # atualização mensal: robô, commit e push
 ├── src/
 │   ├── cli.py        # linha de comando: atualizar
 │   ├── fonte.py      # API do portal e download do ZIP
